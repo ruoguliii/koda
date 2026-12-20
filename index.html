@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'self'; style-src 'self' 'unsafe-inline'">
+  <title>KODA · 姿态编辑器</title>
+  <link rel="icon" href="./koda.png">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+<header>
+  <img src="./koda.png" alt="" width="36" height="36">
+  <strong>KODA</strong><span class="subtitle" data-t="姿态编辑器|Pose editor"></span>
+  <div class="grow"></div>
+  <button id="help" data-icon="help" data-tip="操作指南|Help"></button>
+  <button id="reset" data-icon="rotate"><span data-t="全部归零|Reset all"></span></button>
+  <div class="segment langs"><button id="en">EN</button><button id="zh">中文</button></div>
+</header>
+<main>
+  <section class="workspace">
+    <div class="tools">
+      <div id="cams" class="scrollrow"></div>
+      <div id="modes" class="segment"></div>
+    </div>
+    <div id="stage">
+      <canvas id="scene" tabindex="0" aria-label="KODA 3D"></canvas>
+      <canvas id="overlay" aria-hidden="true"></canvas>
+      <div class="options">
+        <label><input type="checkbox" id="highlight"><span data-t="高亮活动件|Highlight parts"></span></label>
+        <label><input type="checkbox" id="axis"><span data-t="显示转轴|Show axis"></span></label>
+      </div>
+      <div class="viewBtns">
+        <button id="expand" data-icon="expand" data-tip="展开或还原视图|Expand or restore view"></button>
+        <button id="focus" data-icon="focus" data-tip="聚焦所选关节 (F)|Focus joint (F)" disabled></button>
+        <button id="plus" data-icon="plus" data-tip="放大|Zoom in"></button>
+        <button id="minus" data-icon="minus" data-tip="缩小|Zoom out"></button>
+      </div>
+      <div class="gestures">
+        <span data-icon="orbit" data-t="左键旋转|Drag to orbit"></span>
+        <span data-icon="pan" data-t="右键平移|Right-drag to pan"></span>
+        <span data-icon="zoom" data-t="滚轮缩放|Scroll to zoom"></span>
+      </div>
+    </div>
+    <div class="timeline" id="timeline">
+      <div class="timelineHead">
+        <button id="collapse" data-icon="down"><b data-t="时间轴|Timeline"></b></button>
+        <select id="demo" data-tip="打开示例或新建时间轴|Load a demo or start a new clip"></select>
+        <span id="dirty" hidden>●</span>
+        <button id="generate" class="teal" data-icon="play"><span data-t="生成动画|Animate"></span></button>
+        <div class="grow"></div>
+        <button id="undo" data-icon="undo" data-tip="撤销时间轴或表情库修改|Undo timeline or library edit"></button>
+        <button id="redo" data-icon="redo" data-tip="重做|Redo"></button>
+        <button id="open" data-icon="open" data-tip="从本机打开 JSON|Open a local JSON"><span data-t="打开|Open"></span></button>
+        <button id="export" data-icon="save" data-tip="导出时间轴和完整表情库|Export timeline and entire library"><span data-t="导出|Export"></span></button>
+        <input type="file" id="file" accept=".json,application/json" hidden>
+      </div>
+      <div class="dock">
+        <div class="scrollrow" id="palette"></div>
+        <div class="transport">
+          <button id="play"></button>
+          <label><input type="checkbox" id="loop"><span data-t="循环|Loop"></span></label>
+          <div class="time">
+            <input type="number" id="time" step="0.01" min="0" data-tip="当前时间（秒）|Time (s)"> /
+            <input type="number" id="total" min=".01" max="3600" step=".01" data-tip="总时长（秒）|Total (s)"> s
+          </div>
+          <div class="grow"></div>
+          <button id="record" class="outline" data-icon="key" data-tip="记录独立的整机关键帧|Record an independent full pose"><span data-t="记录姿态|Key pose"></span></button>
+          <button id="addBlink" class="outline" data-icon="plus"><span data-t="眨眼|Blink"></span></button>
+          <button id="list" data-icon="list" data-tip="编辑全部关键帧与眨眼|Edit all keyframes and blinks"></button>
+        </div>
+        <div id="track" tabindex="0" role="slider" aria-valuemin="0" data-tip="拖动预览，拖动圆点改时间，点击名称编辑|Scrub, drag a marker to retime, click a name to edit">
+          <div id="ruler"></div><div class="rail"></div><div id="marks"></div><div id="cursor"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <aside>
+    <nav class="segment" id="pages"></nav>
+    <div class="pairrow">
+      <div id="pairs" class="segment"></div>
+      <span id="peer"></span>
+    </div>
+    <div id="sliders"></div>
+    <div id="library">
+      <div class="libraryHead">
+        <b data-t="双眼表情|Expressions"></b><span class="grow"></span>
+        <button id="newExpr" data-icon="plus"><span data-t="新建|New"></span></button>
+        <button id="saveExpr" class="teal" data-t="保存|Save"></button>
+        <button id="more" data-icon="more" data-tip="管理表情|Manage expressions"></button>
+      </div>
+      <div class="libraryPick">
+        <select id="expression" data-tip="应用双眼 32 轴|Apply to both eyes"></select>
+        <button id="recall" data-icon="rotate" data-tip="重新应用表情|Reapply expression"></button>
+        <button id="keyExpr" data-icon="key"><span data-t="插入表情|Key eyes"></span></button>
+      </div>
+    </div>
+    <div id="note"></div>
+  </aside>
+</main>
+<footer><div id="info"></div><button id="status"></button></footer>
+<dialog id="modal"><form id="form">
+  <div class="title"><h2 id="title"></h2><button type="button" data-icon="close" id="close" data-tip="关闭|Close"></button></div>
+  <div id="content"></div><p id="err" role="alert"></p>
+  <div id="actions"></div>
+</form></dialog>
+<div id="toast" role="status" hidden></div>
+<div id="loading" role="status">
+ <img src="./koda.png" width="66" height="66" alt="KODA"><strong>KODA</strong>
+ <div id="message">正在加载三维模型…　Loading assembly…</div>
+ <div class="progress"></div>
+ <noscript>请开启 JavaScript。 JavaScript is required.</noscript>
+</div>
+</body>
+</html>
