@@ -416,7 +416,12 @@ function renderExpressions() {
 }
 function updateSources(){
   const options=[new Option(t('表情演示','Eye demo'),'intro')];
-  for(const key of Object.keys(model.demos))options.push(new Option(label(key).slice(3),key));
+  for(const key of Object.keys(model.demos)){
+    const title=label(key).replace(/^\d{2}_/,'');
+    const option=new Option(title,key);
+    if(key===model.defaultDemo) options.unshift(option);
+    else options.push(option);
+  }
   options.push(new Option(t('＋ 空白时间轴','＋ Blank clip'),'blank'));
   if(name==='generated')options.push(new Option(t('生成的动画','Generated clip'),name));
   if(name==='file')options.push(new Option(fileName,'file'));
@@ -577,7 +582,8 @@ function manage(){
   const {p,action}=dialog(t('管理表情','Manage expressions'));
   p(expression?label(expression):t('未选择表情','No expression selected'));
   p(t('删除后，关联帧保留已存姿态。恢复内置表情会重置同名表情。','Deleting detaches linked keys and retains their last saved poses. Restore replaces matching names.'));
-  action(t('恢复七个内置','Restore seven defaults'),()=>commit(m.restore(clip),{refresh:false}));
+  action(t('恢复桌面表情','Restore desktop poses'),()=>commit(m.restore(clip),{refresh:false}));
+  if(model.cadDefaults)action(t('恢复 CAD 预设','Restore CAD presets'),()=>commit(m.restore(clip,'cad'),{refresh:false}));
   if(!expression)return;
   action(t('重命名','Rename'),()=>{editExpression(true);return false;});
   action(t('删除','Delete'),()=>{
@@ -750,8 +756,10 @@ async function boot(){
   solve=createRig(model.rig,positions);
   skin=await createSkin(model.skin,positions);
   view=createView($('scene'),$('overlay'),model,meshes,setCam,()=>fail(Error('WebGL context lost')));
-  m=createMotion(model,()=>lang);clip=intro();
-  apply(m.zero());translate();bind();
+  m=createMotion(model,()=>lang);
+  name=model.defaultDemo??'intro';
+  clip=name==='intro'?intro():m.parse(model.demos[name],m.empty());
+  apply(m.sample(clip,0));translate();bind();
   const initial=new URLSearchParams(location.search).get('view');
   view.camera(['all','front','side','head','neck','legs','eyes','eyeA','eyeB'].includes(initial)?initial:'head');
   $('loading').hidden=true;

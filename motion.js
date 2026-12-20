@@ -31,7 +31,7 @@ function readJSON(text) {
   return data;
 }
 
-export function createMotion({rig, limits=rig?.limits, pairs, builtins}, language = () => 'zh') {
+export function createMotion({rig, limits=rig?.limits, pairs, builtins, cadDefaults=builtins}, language = () => 'zh') {
   const inputs = Object.keys(limits);
   const eyes = inputs.filter(k => /^[AB]_/.test(k));
   const racks = eyes.filter(k => /^[AB]_[UD]\d$/.test(k));
@@ -72,9 +72,9 @@ export function createMotion({rig, limits=rig?.limits, pairs, builtins}, languag
     for (const [name,pose] of Object.entries(obj)) {
       if (title(name) !== name) invalid();
       // Original CAD defaults contain 24 rack values and imply eight zeroes.
-      if (record(pose) && Object.keys(pose).length === racks.length && own(builtins,name)
-          && racks.every(k => pose[k] === builtins[name][k])) {
-        library[name] = {...builtins[name]};
+      if (record(pose) && Object.keys(pose).length === racks.length && own(cadDefaults,name)
+          && racks.every(k => pose[k] === cadDefaults[name][k])) {
+        library[name] = {...cadDefaults[name]};
       } else library[name] = readPose(pose,eyes);
     }
     return library;
@@ -216,9 +216,10 @@ export function createMotion({rig, limits=rig?.limits, pairs, builtins}, languag
     return validate({...clip,expressions,frames});
   }
 
-  function restore(clip) {
-    const custom = Object.entries(clip.expressions).filter(([k]) => !own(builtins,k));
-    return validate({...clip,expressions:{...builtins,...Object.fromEntries(custom)}});
+  function restore(clip,source='desktop') {
+    const defaults = source==='cad' ? cadDefaults : builtins;
+    const custom = Object.entries(clip.expressions).filter(([k]) => !own(defaults,k));
+    return validate({...clip,expressions:{...defaults,...Object.fromEntries(custom)}});
   }
 
   function put(clip,ms,name,angles,expression=null) {
