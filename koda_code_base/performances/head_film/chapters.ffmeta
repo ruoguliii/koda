@@ -1,0 +1,57 @@
+;FFMETADATA1
+title=KODA | Head mechanisms
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=2600
+title=KODA
+[CHAPTER]
+TIMEBASE=1/1000
+START=2600
+END=7200
+title=Exploded view
+[CHAPTER]
+TIMEBASE=1/1000
+START=7200
+END=11400
+title=Three-axis neck and jaw drive
+[CHAPTER]
+TIMEBASE=1/1000
+START=11400
+END=15000
+title=Two-axis gaze
+[CHAPTER]
+TIMEBASE=1/1000
+START=15000
+END=19000
+title=Eyelid linkage
+[CHAPTER]
+TIMEBASE=1/1000
+START=19000
+END=23400
+title=Pinion and curved rack
+[CHAPTER]
+TIMEBASE=1/1000
+START=23400
+END=29000
+title=Front view | Skin anchors
+[CHAPTER]
+TIMEBASE=1/1000
+START=29000
+END=30400
+title=Eye module cutaway
+[CHAPTER]
+TIMEBASE=1/1000
+START=30400
+END=33100
+title=Side view | Upper drives U2 and U6
+[CHAPTER]
+TIMEBASE=1/1000
+START=33100
+END=36000
+title=Side view | Lower drives D3 and D4
+[CHAPTER]
+TIMEBASE=1/1000
+START=36000
+END=40300
+title=Reassembly
