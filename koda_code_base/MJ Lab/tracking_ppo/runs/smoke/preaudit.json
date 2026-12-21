@@ -1,0 +1,69 @@
+{
+  "sole_z_m": {
+    "p003_foot": 0.0,
+    "p010_Mirrorfoot": 1.0408340855860843e-17
+  },
+  "control_hz": 50,
+  "corners": {
+    "poses": 8,
+    "mean_eye_deg": 0.18607325541425307,
+    "p95_worse_eye_deg": 0.32993920380469977,
+    "max_eye_deg": 0.3348413394401608,
+    "both_hit_pct": 100.0,
+    "both_unobstructed_pct": 100.0,
+    "max_optical_offset_deg": 36.48355335777383
+  },
+  "floor": {
+    "poses": 9,
+    "mean_eye_deg": 0.21002245104334755,
+    "p95_worse_eye_deg": 0.32232933832490723,
+    "max_eye_deg": 0.3348413394401608,
+    "both_hit_pct": 100.0,
+    "both_unobstructed_pct": 100.0,
+    "max_optical_offset_deg": 36.48355335777383
+  },
+  "random": {
+    "poses": 512,
+    "mean_eye_deg": 0.16752290860167443,
+    "p95_worse_eye_deg": 0.43776938769485846,
+    "max_eye_deg": 0.5419452478910333,
+    "both_hit_pct": 100.0,
+    "both_unobstructed_pct": 100.0,
+    "max_optical_offset_deg": 36.67603689785433
+  },
+  "jumps": {
+    "count": 16,
+    "settled": 16,
+    "median_s": 0.14,
+    "max_s": 0.22
+  },
+  "moving_12s": {
+    "poses": 600,
+    "mean_eye_deg": 0.18743151903220182,
+    "p95_worse_eye_deg": 0.5904764446858323,
+    "max_eye_deg": 0.7420510953863697,
+    "both_hit_pct": 100.0,
+    "both_unobstructed_pct": 100.0,
+    "max_optical_offset_deg": 36.7915618479885
+  },
+  "cad": {
+    "poses": 3953,
+    "pair_warnings": 0,
+    "min_lid_margin_mm": 11.65946480893405,
+    "max_locked_motion_rad": 0.0,
+    "max_equality_residual": 2.220446049250313e-16,
+    "limit_violations": 7
+  },
+  "blink_36s": {
+    "events": 13,
+    "active_frames": 176,
+    "closed_frames": 38,
+    "full_closures": 13,
+    "mean_max_closure": 1.0,
+    "min_lid_guard_mm": 3.606304521154681,
+    "pair_warnings": 0,
+    "limit_violations": 0,
+    "locked_peak_rad": 0.0,
+    "hit_outside_blink_pct": 95.8128078817734
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "failures": [],
+  "measured_hinges": 78,
+  "cases": 90,
+  "eye_drives": 32,
+  "signed_eye_samples": 60,
+  "equality_ranks": [
+    32
+  ],
+  "passive_ranks": [
+    32
+  ],
+  "independent_hinges": [
+    46
+  ],
+  "maxima": {
+    "axis_offset_mm": 2.3542581366612991e-07,
+    "axis_angle_deg": 5.527383465167167e-10,
+    "equality_error_SI": 9.029443859276398e-13,
+    "FK_position_mm": 4.032705230294092e-10,
+    "FK_rotation_deg": 2.954054394557145e-11,
+    "four_bar_gap_mm": 1.0129228224607823e-09,
+    "gear_slope_error": 4.884981308350689e-14,
+    "drive_error_deg": 6.1626393916824895e-06
+  },
+  "tolerances": {
+    "axis_offset_mm": 0.001,
+    "axis_angle_deg": 0.001,
+    "equality_error_SI": 1e-07,
+    "FK_position_mm": 0.001,
+    "FK_rotation_deg": 0.001,
+    "four_bar_gap_mm": 0.001,
+    "gear_slope_error": 1e-06,
+    "drive_error_deg": 0.001
+  },
+  "scope": "Prescribed input kinematics at sample poses. No dynamics, contact or travel certification."
+}

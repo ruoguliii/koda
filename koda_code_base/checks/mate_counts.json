@@ -1,0 +1,15 @@
+{
+  "total": 1017,
+  "by_handling": {
+    "rigid": 759,
+    "hinge": 82,
+    "seat_or_distance": 82,
+    "null_reference": 18,
+    "torso_datum": 3,
+    "leg_pose_released": 10,
+    "mount_spin_removed": 2,
+    "jaw_limit": 1,
+    "suppressed": 36,
+    "gear": 24
+  }
+}

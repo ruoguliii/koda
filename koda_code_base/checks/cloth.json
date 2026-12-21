@@ -1,0 +1,35 @@
+{
+  "model": "Koda.xml",
+  "mesh_names": [
+    "p069_A4D3_Skin",
+    "p090_A5_Knit",
+    "p136_A5R_Knit",
+    "p182_RH_A4D3_Skin"
+  ],
+  "poses": [
+    "Neutral",
+    "Angry",
+    "Flirty",
+    "Curious",
+    "Pleading",
+    "Crescent",
+    "Smiling"
+  ],
+  "rigid_transport_checked": true,
+  "clamp_fixed": true,
+  "neutral_vertices_bitwise_restored": true,
+  "peak_barycentric_error_mm": 2.159937571016555e-06,
+  "peak_anchor_error_mm": 0.0,
+  "peak_mj_equality_residual": 1.5987211554602254e-14,
+  "individual_endpoints": 48,
+  "flagged_endpoints": [
+    "A_D1 +18.65",
+    "B_D1 -18.65"
+  ],
+  "peak_endpoint_engineering_strain": 5.854609977881568,
+  "dynamic_frames": 252,
+  "dynamic_hz": 120,
+  "dynamic_replay_exact": true,
+  "dynamic_flagged": [],
+  "material_measured": false
+}

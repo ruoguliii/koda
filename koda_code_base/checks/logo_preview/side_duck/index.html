@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Koda | Icon preview</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:24px;background:#e8eef3;color:#182d41;font:14px "Segoe UI",sans-serif}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:936px;margin:0 auto}
+article{overflow:hidden;border-radius:16px;background:#fff;box-shadow:0 2px 7px #15263810}
+h2{margin:0;display:flex;align-items:center;gap:11px;padding:16px 20px 0;font-size:16px;font-weight:600;line-height:28px}
+b{display:grid;place-items:center;border-radius:7px;background:#e9f2f3;color:#006f65;width:28px;height:28px}
+a{display:block;width:min(238px,85%);margin:22px auto 30px;border-radius:26%}
+a:focus-visible{outline:3px solid #007766;outline-offset:4px}
+img{display:block;aspect-ratio:1;object-fit:contain;border-radius:26%;flex:none}
+a img{width:100%}
+.title,.header{display:flex;align-items:center;white-space:nowrap}
+.title{height:34px;background:#f3f3f3;color:#151515;font-size:13px;padding:0 10px;gap:9px;border-top:1px solid #e2e5e7}
+.header{height:64px;padding:0 22px;gap:16px;color:#a5b7c9;background:#142536;white-space:pre}
+strong{font-size:24px;font-weight:700;color:white}
+@media(max-width:830px){main{grid-template-columns:1fr;max-width:456px}body{padding:12px}.header{padding:0 12px;gap:10px}}
+@media(max-width:360px){.header{font-size:12px}strong{font-size:20px}}
+</style>
+</head>
+<body>
+<main>
+<article>
+<h2><b>A</b>Black on amber</h2>
+<a href="A.png" title="Open full size"><img src="A.png" alt="Black duck silhouette on amber"></a>
+<div class="title"><img src="A.png" width="16" height="16" alt="">Koda | MuJoCo — Koda.xml</div>
+<div class="header"><img src="A.png" width="38" height="38" alt=""><strong>Koda</strong>Koda.xml    /    MuJoCo 3.17.0</div>
+</article>
+<article>
+<h2><b>B</b>Original colors on black</h2>
+<a href="B.png" title="Open full size"><img src="B.png" alt="Original duck illustration on black"></a>
+<div class="title"><img src="B.png" width="16" height="16" alt="">Koda | MuJoCo — Koda.xml</div>
+<div class="header"><img src="B.png" width="38" height="38" alt=""><strong>Koda</strong>Koda.xml    /    MuJoCo 3.17.0</div>
+</article>
+</main>
+</body>
+</html>

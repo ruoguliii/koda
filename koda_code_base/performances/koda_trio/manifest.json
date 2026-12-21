@@ -1,0 +1,809 @@
+{
+  "model": "Koda.xml",
+  "model_sha256": "f233d287aa394382e4254cb9a0edee3b03b14c164e9d90df48fad6aeaed688a2",
+  "mujoco": "3.17.0",
+  "hz": 100,
+  "input_names": [
+    "left_hip_yaw",
+    "left_hip_roll",
+    "left_hip_pitch",
+    "left_knee_pitch",
+    "left_ankle_pitch",
+    "right_hip_yaw",
+    "right_hip_roll",
+    "right_hip_pitch",
+    "right_knee_pitch",
+    "right_ankle_pitch",
+    "neck_yaw",
+    "neck_roll",
+    "neck_pitch",
+    "jaw",
+    "A_Gaze_Yaw",
+    "A_Gaze_Pitch",
+    "A_Blink_Upper",
+    "A_Blink_Lower",
+    "B_Gaze_Yaw",
+    "B_Gaze_Pitch",
+    "B_Blink_Upper",
+    "B_Blink_Lower",
+    "A_U1",
+    "A_U2",
+    "A_U3",
+    "A_U4",
+    "A_U5",
+    "A_U6",
+    "A_D1",
+    "A_D2",
+    "A_D3",
+    "A_D4",
+    "A_D5",
+    "A_D6",
+    "B_U1",
+    "B_U2",
+    "B_U3",
+    "B_U4",
+    "B_U5",
+    "B_U6",
+    "B_D1",
+    "B_D2",
+    "B_D3",
+    "B_D4",
+    "B_D5",
+    "B_D6"
+  ],
+  "label_type": "kinematics, synthetic uncalibrated membrane",
+  "clips": [
+    {
+      "level": 1,
+      "name": "01_咦，叫我吗",
+      "duration_ms": 8400,
+      "samples": 841,
+      "active_mask": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "active_axes": [
+        "A_Gaze_Yaw",
+        "A_Gaze_Pitch",
+        "A_Blink_Upper",
+        "A_Blink_Lower",
+        "B_Gaze_Yaw",
+        "B_Gaze_Pitch",
+        "B_Blink_Upper",
+        "B_Blink_Lower",
+        "A_U1",
+        "A_U2",
+        "A_U3",
+        "A_U4",
+        "A_U5",
+        "A_U6",
+        "A_D1",
+        "A_D2",
+        "A_D3",
+        "A_D4",
+        "A_D5",
+        "A_D6",
+        "B_U1",
+        "B_U2",
+        "B_U3",
+        "B_U4",
+        "B_U5",
+        "B_U6",
+        "B_D1",
+        "B_D2",
+        "B_D3",
+        "B_D4",
+        "B_D5",
+        "B_D6"
+      ],
+      "keys": [
+        {
+          "label": "静候",
+          "sample": 0,
+          "at_ms": 0,
+          "hold_ms": 150
+        },
+        {
+          "label": "走神",
+          "sample": 60,
+          "at_ms": 600,
+          "hold_ms": 150
+        },
+        {
+          "label": "闻声",
+          "sample": 93,
+          "at_ms": 930,
+          "hold_ms": 120
+        },
+        {
+          "label": "盯住",
+          "sample": 137,
+          "at_ms": 1370,
+          "hold_ms": 70
+        },
+        {
+          "label": "是你吗",
+          "sample": 178,
+          "at_ms": 1780,
+          "hold_ms": 160
+        },
+        {
+          "label": "细看",
+          "sample": 213,
+          "at_ms": 2130,
+          "hold_ms": 0
+        },
+        {
+          "label": "迟疑",
+          "sample": 242,
+          "at_ms": 2420,
+          "hold_ms": 0
+        },
+        {
+          "label": "又响了",
+          "sample": 287,
+          "at_ms": 2870,
+          "hold_ms": 220
+        },
+        {
+          "label": "看左边",
+          "sample": 332,
+          "at_ms": 3320,
+          "hold_ms": 150
+        },
+        {
+          "label": "真的",
+          "sample": 379,
+          "at_ms": 3790,
+          "hold_ms": 100
+        },
+        {
+          "label": "是我呀",
+          "sample": 413,
+          "at_ms": 4130,
+          "hold_ms": 130
+        },
+        {
+          "label": "会意",
+          "sample": 479,
+          "at_ms": 4790,
+          "hold_ms": 0
+        },
+        {
+          "label": "忍不住",
+          "sample": 521,
+          "at_ms": 5210,
+          "hold_ms": 80
+        },
+        {
+          "label": "笑弯眼",
+          "sample": 566,
+          "at_ms": 5660,
+          "hold_ms": 360
+        },
+        {
+          "label": "抬眼",
+          "sample": 642,
+          "at_ms": 6420,
+          "hold_ms": 130
+        },
+        {
+          "label": "看你",
+          "sample": 699,
+          "at_ms": 6990,
+          "hold_ms": 170
+        },
+        {
+          "label": "余韵",
+          "sample": 768,
+          "at_ms": 7680,
+          "hold_ms": 0
+        },
+        {
+          "label": "静候",
+          "sample": 840,
+          "at_ms": 8400,
+          "hold_ms": 0
+        }
+      ],
+      "blinks": [
+        {
+          "start_ms": 290,
+          "duration_ms": 220
+        },
+        {
+          "start_ms": 2190,
+          "duration_ms": 180
+        },
+        {
+          "start_ms": 2530,
+          "duration_ms": 160
+        },
+        {
+          "start_ms": 4510,
+          "duration_ms": 210
+        },
+        {
+          "start_ms": 5650,
+          "duration_ms": 360
+        },
+        {
+          "start_ms": 7340,
+          "duration_ms": 260
+        }
+      ],
+      "files": {
+        "tracks/01_咦，叫我吗.json": "f32bf8b8b5f9b7ed6538e9ecebaa3ea07b5a0f6ab767e2cce22587c21c80dc94",
+        "samples/01_咦，叫我吗.npz": "14d3953d40d286017655dcd505912086c3a1cb96e828cf47fdab8b970dc71cba",
+        "samples/01_咦，叫我吗.quality.json": "6868daff290d67d72ba35d9f98b642902032f5791cd29a9c06c0beea50e63f50",
+        "previews/01_咦，叫我吗.mp4": "1a1cab8f6fd9b8436a658b3401a6a8aea48a4e166bbb2bf81699514043fc9b11"
+      }
+    },
+    {
+      "level": 2,
+      "name": "02_哼，逗你的",
+      "duration_ms": 9400,
+      "samples": 941,
+      "active_mask": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "active_axes": [
+        "jaw",
+        "A_Gaze_Yaw",
+        "A_Gaze_Pitch",
+        "A_Blink_Upper",
+        "A_Blink_Lower",
+        "B_Gaze_Yaw",
+        "B_Gaze_Pitch",
+        "B_Blink_Upper",
+        "B_Blink_Lower",
+        "A_U1",
+        "A_U2",
+        "A_U3",
+        "A_U4",
+        "A_U5",
+        "A_U6",
+        "A_D1",
+        "A_D2",
+        "A_D3",
+        "A_D4",
+        "A_D5",
+        "A_D6",
+        "B_U1",
+        "B_U2",
+        "B_U3",
+        "B_U4",
+        "B_U5",
+        "B_U6",
+        "B_D1",
+        "B_D2",
+        "B_D3",
+        "B_D4",
+        "B_D5",
+        "B_D6"
+      ],
+      "keys": [
+        {
+          "label": "正经",
+          "sample": 0,
+          "at_ms": 0,
+          "hold_ms": 150
+        },
+        {
+          "label": "察觉",
+          "sample": 38,
+          "at_ms": 380,
+          "hold_ms": 0
+        },
+        {
+          "label": "挑眉",
+          "sample": 94,
+          "at_ms": 940,
+          "hold_ms": 200
+        },
+        {
+          "label": "不许笑",
+          "sample": 149,
+          "at_ms": 1490,
+          "hold_ms": 130
+        },
+        {
+          "label": "哼",
+          "sample": 183,
+          "at_ms": 1830,
+          "hold_ms": 0
+        },
+        {
+          "label": "不理你",
+          "sample": 227,
+          "at_ms": 2270,
+          "hold_ms": 290
+        },
+        {
+          "label": "偷看",
+          "sample": 278,
+          "at_ms": 2780,
+          "hold_ms": 200
+        },
+        {
+          "label": "被发现",
+          "sample": 331,
+          "at_ms": 3310,
+          "hold_ms": 190
+        },
+        {
+          "label": "憋笑",
+          "sample": 394,
+          "at_ms": 3940,
+          "hold_ms": 0
+        },
+        {
+          "label": "凑近",
+          "sample": 438,
+          "at_ms": 4380,
+          "hold_ms": 160
+        },
+        {
+          "label": "预备",
+          "sample": 482,
+          "at_ms": 4820,
+          "hold_ms": 0
+        },
+        {
+          "label": "单眼眨",
+          "sample": 500,
+          "at_ms": 5000,
+          "hold_ms": 200
+        },
+        {
+          "label": "得意",
+          "sample": 548,
+          "at_ms": 5480,
+          "hold_ms": 180
+        },
+        {
+          "label": "笑出声",
+          "sample": 597,
+          "at_ms": 5970,
+          "hold_ms": 0
+        },
+        {
+          "label": "吸气",
+          "sample": 626,
+          "at_ms": 6260,
+          "hold_ms": 0
+        },
+        {
+          "label": "又笑",
+          "sample": 654,
+          "at_ms": 6540,
+          "hold_ms": 0
+        },
+        {
+          "label": "收声",
+          "sample": 688,
+          "at_ms": 6880,
+          "hold_ms": 0
+        },
+        {
+          "label": "和好",
+          "sample": 733,
+          "at_ms": 7330,
+          "hold_ms": 230
+        },
+        {
+          "label": "抿笑",
+          "sample": 806,
+          "at_ms": 8060,
+          "hold_ms": 220
+        },
+        {
+          "label": "收心",
+          "sample": 881,
+          "at_ms": 8810,
+          "hold_ms": 0
+        },
+        {
+          "label": "正经",
+          "sample": 940,
+          "at_ms": 9400,
+          "hold_ms": 0
+        }
+      ],
+      "blinks": [
+        {
+          "start_ms": 460,
+          "duration_ms": 190
+        },
+        {
+          "start_ms": 1890,
+          "duration_ms": 230
+        },
+        {
+          "start_ms": 3710,
+          "duration_ms": 250
+        },
+        {
+          "start_ms": 5850,
+          "duration_ms": 310
+        },
+        {
+          "start_ms": 6970,
+          "duration_ms": 230
+        },
+        {
+          "start_ms": 8560,
+          "duration_ms": 260
+        }
+      ],
+      "files": {
+        "tracks/02_哼，逗你的.json": "adffd6bdb1d846bf4b115b3a0cb34f626f36080340c2362c4190682c35b6e25b",
+        "samples/02_哼，逗你的.npz": "c1e5dff8d499bd4cb07ad1d3404da68798718d8fb4e582dcfe04c2eff36dfff1",
+        "samples/02_哼，逗你的.quality.json": "572c10a1a85b2e55888f44b91ce19b0e208a904e4c76fa20c3ead18f10f37466",
+        "previews/02_哼，逗你的.mp4": "c2e649bba1f7519530f802d357081a50f5e475a31dc208973da7ca76e4b08240"
+      }
+    },
+    {
+      "level": 3,
+      "name": "03_我才没睡",
+      "duration_ms": 11600,
+      "samples": 1161,
+      "active_mask": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "active_axes": [
+        "neck_yaw",
+        "neck_pitch",
+        "jaw",
+        "A_Gaze_Yaw",
+        "A_Gaze_Pitch",
+        "A_Blink_Upper",
+        "A_Blink_Lower",
+        "B_Gaze_Yaw",
+        "B_Gaze_Pitch",
+        "B_Blink_Upper",
+        "B_Blink_Lower",
+        "A_U1",
+        "A_U2",
+        "A_U3",
+        "A_U4",
+        "A_U5",
+        "A_U6",
+        "A_D1",
+        "A_D2",
+        "A_D3",
+        "A_D4",
+        "A_D5",
+        "A_D6",
+        "B_U1",
+        "B_U2",
+        "B_U3",
+        "B_U4",
+        "B_U5",
+        "B_U6",
+        "B_D1",
+        "B_D2",
+        "B_D3",
+        "B_D4",
+        "B_D5",
+        "B_D6"
+      ],
+      "keys": [
+        {
+          "label": "值班",
+          "sample": 0,
+          "at_ms": 0,
+          "hold_ms": 180
+        },
+        {
+          "label": "瞟一眼",
+          "sample": 57,
+          "at_ms": 570,
+          "hold_ms": 0
+        },
+        {
+          "label": "走神",
+          "sample": 126,
+          "at_ms": 1260,
+          "hold_ms": 0
+        },
+        {
+          "label": "发沉",
+          "sample": 186,
+          "at_ms": 1860,
+          "hold_ms": 0
+        },
+        {
+          "label": "打盹",
+          "sample": 226,
+          "at_ms": 2260,
+          "hold_ms": 0
+        },
+        {
+          "label": "撑住",
+          "sample": 265,
+          "at_ms": 2650,
+          "hold_ms": 170
+        },
+        {
+          "label": "眼皮沉",
+          "sample": 342,
+          "at_ms": 3420,
+          "hold_ms": 0
+        },
+        {
+          "label": "吸气",
+          "sample": 382,
+          "at_ms": 3820,
+          "hold_ms": 0
+        },
+        {
+          "label": "哈欠",
+          "sample": 448,
+          "at_ms": 4480,
+          "hold_ms": 170
+        },
+        {
+          "label": "呼气",
+          "sample": 502,
+          "at_ms": 5020,
+          "hold_ms": 0
+        },
+        {
+          "label": "合嘴",
+          "sample": 564,
+          "at_ms": 5640,
+          "hold_ms": 60
+        },
+        {
+          "label": "点瞌睡",
+          "sample": 622,
+          "at_ms": 6220,
+          "hold_ms": 0
+        },
+        {
+          "label": "睡着了",
+          "sample": 681,
+          "at_ms": 6810,
+          "hold_ms": 130
+        },
+        {
+          "label": "惊醒",
+          "sample": 727,
+          "at_ms": 7270,
+          "hold_ms": 0
+        },
+        {
+          "label": "弹起",
+          "sample": 751,
+          "at_ms": 7510,
+          "hold_ms": 90
+        },
+        {
+          "label": "定住",
+          "sample": 798,
+          "at_ms": 7980,
+          "hold_ms": 140
+        },
+        {
+          "label": "谁看见了",
+          "sample": 832,
+          "at_ms": 8320,
+          "hold_ms": 0
+        },
+        {
+          "label": "往右看",
+          "sample": 861,
+          "at_ms": 8610,
+          "hold_ms": 30
+        },
+        {
+          "label": "扫视",
+          "sample": 893,
+          "at_ms": 8930,
+          "hold_ms": 0
+        },
+        {
+          "label": "往左看",
+          "sample": 935,
+          "at_ms": 9350,
+          "hold_ms": 110
+        },
+        {
+          "label": "心虚",
+          "sample": 985,
+          "at_ms": 9850,
+          "hold_ms": 110
+        },
+        {
+          "label": "装乖",
+          "sample": 1039,
+          "at_ms": 10390,
+          "hold_ms": 120
+        },
+        {
+          "label": "坐好",
+          "sample": 1103,
+          "at_ms": 11030,
+          "hold_ms": 0
+        },
+        {
+          "label": "值班",
+          "sample": 1160,
+          "at_ms": 11600,
+          "hold_ms": 0
+        }
+      ],
+      "blinks": [
+        {
+          "start_ms": 670,
+          "duration_ms": 400
+        },
+        {
+          "start_ms": 1950,
+          "duration_ms": 540
+        },
+        {
+          "start_ms": 3990,
+          "duration_ms": 840
+        },
+        {
+          "start_ms": 6150,
+          "duration_ms": 1100
+        },
+        {
+          "start_ms": 8280,
+          "duration_ms": 180
+        },
+        {
+          "start_ms": 8630,
+          "duration_ms": 200
+        },
+        {
+          "start_ms": 10530,
+          "duration_ms": 330
+        }
+      ],
+      "files": {
+        "tracks/03_我才没睡.json": "e946a2c82b8c12dff854a92b524de8970cbff0e2ffd94ffb6f76e1f41f382e11",
+        "samples/03_我才没睡.npz": "e5a9ede5e24f1b447727c9862ec0587d9f7dea43aa16c7152a7ece12b7b12d77",
+        "samples/03_我才没睡.quality.json": "347eda3f56a9332acebec30397c968854a66c37ab3637b7f2308b72703c2a841",
+        "previews/03_我才没睡.mp4": "a9e37c7fbc2fd64483bccde6bf61e31b0b6e5b53251c8cb938cbfa85c129a8a1"
+      }
+    }
+  ]
+}

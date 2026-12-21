@@ -1,0 +1,103 @@
+{
+  "sole_z_m": {
+    "p003_foot": 0.0,
+    "p010_Mirrorfoot": 1.0408340855860843e-17
+  },
+  "control_hz": 50,
+  "corners": {
+    "poses": 8,
+    "mean_eye_deg": 0.13630728802323455,
+    "p95_worse_eye_deg": 0.3148036268994069,
+    "max_eye_deg": 0.32026514318964683,
+    "both_hit_pct": 100.0,
+    "both_unobstructed_pct": 100.0,
+    "max_optical_offset_deg": 36.33054096945268
+  },
+  "floor": {
+    "poses": 9,
+    "mean_eye_deg": 0.11216470260611532,
+    "p95_worse_eye_deg": 0.29273232581394143,
+    "max_eye_deg": 0.3046608109318185,
+    "both_hit_pct": 100.0,
+    "both_unobstructed_pct": 100.0,
+    "max_optical_offset_deg": 36.15893241528896
+  },
+  "random": {
+    "poses": 512,
+    "mean_eye_deg": 0.08600452203938375,
+    "p95_worse_eye_deg": 0.2369257218573072,
+    "max_eye_deg": 0.29938721054861683,
+    "both_hit_pct": 100.0,
+    "both_unobstructed_pct": 100.0,
+    "max_optical_offset_deg": 36.33515680307296
+  },
+  "jumps": {
+    "count": 16,
+    "settled": 16,
+    "median_s": 0.12,
+    "max_s": 0.18
+  },
+  "moving_12s": {
+    "poses": 600,
+    "mean_eye_deg": 0.12023046579142103,
+    "p95_worse_eye_deg": 0.26813868166247184,
+    "max_eye_deg": 0.34064809322213163,
+    "both_hit_pct": 100.0,
+    "both_unobstructed_pct": 100.0,
+    "max_optical_offset_deg": 36.491012241206136
+  },
+  "cad": {
+    "poses": 2329,
+    "pair_warnings": 0,
+    "min_lid_margin_mm": 11.562944350191511,
+    "max_locked_motion_rad": 0.0,
+    "max_equality_residual": 2.220446049250313e-16,
+    "limit_violations": 5,
+    "max_abs_deg": [
+      11.794603275619204,
+      5.924110389835174,
+      9.504439552609865,
+      12.799349001478182,
+      11.532280537810259,
+      12.80205431217219,
+      11.735349766380079
+    ]
+  },
+  "blink_36s": {
+    "events": 13,
+    "active_frames": 176,
+    "closed_frames": 38,
+    "full_closures": 13,
+    "mean_max_closure": 1.0,
+    "min_lid_guard_mm": 3.6375292606441976,
+    "pair_warnings": 0,
+    "limit_violations": 0,
+    "locked_peak_rad": 0.0,
+    "hit_outside_blink_pct": 96.24384236453201
+  },
+  "test_limits": {
+    "max_abs_deg": [
+      11.835205078125,
+      5.9240264892578125,
+      8.426606178283691,
+      12.948955535888672,
+      11.865531921386719,
+      12.862956047058105,
+      11.947626113891602
+    ],
+    "over_frames": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    "total_frames": 128000
+  },
+  "gpu_cpu_peak_diff_deg_nm": [
+    0.009780141843150191,
+    0.008801297821172227
+  ]
+}

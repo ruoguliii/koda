@@ -1,8 +1,10 @@
 # KODA Motion Editor
 
-[打开动作编辑器](https://ruoguliii.github.io/koda/) · [English](https://ruoguliii.github.io/koda/?lang=en) · [当前桌面轨迹](https://ruoguliii.github.io/koda/?track=poses)
+[打开动作编辑器](https://ruoguli.info/koda/) · [English](https://ruoguli.info/koda/?lang=en) · [当前桌面轨迹](https://ruoguli.info/koda/?track=poses)
 
-浏览器中的 KODA 三维装配与表情编辑器。需要支持 WebGL 2 和 gzip 解压流的现代浏览器。通过静态 HTTP 服务打开目录首页，所有资源均使用相对路径，可用于 GitHub Pages 项目路径 `/koda/`。
+在浏览器中编辑 KODA 的眼部表情、眨眼和全身关键帧。需要支持 WebGL 2 和 gzip 解压流的现代浏览器。
+
+在仓库根目录运行 `python -m http.server 8000 --bind 127.0.0.1`，然后打开 [本地编辑器](http://127.0.0.1:8000/)。网页只依赖根目录的静态资源，无需安装桌面版或连接机器人。
 
 点击「播放」查看 **Head turn and blink**，共 11.60 秒、22 个关键帧和 7 次眨眼。在「时间轴」下拉菜单中可选择 3 个桌面轨迹文件、`poses.json` 中的当前动画、两组各 3 段的动画短片，或新建空白时间轴。链接参数 `?track=poses` 可直达当前动画，`?lang=en&view=all` 可打开英文整机视图。
 
@@ -14,3 +16,13 @@
 4. 表情库的保存和修改只写入当前浏览器。关闭网页前请导出 JSON，以保留时间轴和完整表情库。可导入桌面版 v1 至 v7 文件，选择只加载轨迹或完整打开。网页导出 v7 文件，包含循环次数。导入和编辑均在本机完成。
 
 本项目用于可视化检查，不控制实机。异常折叠状态可能产生明显的局部几何偏差。发布后，外壳和内部零件网格、装配参数、运动与形变算法、示例动作和图标均可被访问者下载。
+
+## 代码与数据
+
+- [桌面编辑器与 MuJoCo](koda_code_base/) 包含程序、关节与电机配置、检查结果及训练示例。完整桌面渲染需要自行提供私有几何文件。网页直接使用仓库已有的渲染资源。
+- [表情和时间轴](koda_code_base/user/) 与 [动作素材](koda_code_base/performances/) 是网页演示的数据来源。
+- 在仓库根目录使用 Node.js 22.12 或更高版本运行 `node tools/test-motion.mjs` 测试动画播放与导入导出。运行 `node tools/sync-motion.mjs` 检查桌面动作与网页是否一致。确认后加 `--write` 更新 `model.json` 中的表情与轨迹。同步脚本不会读取 CAD 或重新生成网格。
+
+## 发布
+
+GitHub Pages 从 `gh-pages` 分支的根目录部署。仅发布根目录中的网页文件、图标和运行资源。项目源码、训练数据与影片保留在 `main`，网页加载不依赖这些目录。

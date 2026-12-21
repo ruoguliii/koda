@@ -1,0 +1,130 @@
+[
+  {
+    "motor": "AK70-9 KV60-20",
+    "link": "link4-1",
+    "seat_mate": "重合63",
+    "joint": "left_hip_yaw",
+    "motor_local_xz_mm": [
+      10.5,
+      1.2
+    ],
+    "link_y_bounds_mm": [
+      -14.49517,
+      -9.5
+    ],
+    "output_sheet_y_mm": -9.5,
+    "sheet_depth_into_link_mm": 0.0
+  },
+  {
+    "motor": "AK70-9 KV60-4",
+    "link": "link3-1",
+    "seat_mate": "重合22",
+    "joint": "left_hip_roll",
+    "motor_local_xz_mm": [
+      10.5,
+      1.2
+    ],
+    "link_y_bounds_mm": [
+      -12.5,
+      -9.5
+    ],
+    "output_sheet_y_mm": -9.5,
+    "sheet_depth_into_link_mm": 0.0
+  },
+  {
+    "motor": "AK70-9 KV60-3",
+    "link": "link2-1",
+    "seat_mate": "重合20",
+    "joint": "left_hip_pitch",
+    "motor_local_xz_mm": [
+      10.5,
+      1.2
+    ],
+    "link_y_bounds_mm": [
+      -13.5,
+      -9.5
+    ],
+    "output_sheet_y_mm": -9.5,
+    "sheet_depth_into_link_mm": 0.0
+  },
+  {
+    "motor": "AK70-9 KV60-1",
+    "link": "link1-1",
+    "seat_mate": "重合15",
+    "joint": "left_knee_pitch",
+    "motor_local_xz_mm": [
+      10.5,
+      1.2
+    ],
+    "link_y_bounds_mm": [
+      -14.5,
+      -9.5
+    ],
+    "output_sheet_y_mm": -9.5,
+    "sheet_depth_into_link_mm": 0.0
+  },
+  {
+    "motor": "AK70-9 KV60-21",
+    "link": "Mirrorlink4-2",
+    "seat_mate": "重合64",
+    "joint": "right_hip_yaw",
+    "motor_local_xz_mm": [
+      10.5,
+      1.2
+    ],
+    "link_y_bounds_mm": [
+      -16.99517,
+      -9.0
+    ],
+    "output_sheet_y_mm": -9.5,
+    "sheet_depth_into_link_mm": 0.5
+  },
+  {
+    "motor": "AK70-9 KV60-17",
+    "link": "Mirrorlink3-2",
+    "seat_mate": "重合35",
+    "joint": "right_hip_roll",
+    "motor_local_xz_mm": [
+      10.5,
+      1.2
+    ],
+    "link_y_bounds_mm": [
+      -12.5,
+      -9.5
+    ],
+    "output_sheet_y_mm": -9.5,
+    "sheet_depth_into_link_mm": 0.0
+  },
+  {
+    "motor": "AK70-9 KV60-16",
+    "link": "Mirrorlink2-3",
+    "seat_mate": "重合34",
+    "joint": "right_hip_pitch",
+    "motor_local_xz_mm": [
+      10.5,
+      1.2
+    ],
+    "link_y_bounds_mm": [
+      -13.5,
+      -9.5
+    ],
+    "output_sheet_y_mm": -9.5,
+    "sheet_depth_into_link_mm": 0.0
+  },
+  {
+    "motor": "AK70-9 KV60-15",
+    "link": "Mirrorlink1-2",
+    "seat_mate": "重合32",
+    "joint": "right_knee_pitch",
+    "motor_local_xz_mm": [
+      10.5,
+      1.2
+    ],
+    "link_y_bounds_mm": [
+      -18.5,
+      -9.5
+    ],
+    "output_sheet_y_mm": -9.5,
+    "sheet_depth_into_link_mm": 0.0
+  }
+]

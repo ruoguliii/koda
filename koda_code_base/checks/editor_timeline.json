@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "name_time_seconds": [
+    4,
+    3.9,
+    3.8
+  ],
+  "cancel": true,
+  "occupied_time_protected": true,
+  "seek_keeps_keys": true,
+  "drag_keeps_cursor": true,
+  "drag_reorders": true,
+  "move_first": true,
+  "loop_wrap": true,
+  "archive_reload": true,
+  "compact": true,
+  "blink_on_rail": true,
+  "popup": true,
+  "delete_placement_only": true,
+  "close_timeline": true,
+  "finite_loops": true,
+  "resume_loop": true,
+  "round_trips": true,
+  "hold_playback": true,
+  "blink_edit": true,
+  "linked_times": true,
+  "blink_caption": "\u7728\u773c",
+  "blink_width_ratio": 10.0
+}

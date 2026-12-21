@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Koda 单件眼白 · 双眼复核</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1160px;padding:30px 26px 60px;background:#f3f6f9;font:16px/1.65 system-ui,"Microsoft Yahei",sans-serif;color:#142739}
+header{display:flex;gap:13px;align-items:center}b.logo{border-radius:13px;background:#ffd13b;padding:2px 14px;font-size:28px}
+h1{margin:0;font-size:26px}header span{margin-left:auto;color:#236356;font-weight:600}h2{font-size:21px;margin:28px 0 8px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}button{padding:8px 14px;background:white;font:inherit;border-radius:7px;border:1px solid #c6d1da;color:#243748;cursor:pointer}
+button[aria-pressed=true]{color:white;border-color:#006f63;background:#006f63}button:focus-visible{outline:3px solid #dd9f0d}
+section{display:grid;grid-template-columns:1fr 1fr;gap:14px}figure{margin:0;background:#fff;border-radius:12px;overflow:hidden}figcaption{display:flex;padding:11px 16px;justify-content:space-between;gap:6px;flex-wrap:wrap;font-weight:600}img{width:100%;display:block}p{margin:8px 0;color:#415767}small{color:#546a7b;font-size:14px}#expr{width:min(760px,100%);margin:auto}a{color:#006f63}footer{margin-top:24px;border-top:1px solid #c5d2da;padding-top:14px}
+@media(max-width:690px){section{grid-template-columns:1fr}header span{display:none}body{padding:18px 14px}h1{font-size:22px}}
+</style>
+<header><b class="logo">K</b><h1>Koda 单件眼白 · 双眼复核</h1><span>MuJoCo · 46 个独立输入</span></header>
+<h2>相同视角下的眼白覆盖</h2>
+<nav id="angles"></nav>
+<section>
+<figure><img id="old" alt="原眼白"><figcaption>修改前 <span id="gap"></span></figcaption></figure>
+<figure><img id="now" alt="扩大后的单件眼白"><figcaption>单件眼白 <span id="margin"></span></figcaption></figure>
+</section>
+<p>画面右侧是左眼 A，右眼 B 保持中位。两张图使用相同的 MuJoCo 相机和关节输入。新版眼白沿原球面延伸，相机固定槽与眼白连为一体。</p>
+<small>数值按标称睁眼开口沿头部前向投影到眼白零件的 XZ 平面计算。水平和俯仰各在 ±15° 内每隔 1° 取样，每眼共 961 组。A、B 两眼的最小覆盖余量分别为 0.266、0.273 mm。覆盖余量与机械间隙分开计算。</small>
+<h2>齿条牵引与闭眼避让</h2>
+<nav id="poses"></nav>
+<figure id="expr"><img id="face" alt="MuJoCo 双眼表情"><figcaption id="note"></figcaption></figure>
+<p>前七项只改变两眼的 24 根齿条。最后一项展示水平回中、俯视 7° 后闭合上下硬眼睑的结果。各图来自实际 MuJoCo 渲染，表情材料参数尚待标定。</p>
+<footer><b>动作检查要点</b>
+<p>双眼过度内收时，眼白边缘有干涉风险。正视时直接将上睑闭合至 30° 会与眼白干涉。请用装配检查器的“闭眼避让”，或在专用原生查看器按 8。同侧 U1 归零时，A_D1 达到 +18.65° 或 B_D1 达到 −18.65° 会出现端块冲突。极端表情有局部高应变，不能直接当作实机训练目标。</p>
+<a href="../coverage.svg">轮廓图</a>　<a href="../sclera_coverage.json">眼白覆盖</a>　<a href="../sclera_clearance_final.json">支架间隙</a>　<a href="../cloth.json">弹性网格</a>　<a href="frames.json">输入角与应变</a></footer>
+<script>
+const by=id=>document.getElementById(id);
+function pick(id,list,show){const panel=by(id);list.forEach(([label,key,details])=>{const b=document.createElement('button');b.textContent=label;b.onclick=()=>{for(let item of panel.children)item.setAttribute('aria-pressed',String(item===b));show(label,key,details)};panel.appendChild(b)});panel.firstChild.click()}
+pick('angles',[['水平 +15°','Yaw',['11.61','2.28']],['水平 +1.79° · 俯仰 −15°','Pitch',['8.55','0.89']],['双轴极限 · +15° / −15°','Corner',['16.85','0.89']]],(label,key,mm)=>{
+    by('old').src='original_'+key.toLowerCase()+'.png';
+    by('now').src=key+'.png';
+    by('gap').textContent='投影缺口 '+mm[0]+' mm';
+    by('margin').textContent='覆盖余量 '+mm[1]+' mm';
+});
+pick('poses',[['中位','Neutral'],['生气','Angry'],['俏皮','Flirty'],['好奇','Curious'],['恳求','Pleading'],['弯月','Crescent'],['微笑','Smiling'],['闭眼避让','Closed']],(label,key)=>{by('face').src=key+'.png';by('note').textContent=label+' · '+(key==='Closed'?'上下眼睑闭合 30° / 18°':'双眼对称输入')});
+</script></html>

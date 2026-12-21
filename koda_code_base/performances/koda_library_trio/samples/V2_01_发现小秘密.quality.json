@@ -1,0 +1,145 @@
+{
+  "source": "V2_01_发现小秘密.json",
+  "hz": 100,
+  "samples": 761,
+  "duration_s": 7.6,
+  "loop": true,
+  "ping_pong": false,
+  "blink_events": 4,
+  "label_type": "interpolated kinematics and simulated skin, no control targets",
+  "sampling": "Inclusive endpoints. Blink mask uses [start,end). Eye order A,B. Eye closed requires both lid angles >=95% of full travel. qvel is finite-differenced with one-sided ends or a periodic seam. Skin uses actual sample dt and estimated material. Margins are envelope guards.",
+  "rim_metrics": "V10 XZ projection, 56 points numbered from 0. Segment i starts at i. Gap is upper Z minus lower Z at i and 56-i, i=1..27, inner i=4..24.",
+  "valid": true,
+  "invalid_samples": 0,
+  "risk_windows_s": {},
+  "min_lid_margin_mm": {
+    "A_Upper": {
+      "value": 5.271614416570235,
+      "time_s": 0.4
+    },
+    "A_Lower": {
+      "value": 3.877040002759313,
+      "time_s": 0.4
+    },
+    "B_Upper": {
+      "value": 5.267999101260767,
+      "time_s": 0.4
+    },
+    "B_Lower": {
+      "value": 3.8705772140455155,
+      "time_s": 0.4
+    }
+  },
+  "min_input_margin_deg": {
+    "value": 0.0,
+    "time_s": 0.0,
+    "name": "jaw"
+  },
+  "max_equality_residual_m_or_rad": {
+    "value": 8.992806499463768e-15,
+    "time_s": 2.73
+  },
+  "max_strain": {
+    "value": 2.5689393705345314,
+    "time_s": 4.51,
+    "name": "B"
+  },
+  "max_compression": {
+    "value": 0.49517956280330017,
+    "time_s": 6.18,
+    "name": "B"
+  },
+  "min_pad_gap_mm": {
+    "value": 30.27162748198309,
+    "time_s": 6.15,
+    "name": "A"
+  },
+  "max_weld_error_mm": {
+    "value": 1.925452535378704e-06,
+    "time_s": 0.87,
+    "name": "A"
+  },
+  "max_rim_crossings": {
+    "value": 0.0,
+    "time_s": 0.0,
+    "name": "A"
+  },
+  "max_flipped_faces": {
+    "value": 0.0,
+    "time_s": 0.0,
+    "name": "A"
+  },
+  "max_input_step_deg": {
+    "value": 6.8270476376408045,
+    "time_s": 3.01,
+    "name": "A_Blink_Upper"
+  },
+  "active_input_count": 32,
+  "max_simultaneous_inputs": {
+    "value": 32.0,
+    "time_s": 6.62
+  },
+  "max_abs_neck_deg": {
+    "neck_yaw": {
+      "value": 0.0,
+      "time_s": 0.0
+    },
+    "neck_roll": {
+      "value": 0.0,
+      "time_s": 0.0
+    },
+    "neck_pitch": {
+      "value": 0.0,
+      "time_s": 0.0
+    }
+  },
+  "max_abs_legs_deg": {
+    "value": 0.0,
+    "time_s": 0.0,
+    "name": "left_hip_yaw"
+  },
+  "max_abs_jaw_deg": {
+    "value": 0.0,
+    "time_s": 0.0
+  },
+  "max_rim_turn_deg": {
+    "value": 28.305486189877822,
+    "time_s": 4.51,
+    "name": "A",
+    "point": 48
+  },
+  "min_rim_segment_mm": {
+    "value": 1.4024795082386998,
+    "time_s": 4.51,
+    "name": "A",
+    "point": 31
+  },
+  "min_rim_gap_mm": {
+    "value": 3.9990846812461847,
+    "time_s": 1.27,
+    "name": "A",
+    "point": 1
+  },
+  "min_inner_rim_gap_mm": {
+    "value": 15.789634284584633,
+    "time_s": 4.51,
+    "name": "A",
+    "point": 24
+  },
+  "min_nonadjacent_segment_mm": {
+    "value": 1.4024795082386998,
+    "time_s": 4.51,
+    "name": "A",
+    "segments": [
+      30,
+      32
+    ]
+  },
+  "max_rim_step_mm": {
+    "value": 0.6996681950539342,
+    "time_s": 4.2,
+    "name": "A"
+  },
+  "endpoint_delta_deg": 0.0,
+  "endpoint_rim_delta_mm": 8.001812280823059e-13
+}

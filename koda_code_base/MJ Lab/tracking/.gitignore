@@ -1,0 +1,6 @@
+.mjlab/
+wandb/
+__pycache__/
+*.tmp
+*.log
+runs/

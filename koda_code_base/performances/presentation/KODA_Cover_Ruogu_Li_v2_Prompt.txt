@@ -1,0 +1,13 @@
+Use case: precise-object-edit. This is a very precise typography edit of the supplied finished KODA presentation cover. Return ONE full-bleed 16:9 landscape cover. Use the input as the base, preserve its exact design. Make only these two changes in the LEFT text column.
+
+1. Recolor exactly FOUR individual glyphs, which are already bold uppercase letters within the 3-line white subtitle, to solid rich golden yellow matching the KODA logo (#FFCA28). The entire exact three lines must still read:
+K-Shot Learning for
+Open-Ended Generation
+of Diverse Actions
+In line 1, just the capital K in K-Shot is yellow. The rest "-Shot Learning for" stays white.
+In line 2, just the capital O in Open-Ended is yellow. The rest "pen-Ended Generation" stays white. Pay particular attention that G in Generation MUST be WHITE.
+In line 3, 'of ' is white, capital D is yellow, 'iverse ' is white, capital A is yellow, 'ctions' is white. D and A BOTH yellow. Thus there are exactly four isolated golden-yellow letters spelling K O D A among the white subtitle text. No highlight boxes or effects, just color the letters. Preserve all current character sizes, word spacing, spelling, font, line breaks, weight and alignment.
+
+2. Move the existing yellow byline "Presenter: Ruogu Li" DOWN substantially, to near the very bottom-left of the slide, with only a 5% bottom margin below the bottom of the letters. Keep the byline spelled exactly "Presenter: Ruogu Li" in the same size, same yellow and same left alignment. Move its short yellow horizontal rule down together with it, as one footer group with the original spacing between line and byline. Create a visibly generous empty gap between the three-line subtitle and the footer rule. Place the baseline of the byline at ~94% of image height; the rule at ~84%. No ghost or duplicate of old footer.
+
+LOCK EVERYTHING ELSE: All of the right half with the angry 3D robot duck, its pose, gaze, cream bill, black hair feathers, mechanical legs, composition, frame edges and navy background must stay just as in the original. The yellow logo with the black duck and large KODA wordmark on the top left stay unchanged. No new elements or words.

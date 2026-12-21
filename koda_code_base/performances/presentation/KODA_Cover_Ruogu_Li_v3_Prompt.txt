@@ -1,0 +1,12 @@
+Precise typography edit to the supplied KODA title slide. The finished artwork is one widescreen horizontal 16:9 slide, same framing, same exact character, no border. Use the supplied cover as a locked base. Change ONLY the subtitle typography and the small presenter credit.
+
+CRITICAL: typeset the subtitle in exactly TWO equal-width lines instead of the previous three lines. Reduce the subtitle font size to approximately 63% of the old subtitle size so the text fits in a narrower block, similar to the width of the yellow logo plus KODA wordmark above. Every word must appear exactly once, all in the following two lines with exactly this single line break:
+
+K-Shot Learning for Open-Ended
+Generation of Diverse Actions
+
+Line 1 starts with K-Shot and ends with Open-Ended. Line 2 starts with Generation and ends with Actions. Both lines start at the SAME left edge as the yellow logo, about 6.3% of canvas width. Both lines must END flush at exactly the same right edge, at approximately 46-47% of the full canvas width, under the right end of the KODA wordmark. Fully justify BOTH lines by subtly increasing the tracking and word spacing of the shorter second line. Keep one consistent font size across these two lines. This should leave a wide comfortable gutter of completely blank navy background, about 10% of slide width, before the duck face. No third line. Keep a clean gap between the large KODA wordmark and these two subtitle lines. Aim for airy, even leading and a compact rectangle of type.
+Retain the four individually colored bold yellow initials in the sentence. On line 1 only the initial K in K-Shot and the initial O in Open-Ended are golden yellow. On line 2 only the initial D in Diverse and the initial A in Actions are golden yellow. ALL other letters including the entire word Generation and both hyphens are white. Exact same modern sans serif. No new punctuation, no added text.
+Keep the original bottom left credit "Presenter: Ruogu Li" in gold, reduce the entire byline type size by 25% so it is visibly smaller than the new subtitle text. Retain its original left margin and bottom margin. Keep the short gold horizontal rule directly above it. Maintain generous empty navy space below the two subtitle lines and above the footer.
+
+Preserve the exact original big yellow KODA letters and rounded-square black duck logo, the entire angry 3D yellow duck robot, eyes, pupils, feathers, bill, visible mechanical joints, positions, sizes and navy gradient lighting. No changes to other artwork.

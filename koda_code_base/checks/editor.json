@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "pairs": 21,
+  "expressions": 8,
+  "linked_save": true,
+  "linked_rename": true,
+  "delete_detaches": true,
+  "frame_times_ms": [
+    0,
+    400,
+    800,
+    980
+  ],
+  "duration_ms": 1100,
+  "drop": true,
+  "time_entry": true,
+  "retime": true,
+  "loop": true,
+  "poses_checked": 40,
+  "paused_at_ms": 160,
+  "rendered": 60,
+  "roundtrip": true,
+  "long_sequence_frames": 13,
+  "second_inspector": true,
+  "direct_preset": true,
+  "playback_interrupt": true,
+  "rack_interpolation": true,
+  "direct_save": true,
+  "discard_unsaved": true,
+  "named_creation": true
+}

@@ -1,0 +1,65 @@
+{
+  "mujoco": "4.2.0",
+  "source_instances": 720,
+  "unique_parts": 192,
+  "visual_assets": 198,
+  "corrected_submeshes": 20,
+  "mesh_bidir_max_mm": 1.7202694128939283e-05,
+  "Koda_CAD": {
+    "max_placement_error_mm": 4.7574204808241544e-11,
+    "min_m": [
+      -0.19986198546586675,
+      -0.20293557738623813,
+      -4.0934037409678936e-11
+    ],
+    "max_m": [
+      0.3719840841196311,
+      0.20293557834958742,
+      0.7335379413509244
+    ],
+    "nv": 1,
+    "nu": 0,
+    "neq": 0,
+    "ngeom": 799,
+    "keyframes": {
+      "home": {
+        "independent": 1,
+        "rank": 0,
+        "equality_error_SI": 0.0,
+        "drift_rad_after_1000_steps": 0.0
+      }
+    }
+  },
+  "Koda": {
+    "max_placement_error_mm": 4.7574204808241544e-11,
+    "min_m": [
+      -0.19986198546586675,
+      -0.20293557738623813,
+      -4.0934037409678936e-11
+    ],
+    "max_m": [
+      0.3719840841196311,
+      0.20293557834958742,
+      0.7335379413509244
+    ],
+    "nv": 78,
+    "nu": 46,
+    "neq": 28,
+    "ngeom": 799,
+    "keyframes": {
+      "home": {
+        "independent": 46,
+        "rank": 32,
+        "equality_error_SI": 0.0,
+        "drift_rad_after_1000_steps": 0.0
+      },
+      "inspection": {
+        "independent": 46,
+        "rank": 32,
+        "equality_error_SI": 9.992007221626409e-16,
+        "drift_rad_after_1000_steps": 0.0
+      }
+    }
+  },
+  "passed": true
+}

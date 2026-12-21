@@ -1,0 +1,6 @@
+# Conda koda / Python 3.10, interactive MJCF viewer
+mujoco==3.17.0
+numpy==2.2.6
+PySide6-Essentials==6.12.1
+scipy==1.15.3
+Pillow==12.3.0

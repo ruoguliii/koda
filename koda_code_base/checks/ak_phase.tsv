@@ -1,0 +1,14 @@
+joint	layer	motor	plate	axis	correction_deg	screw_holes_used	output_screw_circle_radius_mm	plate_screw_circle_radius_mm	screw_hole_max_before_mm	screw_hole_max_after_mm	pins	pin_max_before_mm	pin_max_after_mm	screws_present	screw_to_thread_max_mm
+left_hip_yaw	top	AK70-9 KV60-20	link4-1	local +Y	8.88383	6	12.5	12.5	1.93621	1e-06	0			0	
+left_hip_roll	top	AK70-9 KV60-4	link3-1	local +Y	8.88383	4	12.5	12.198061	1.936368	0.30194	0			0	
+left_hip_pitch	top	AK70-9 KV60-3	link2-1	local +Y	-6.11617	6	12.5	12.5	1.333708	1e-06	0			0	
+left_knee_pitch	top	AK70-9 KV60-1	link1-1	local +Y	9.486954	6	12.5	12.5	2.067369	1e-06	0			0	
+left_ankle_pitch	top	AK45-36 V3.0 KV80-6	link1-1	local +Y	0.603125	6	13.5	13.5	0.142107	0.0	3	0.126318	0.0	0	
+right_hip_yaw	top	AK70-9 KV60-21	Mirrorlink4-2	local +Y	23.88383	6	12.5	12.5	5.172999	0.0	0			0	
+right_hip_roll	top	AK70-9 KV60-17	Mirrorlink3-2	local +Y	8.88383	4	12.5	12.198061	1.936368	0.30194	0			0	
+right_hip_pitch	top	AK70-9 KV60-16	Mirrorlink2-3	local +Y	-21.11617	6	12.5	12.5	4.580806	1e-06	0			0	
+right_knee_pitch	top	AK70-9 KV60-15	Mirrorlink1-2	local +Y	-21.719295	6	12.5	12.5	4.710096	1e-06	0			0	
+right_ankle_pitch	top	AK45-36 V3.0 KV80-8	Mirrorlink1-2	local +Y	59.396875	6	13.5	13.5	0.142107	0.0	3	11.89044	0.0	0	
+neck_yaw	h6	AK45-36 V3.0 KV80-1	H6N_YawRollSeat_R4-1	local +Y	0.0	6	13.5	13.5	1e-06	1e-06	3	1e-06	1e-06	6	0.0
+neck_roll	yaw	AK45-36 V3.0 KV80-1	H6N_RollPitchSeat_R5-1	local +Y	0.0	6	13.5	13.499994	1.2e-05	1.2e-05	3	1.9e-05	1.9e-05	6	1e-06
+neck_pitch	neck	AK45-36 V3.0 KV80-1	H6N_PitchYoke_R4-1	local +Y	0.0	6	13.5	13.500005	1.4e-05	1.4e-05	3	1.9e-05	1.9e-05	6	2e-06

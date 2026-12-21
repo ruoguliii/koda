@@ -1,0 +1,95 @@
+{
+  "units": "mm and degrees",
+  "gaze_increment_deg": 1,
+  "allowance_mm": 0.3,
+  "note": "Positive values are conservative separation margins. Negative values flag risk, not penetration depth.",
+  "A": {
+    "zero_gaze_closed_overlap": {
+      "fork": "p172",
+      "eye": "p158",
+      "xyz_mm": [
+        -40.08353043543933,
+        -75.69540576343266,
+        50.2942471877809
+      ],
+      "ray_mm": [
+        -0.3172789902421853,
+        0.34045297509392036
+      ]
+    },
+    "linked_sweep": {
+      "Upper": {
+        "samples": 6929,
+        "min_guard_mm": 2.7356470875925187,
+        "interpolation_reserve_mm": 0.05813312493539464,
+        "lower_bound_mm": 2.677513962657124
+      },
+      "Lower": {
+        "samples": 6929,
+        "min_guard_mm": 3.8770393959238474,
+        "interpolation_reserve_mm": 0.054657813779144165,
+        "lower_bound_mm": 3.822381582144703
+      }
+    },
+    "linkage_rmax_61_blink_samples_mm": 89.16294736750883,
+    "moving_rmax_mm": 99.74883962409353,
+    "band_radial_gap_bound_mm": 5.241469261461987,
+    "moving_rack_plane_gap_bound_mm": 5.159931499822967,
+    "open_sample_min_margin_mm": 2.7356470875925156,
+    "centered_closed_pitch_minus7_mm": [
+      5.271614023303376,
+      3.877039395923849
+    ],
+    "centered_closed_pitch_zero_mm": [
+      -5.811016080752505,
+      15.094356757123077
+    ]
+  },
+  "B": {
+    "zero_gaze_closed_overlap": {
+      "fork": "p189",
+      "eye": "p184",
+      "xyz_mm": [
+        40.07561246364852,
+        -75.69634233714808,
+        50.302542430909156
+      ],
+      "ray_mm": [
+        -0.32191457271723756,
+        0.34965577927415914
+      ]
+    },
+    "linked_sweep": {
+      "Upper": {
+        "samples": 6929,
+        "min_guard_mm": 2.7334750447762004,
+        "interpolation_reserve_mm": 0.05813391341059213,
+        "lower_bound_mm": 2.675341131365608
+      },
+      "Lower": {
+        "samples": 6929,
+        "min_guard_mm": 3.8705772957438622,
+        "interpolation_reserve_mm": 0.054658555117762415,
+        "lower_bound_mm": 3.8159187406261
+      }
+    },
+    "linkage_rmax_61_blink_samples_mm": 89.1629473695895,
+    "moving_rmax_mm": 99.75019254441409,
+    "band_radial_gap_bound_mm": 5.2401162919524324,
+    "moving_rack_plane_gap_bound_mm": 5.160464525480375,
+    "open_sample_min_margin_mm": 2.7334750447762,
+    "centered_closed_pitch_minus7_mm": [
+      5.267998112978252,
+      3.8705772957438755
+    ],
+    "centered_closed_pitch_zero_mm": [
+      -5.813948394183586,
+      15.100569287712485
+    ]
+  },
+  "viewer": {
+    "poses": 224,
+    "peak_margin_difference_mm": 2.908662445122445e-06,
+    "mean_compute_us": 237.78559999846038
+  }
+}

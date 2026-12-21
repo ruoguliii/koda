@@ -1,0 +1,11 @@
+*.pt binary
+*.npz binary
+*.zip binary
+*.gz binary
+*.ttf binary
+*.mp4 binary
+*.m4a binary
+*.wav binary
+*.png binary
+*.jpg binary
+*.cmd text eol=crlf

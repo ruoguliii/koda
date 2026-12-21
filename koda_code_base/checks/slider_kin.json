@@ -1,0 +1,429 @@
+{
+  "passed": true,
+  "mujoco": "3.17.0",
+  "measured_inputs": 46,
+  "poses": 3130,
+  "max_equality_SI": 1.5987211554602254e-14,
+  "max_input_error_deg": 3.552713678800501e-15,
+  "max_inspection_key_error_rad": 4.621303340002214e-15,
+  "mixed_random_poses": 100,
+  "rack_presets": 7,
+  "mean_set_angles_ms": 0.0747176996729234,
+  "scope": "Visual kinematics. Does not test interference or certify travel.",
+  "inputs": {
+    "left_hip_yaw": {
+      "range_deg": [
+        -20,
+        20
+      ],
+      "samples": 41,
+      "residual": 0.0,
+      "maximum_hinge_step_deg": 1.0000000000000013
+    },
+    "left_hip_roll": {
+      "range_deg": [
+        -20,
+        20
+      ],
+      "samples": 41,
+      "residual": 0.0,
+      "maximum_hinge_step_deg": 1.0000000000000013
+    },
+    "left_hip_pitch": {
+      "range_deg": [
+        -20,
+        20
+      ],
+      "samples": 41,
+      "residual": 0.0,
+      "maximum_hinge_step_deg": 1.0000000000000013
+    },
+    "left_knee_pitch": {
+      "range_deg": [
+        -30,
+        30
+      ],
+      "samples": 41,
+      "residual": 0.0,
+      "maximum_hinge_step_deg": 1.5000000000000022
+    },
+    "left_ankle_pitch": {
+      "range_deg": [
+        -20,
+        20
+      ],
+      "samples": 41,
+      "residual": 0.0,
+      "maximum_hinge_step_deg": 1.0000000000000013
+    },
+    "right_hip_yaw": {
+      "range_deg": [
+        -20,
+        20
+      ],
+      "samples": 41,
+      "residual": 0.0,
+      "maximum_hinge_step_deg": 1.0000000000000013
+    },
+    "right_hip_roll": {
+      "range_deg": [
+        -20,
+        20
+      ],
+      "samples": 41,
+      "residual": 0.0,
+      "maximum_hinge_step_deg": 1.0000000000000013
+    },
+    "right_hip_pitch": {
+      "range_deg": [
+        -20,
+        20
+      ],
+      "samples": 41,
+      "residual": 0.0,
+      "maximum_hinge_step_deg": 1.0000000000000013
+    },
+    "right_knee_pitch": {
+      "range_deg": [
+        -30,
+        30
+      ],
+      "samples": 41,
+      "residual": 0.0,
+      "maximum_hinge_step_deg": 1.5000000000000022
+    },
+    "right_ankle_pitch": {
+      "range_deg": [
+        -20,
+        20
+      ],
+      "samples": 41,
+      "residual": 0.0,
+      "maximum_hinge_step_deg": 1.0000000000000013
+    },
+    "neck_yaw": {
+      "range_deg": [
+        -12,
+        12
+      ],
+      "samples": 41,
+      "residual": 2.220446049250313e-16,
+      "maximum_hinge_step_deg": 0.6000000000000024
+    },
+    "neck_roll": {
+      "range_deg": [
+        -6,
+        6
+      ],
+      "samples": 41,
+      "residual": 2.220446049250313e-16,
+      "maximum_hinge_step_deg": 0.3000000000000012
+    },
+    "neck_pitch": {
+      "range_deg": [
+        -8,
+        8
+      ],
+      "samples": 41,
+      "residual": 1.1102230246251565e-16,
+      "maximum_hinge_step_deg": 0.4000000000000006
+    },
+    "jaw": {
+      "range_deg": [
+        0,
+        15
+      ],
+      "samples": 41,
+      "residual": 0.0,
+      "maximum_hinge_step_deg": 0.37500000000000056
+    },
+    "A_Gaze_Yaw": {
+      "range_deg": [
+        -15,
+        15
+      ],
+      "samples": 41,
+      "residual": 0.0,
+      "maximum_hinge_step_deg": 0.7500000000000011
+    },
+    "A_Gaze_Pitch": {
+      "range_deg": [
+        -15,
+        15
+      ],
+      "samples": 41,
+      "residual": 0.0,
+      "maximum_hinge_step_deg": 0.7500000000000011
+    },
+    "A_Blink_Upper": {
+      "range_deg": [
+        0,
+        30
+      ],
+      "samples": 301,
+      "residual": 8.992806499463768e-15,
+      "maximum_hinge_step_deg": 0.3618217401033597
+    },
+    "A_Blink_Lower": {
+      "range_deg": [
+        0,
+        18
+      ],
+      "samples": 301,
+      "residual": 1.4432899320127035e-15,
+      "maximum_hinge_step_deg": 0.2293697211603522
+    },
+    "B_Gaze_Yaw": {
+      "range_deg": [
+        -15,
+        15
+      ],
+      "samples": 41,
+      "residual": 0.0,
+      "maximum_hinge_step_deg": 0.7500000000000011
+    },
+    "B_Gaze_Pitch": {
+      "range_deg": [
+        -15,
+        15
+      ],
+      "samples": 41,
+      "residual": 0.0,
+      "maximum_hinge_step_deg": 0.7500000000000011
+    },
+    "B_Blink_Upper": {
+      "range_deg": [
+        0,
+        30
+      ],
+      "samples": 301,
+      "residual": 4.884981308350689e-15,
+      "maximum_hinge_step_deg": 0.3618218039140395
+    },
+    "B_Blink_Lower": {
+      "range_deg": [
+        0,
+        18
+      ],
+      "samples": 301,
+      "residual": 1.1102230246251565e-15,
+      "maximum_hinge_step_deg": 0.22936990012852296
+    },
+    "A_U1": {
+      "range_deg": [
+        -15.92,
+        8.11
+      ],
+      "samples": 41,
+      "residual": 1.199040866595169e-14,
+      "maximum_hinge_step_deg": 5.320928571428599
+    },
+    "A_U2": {
+      "range_deg": [
+        -12.47,
+        0.35
+      ],
+      "samples": 41,
+      "residual": 9.103828801926284e-15,
+      "maximum_hinge_step_deg": 2.8501607142857237
+    },
+    "A_U3": {
+      "range_deg": [
+        -1.8,
+        15.28
+      ],
+      "samples": 41,
+      "residual": 0.0,
+      "maximum_hinge_step_deg": 3.522750000000019
+    },
+    "A_U4": {
+      "range_deg": [
+        -1.89,
+        19.02
+      ],
+      "samples": 41,
+      "residual": 0.0,
+      "maximum_hinge_step_deg": 3.9206250000000136
+    },
+    "A_U5": {
+      "range_deg": [
+        -3.46,
+        21.01
+      ],
+      "samples": 41,
+      "residual": 1.5987211554602254e-14,
+      "maximum_hinge_step_deg": 4.522580357142879
+    },
+    "A_U6": {
+      "range_deg": [
+        -2.89,
+        20.5
+      ],
+      "samples": 41,
+      "residual": 1.554312234475219e-14,
+      "maximum_hinge_step_deg": 3.8844107142857345
+    },
+    "A_D1": {
+      "range_deg": [
+        -5.54,
+        18.65
+      ],
+      "samples": 41,
+      "residual": 4.884981308350689e-15,
+      "maximum_hinge_step_deg": 5.269964285714316
+    },
+    "A_D2": {
+      "range_deg": [
+        -0.35,
+        18.79
+      ],
+      "samples": 41,
+      "residual": 0.0,
+      "maximum_hinge_step_deg": 4.186875000000029
+    },
+    "A_D3": {
+      "range_deg": [
+        -30.39,
+        1.04
+      ],
+      "samples": 41,
+      "residual": 7.105427357601002e-15,
+      "maximum_hinge_step_deg": 6.847250000000049
+    },
+    "A_D4": {
+      "range_deg": [
+        -1.08,
+        31.42
+      ],
+      "samples": 41,
+      "residual": 7.993605777301127e-15,
+      "maximum_hinge_step_deg": 6.674107142857156
+    },
+    "A_D5": {
+      "range_deg": [
+        -20.56,
+        0.35
+      ],
+      "samples": 41,
+      "residual": 1.554312234475219e-14,
+      "maximum_hinge_step_deg": 4.238008928571448
+    },
+    "A_D6": {
+      "range_deg": [
+        -14.77,
+        6.35
+      ],
+      "samples": 41,
+      "residual": 0.0,
+      "maximum_hinge_step_deg": 3.960000000000027
+    },
+    "B_U1": {
+      "range_deg": [
+        -8.11,
+        15.92
+      ],
+      "samples": 41,
+      "residual": 1.199040866595169e-14,
+      "maximum_hinge_step_deg": 5.320928571428599
+    },
+    "B_U2": {
+      "range_deg": [
+        -0.35,
+        12.47
+      ],
+      "samples": 41,
+      "residual": 9.103828801926284e-15,
+      "maximum_hinge_step_deg": 2.8501607142857237
+    },
+    "B_U3": {
+      "range_deg": [
+        -15.28,
+        1.8
+      ],
+      "samples": 41,
+      "residual": 0.0,
+      "maximum_hinge_step_deg": 3.522750000000019
+    },
+    "B_U4": {
+      "range_deg": [
+        -19.02,
+        1.89
+      ],
+      "samples": 41,
+      "residual": 0.0,
+      "maximum_hinge_step_deg": 3.920625000000017
+    },
+    "B_U5": {
+      "range_deg": [
+        -21.01,
+        3.46
+      ],
+      "samples": 41,
+      "residual": 1.5987211554602254e-14,
+      "maximum_hinge_step_deg": 4.522580357142879
+    },
+    "B_U6": {
+      "range_deg": [
+        -20.5,
+        2.89
+      ],
+      "samples": 41,
+      "residual": 1.554312234475219e-14,
+      "maximum_hinge_step_deg": 3.8844107142857376
+    },
+    "B_D1": {
+      "range_deg": [
+        -18.65,
+        5.54
+      ],
+      "samples": 41,
+      "residual": 4.884981308350689e-15,
+      "maximum_hinge_step_deg": 5.269964285714323
+    },
+    "B_D2": {
+      "range_deg": [
+        -18.79,
+        0.35
+      ],
+      "samples": 41,
+      "residual": 0.0,
+      "maximum_hinge_step_deg": 4.186875000000029
+    },
+    "B_D3": {
+      "range_deg": [
+        -1.04,
+        30.39
+      ],
+      "samples": 41,
+      "residual": 7.105427357601002e-15,
+      "maximum_hinge_step_deg": 6.847250000000049
+    },
+    "B_D4": {
+      "range_deg": [
+        -31.42,
+        1.08
+      ],
+      "samples": 41,
+      "residual": 7.993605777301127e-15,
+      "maximum_hinge_step_deg": 6.674107142857156
+    },
+    "B_D5": {
+      "range_deg": [
+        -0.35,
+        20.56
+      ],
+      "samples": 41,
+      "residual": 1.554312234475219e-14,
+      "maximum_hinge_step_deg": 4.238008928571465
+    },
+    "B_D6": {
+      "range_deg": [
+        -6.35,
+        14.77
+      ],
+      "samples": 41,
+      "residual": 0.0,
+      "maximum_hinge_step_deg": 3.9600000000000337
+    }
+  }
+}

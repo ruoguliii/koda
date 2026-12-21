@@ -1,0 +1,71 @@
+{
+  "hz": 60,
+  "seed": 581637,
+  "radius_m": 0.05,
+  "sole_z_m": {
+    "p003_foot": 0.0,
+    "p010_Mirrorfoot": 1.0408340855860843e-17
+  },
+  "static_after_1_5s": {
+    "random": {
+      "poses": 512,
+      "mean_eye_deg": 0.05858693984312159,
+      "p95_worse_eye_deg": 0.15317793784234268,
+      "max_eye_deg": 0.31550848444063856,
+      "both_hit_pct": 100.0,
+      "both_unobstructed_pct": 100.0,
+      "max_optical_offset_deg": 36.37019791657235
+    },
+    "corners": {
+      "poses": 8,
+      "mean_eye_deg": 0.1784985370791882,
+      "p95_worse_eye_deg": 0.45370589128160965,
+      "max_eye_deg": 0.47345928415956967,
+      "both_hit_pct": 100.0,
+      "both_unobstructed_pct": 100.0,
+      "max_optical_offset_deg": 36.53747753012597
+    },
+    "floor": {
+      "poses": 9,
+      "mean_eye_deg": 0.0619337554140346,
+      "p95_worse_eye_deg": 0.2247657568741437,
+      "max_eye_deg": 0.23812850662636878,
+      "both_hit_pct": 100.0,
+      "both_unobstructed_pct": 100.0,
+      "max_optical_offset_deg": 36.237706676252756
+    }
+  },
+  "jumps": {
+    "count": 16,
+    "settled": 16,
+    "median_s": 0.18333333333333335,
+    "max_s": 0.26666666666666666
+  },
+  "moving_12s": {
+    "poses": 720,
+    "mean_eye_deg": 0.22712214574293957,
+    "p95_worse_eye_deg": 0.4180512603537788,
+    "max_eye_deg": 0.4812848454209677,
+    "both_hit_pct": 100.0,
+    "both_unobstructed_pct": 100.0,
+    "max_optical_offset_deg": 36.539519834806136
+  },
+  "tracking_checks": {
+    "poses": 2689,
+    "pair_warnings": 0,
+    "min_lid_margin_mm": 11.51936104103925,
+    "max_locked_motion_rad": 0.0,
+    "max_equality_residual": 2.220446049250313e-16,
+    "limit_violations": 0
+  },
+  "blink_checks": {
+    "poses": 64,
+    "pair_warnings": 0,
+    "min_lid_margin_mm": 3.8705772140453805,
+    "max_locked_motion_rad": 0.0,
+    "max_equality_residual": 8.992806499463768e-15,
+    "limit_violations": 0,
+    "closed_frames": 12,
+    "events": 4
+  }
+}

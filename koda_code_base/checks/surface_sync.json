@@ -1,0 +1,15 @@
+{
+  "S": {
+    "frames": 1,
+    "native_frames": 43,
+    "comparison": "instant_endpoint",
+    "max_vertex_difference_mm": 0.0
+  },
+  "B": {
+    "frames": 43,
+    "native_frames": 43,
+    "comparison": "per_frame",
+    "max_vertex_difference_mm": 0.0
+  },
+  "inward_warning": true
+}

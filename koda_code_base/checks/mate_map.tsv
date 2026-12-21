@@ -1,0 +1,1018 @@
+﻿layer	mate	type	active_SW	handling	ref_A	ref_B	carrier_A	carrier_B	lock_rotation
+top	平行9	3	True	rigid	ankle_pitch_holder-1	AK45-36 V3.0 KV80-6	left_ankle_pitch	left_ankle_pitch	
+top	同心15	1	True	hinge	link1-1	AK45-36 V3.0 KV80-6	left_knee_pitch	left_ankle_pitch	False
+top	重合12	0	True	seat_or_distance	link1-1	AK45-36 V3.0 KV80-6	left_knee_pitch	left_ankle_pitch	
+top	同心18	1	True	rigid	ankle_pitch_holder-1	AK45-36 V3.0 KV80-6	left_ankle_pitch	left_ankle_pitch	False
+top	同心19	1	True	rigid	ankle_pitch_holder-1	AK45-36 V3.0 KV80-6	left_ankle_pitch	left_ankle_pitch	False
+top	重合14	0	True	rigid	ankle_pitch_holder-1	AK45-36 V3.0 KV80-6	left_ankle_pitch	left_ankle_pitch	
+top	重合15	0	True	seat_or_distance	AK70-9 KV60-1	link1-1	left_hip_pitch	left_knee_pitch	
+top	重合18	0	True	rigid	AK70-9 KV60-1	link2-1	left_hip_pitch	left_hip_pitch	
+top	同心30	1	True	hinge	AK70-9 KV60-1	link1-1	left_hip_pitch	left_knee_pitch	False
+top	重合20	0	True	seat_or_distance	AK70-9 KV60-3	link2-1	left_hip_roll	left_hip_pitch	
+top	重合21	0	True	rigid	AK70-9 KV60-3	link3-1	left_hip_roll	left_hip_roll	
+top	同心34	1	True	rigid	AK70-9 KV60-3	link3-1	left_hip_roll	left_hip_roll	False
+top	重合22	0	True	seat_or_distance	AK70-9 KV60-4	link3-1	left_hip_yaw	left_hip_roll	
+top	同心35	1	True	hinge	AK70-9 KV60-3	link2-1	left_hip_roll	left_hip_pitch	False
+top	同心36	1	True	hinge	AK70-9 KV60-4	link3-1	left_hip_yaw	left_hip_roll	False
+top	同心37	1	True	rigid	AK70-9 KV60-4	link4-1	left_hip_yaw	left_hip_yaw	False
+top	重合23	0	True	rigid	AK70-9 KV60-4	link4-1	left_hip_yaw	left_hip_yaw	
+top	同心38	1	True	rigid	AK70-9 KV60-4	link4-1	left_hip_yaw	left_hip_yaw	False
+top	同心40	1	True	rigid	AK70-9 KV60-1	link2-1	left_hip_pitch	left_hip_pitch	False
+top	同心41	1	True	rigid	AK70-9 KV60-1	link2-1	left_hip_pitch	left_hip_pitch	False
+top	同心42	1	True	rigid	AK70-9 KV60-3	link3-1	left_hip_roll	left_hip_roll	False
+top	同心43	1	True	rigid	Mirrorfoot-3	Mirrorankle_pitch_holder-2	right_ankle_pitch	right_ankle_pitch	False
+top	同心44	1	True	rigid	Mirrorfoot-3	Mirrorankle_pitch_holder-2	right_ankle_pitch	right_ankle_pitch	False
+top	重合29	0	True	rigid	Mirrorfoot-3	Mirrorankle_pitch_holder-2	right_ankle_pitch	right_ankle_pitch	
+top	同心45	1	True	rigid	Mirrorankle_pitch_holder-2	AK45-36 V3.0 KV80-8	right_ankle_pitch	right_ankle_pitch	False
+top	同心46	1	True	rigid	Mirrorankle_pitch_holder-2	AK45-36 V3.0 KV80-8	right_ankle_pitch	right_ankle_pitch	False
+top	重合30	0	True	rigid	Mirrorankle_pitch_holder-2	AK45-36 V3.0 KV80-8	right_ankle_pitch	right_ankle_pitch	
+top	同心47	1	True	hinge	Mirrorlink1-2	AK45-36 V3.0 KV80-8	right_knee_pitch	right_ankle_pitch	False
+top	重合31	0	True	seat_or_distance	Mirrorlink1-2	AK45-36 V3.0 KV80-8	right_knee_pitch	right_ankle_pitch	
+top	同心48	1	True	hinge	Mirrorlink1-2	AK70-9 KV60-15	right_knee_pitch	right_hip_pitch	False
+top	重合32	0	True	seat_or_distance	Mirrorlink1-2	AK70-9 KV60-15	right_knee_pitch	right_hip_pitch	
+top	同心49	1	True	rigid	AK70-9 KV60-15	Mirrorlink2-3	right_hip_pitch	right_hip_pitch	False
+top	同心50	1	True	rigid	AK70-9 KV60-15	Mirrorlink2-3	right_hip_pitch	right_hip_pitch	False
+top	重合33	0	True	rigid	AK70-9 KV60-15	Mirrorlink2-3	right_hip_pitch	right_hip_pitch	
+top	同心51	1	True	hinge	Mirrorlink2-3	AK70-9 KV60-16	right_hip_pitch	right_hip_roll	False
+top	重合34	0	True	seat_or_distance	Mirrorlink2-3	AK70-9 KV60-16	right_hip_pitch	right_hip_roll	
+top	同心52	1	True	hinge	Mirrorlink3-2	AK70-9 KV60-17	right_hip_roll	right_hip_yaw	False
+top	重合35	0	True	seat_or_distance	Mirrorlink3-2	AK70-9 KV60-17	right_hip_roll	right_hip_yaw	
+top	同心54	1	True	rigid	Mirrorlink3-2	AK70-9 KV60-16	right_hip_roll	right_hip_roll	False
+top	同心55	1	True	rigid	Mirrorlink3-2	AK70-9 KV60-16	right_hip_roll	right_hip_roll	False
+top	重合36	0	True	rigid	Mirrorlink3-2	AK70-9 KV60-16	right_hip_roll	right_hip_roll	
+top	同心56	1	True	rigid	Mirrorlink4-2	AK70-9 KV60-17	right_hip_yaw	right_hip_yaw	False
+top	同心57	1	True	rigid	Mirrorlink4-2	AK70-9 KV60-17	right_hip_yaw	right_hip_yaw	False
+top	重合37	0	True	rigid	Mirrorlink4-2	AK70-9 KV60-17	right_hip_yaw	right_hip_yaw	
+top	重合39	0	True	rigid	ankle_pitch_holder-1	foot-3	left_ankle_pitch	left_ankle_pitch	
+top	同心59	1	True	rigid	ankle_pitch_holder-1	foot-3	left_ankle_pitch	left_ankle_pitch	False
+top	同心60	1	True	rigid	ankle_pitch_holder-1	foot-3	left_ankle_pitch	left_ankle_pitch	False
+top	同心63	1	True	null_reference	Mirrorlink4-2	Koda_ReadOnly_Extract			False
+top	重合42	0	True	null_reference	Mirrorlink4-2	Koda_ReadOnly_Extract			
+top	重合56	0	True	torso_datum	link5-2	Koda_ReadOnly_Extract	torso	world	
+top	重合57	0	True	torso_datum	link5-2	Koda_ReadOnly_Extract	torso	world	
+top	重合58	0	True	torso_datum	link5-2	Koda_ReadOnly_Extract	torso	world	
+top	同心78	1	True	rigid	link5-2	AK70-9 KV60-20	torso	torso	False
+top	重合60	0	True	rigid	link5-2	AK70-9 KV60-20	torso	torso	
+top	同心79	1	True	rigid	link5-2	AK70-9 KV60-21	torso	torso	False
+top	重合61	0	True	rigid	link5-2	AK70-9 KV60-21	torso	torso	
+top	同心80	1	True	rigid	link5-2	AK70-9 KV60-20	torso	torso	False
+top	同心81	1	True	rigid	link5-2	AK70-9 KV60-21	torso	torso	False
+top	同心84	1	True	hinge	link4-1	AK70-9 KV60-20	left_hip_yaw	torso	False
+top	重合63	0	True	seat_or_distance	link4-1	AK70-9 KV60-20	left_hip_yaw	torso	
+top	同心85	1	True	hinge	Mirrorlink4-2	AK70-9 KV60-21	right_hip_yaw	torso	False
+top	重合64	0	True	seat_or_distance	Mirrorlink4-2	AK70-9 KV60-21	right_hip_yaw	torso	
+top	同心86	1	True	null_reference	Koda_ReadOnly_Extract	link5-2			False
+top	重合65	0	True	null_reference	Koda_ReadOnly_Extract	link5-2			
+top	同心88	1	True	null_reference	Koda_ReadOnly_Extract	link5-2			False
+top	同心89	1	True	null_reference	Koda_ReadOnly_Extract	Koda_ReadOnly_Extract			False
+top	重合66	0	True	null_reference	Koda_ReadOnly_Extract	Koda_ReadOnly_Extract			
+top	同心90	1	True	null_reference	Koda_ReadOnly_Extract	Koda_ReadOnly_Extract			False
+top	重合67	0	True	null_reference	Koda_ReadOnly_Extract	Koda_ReadOnly_Extract			
+top	同心91	1	True	null_reference	Koda_ReadOnly_Extract	Koda_ReadOnly_Extract			False
+top	重合69	0	True	null_reference	Koda_ReadOnly_Extract	Koda_ReadOnly_Extract			
+top	同心92	1	True	null_reference	Koda_ReadOnly_Extract	Koda_ReadOnly_Extract			False
+top	同心93	1	True	null_reference	Koda_ReadOnly_Extract	Koda_ReadOnly_Extract			False
+top	同心94	1	True	null_reference	Koda_ReadOnly_Extract	Koda_ReadOnly_Extract			False
+top	重合70	0	True	null_reference	Koda_ReadOnly_Extract	Koda_ReadOnly_Extract			
+top	重合73	0	True	null_reference	Koda_ReadOnly_Extract	Koda_ReadOnly_Extract			
+top	平行23	3	True	leg_pose_released	link4-1	link5-2	left_hip_yaw	torso	
+top	平行24	3	True	leg_pose_released	Mirrorlink4-2	link5-2	right_hip_yaw	torso	
+top	角度1	6	True	leg_pose_released	Mirrorlink2-3	Mirrorlink1-2	right_hip_pitch	right_knee_pitch	
+top	平行26	3	True	leg_pose_released	Mirrorlink3-2	Mirrorlink4-2	right_hip_roll	right_hip_yaw	
+top	平行27	3	True	leg_pose_released	Mirrorfoot-3	Mirrorlink4-2	right_ankle_pitch	right_hip_yaw	
+top	角度2	6	True	leg_pose_released	Mirrorlink1-2	Mirrorankle_pitch_holder-2	right_knee_pitch	right_ankle_pitch	
+top	平行29	3	True	leg_pose_released	link3-1	link4-1	left_hip_roll	left_hip_yaw	
+top	平行31	3	True	leg_pose_released	foot-3	link5-2	left_ankle_pitch	torso	
+top	平行33	3	True	leg_pose_released	link2-1	Mirrorlink2-3	left_hip_pitch	right_hip_pitch	
+top	平行34	3	True	leg_pose_released	link1-1	Mirrorlink1-2	left_knee_pitch	right_knee_pitch	
+top	平行35	3	True	null_reference	Koda_ReadOnly_Extract	Koda_ReadOnly_Extract			
+top	平行36	3	True	null_reference	link5-2	Koda_ReadOnly_Extract			
+top	同心95	1	True	mount_spin_removed	link5-2	Koda-H6R5-1/AK45-36 V3.0 KV80-1	torso	torso	False
+top	重合89	0	True	mount_spin_removed	link5-2	Koda-H6R5-1/AK45-36 V3.0 KV80-1	torso	torso	
+h6	Yaw_Axis	1	True	hinge	AK45-36 V3.0 KV80-1	H6R4-YawUnit-1/H6N_YawRollSeat_R4-1	torso	neck_yaw	False
+h6	Yaw_Seat	0	True	seat_or_distance	AK45-36 V3.0 KV80-1	H6R4-YawUnit-1/H6N_YawRollSeat_R4-1	torso	neck_yaw	
+h6	Roll_Axis	1	True	hinge	H6R4-YawUnit-1/AK45-36 V3.0 KV80-1	H6R5-NeckUnit-1/H6N_RollPitchSeat_R5-1	neck_yaw	neck_roll	False
+h6	Pitch_Axis	1	True	hinge	H6R5-NeckUnit-1/AK45-36 V3.0 KV80-1	H6R5-HeadUnit-1/H6N_PitchYoke_R4-1	neck_roll	neck_pitch	False
+h6	Pitch_Seat	0	True	seat_or_distance	H6R5-NeckUnit-1/AK45-36 V3.0 KV80-1	H6R5-HeadUnit-1/H6N_PitchYoke_R4-1	neck_roll	neck_pitch	
+h6	Jaw_Axis	1	True	hinge	H6R5-HeadUnit-1/M8_KS_DX_XM335-1	H6R5-JawUnit-1/H6J_Rocker-1	neck_pitch	jaw	False
+h6	Jaw_Seat	0	True	seat_or_distance	H6R5-HeadUnit-1/M8_KS_DX_XM335-1	H6R5-JawUnit-1/H6J_Rocker-1	neck_pitch	jaw	
+h6	R4_SSH_Base_1	16	True	rigid	AK45-36 V3.0 KV80-1	H6N_SSH_M3x6_R4-1	torso	torso	
+h6	R4_SSH_Base_2	16	True	rigid	AK45-36 V3.0 KV80-1	H6N_SSH_M3x6_R4-2	torso	torso	
+h6	R4_SSH_Base_3	16	True	rigid	AK45-36 V3.0 KV80-1	H6N_SSH_M3x6_R4-3	torso	torso	
+h6	R4_SSH_Base_4	16	True	rigid	AK45-36 V3.0 KV80-1	H6N_SSH_M3x6_R4-4	torso	torso	
+h6	Jaw_Travel_0_15deg	6	True	jaw_limit	H6R5-JawUnit-1/H6J_Rocker-1	H6R5-HeadUnit-1/H6J_Mount-1	jaw	neck_pitch	
+h6	Roll_Seat	0	True	seat_or_distance	H6R4-YawUnit-1/AK45-36 V3.0 KV80-1	H6R5-NeckUnit-1/H6N_RollPitchSeat_R5-1	neck_yaw	neck_roll	
+yaw	Fit_Roll	16	True	rigid	H6N_YawRollSeat_R4-1	AK45-36 V3.0 KV80-1	neck_yaw	neck_yaw	
+yaw	Fit_N_Yaw_F1	16	True	rigid	H6N_YawRollSeat_R4-1	H6N_M3x10-1	neck_yaw	neck_yaw	
+yaw	Fit_N_Yaw_F2	16	True	rigid	H6N_YawRollSeat_R4-1	H6N_M3x10-2	neck_yaw	neck_yaw	
+yaw	Fit_N_Yaw_F3	16	True	rigid	H6N_YawRollSeat_R4-1	H6N_M3x10-3	neck_yaw	neck_yaw	
+yaw	Fit_N_Yaw_F4	16	True	rigid	H6N_YawRollSeat_R4-1	H6N_M3x10-4	neck_yaw	neck_yaw	
+yaw	Fit_N_Yaw_F5	16	True	rigid	H6N_YawRollSeat_R4-1	H6N_M3x10-5	neck_yaw	neck_yaw	
+yaw	Fit_N_Yaw_F6	16	True	rigid	H6N_YawRollSeat_R4-1	H6N_M3x10-6	neck_yaw	neck_yaw	
+yaw	Fit_N_Roll_S1	16	True	rigid	H6N_YawRollSeat_R4-1	H6N_M3x8_Low-1	neck_yaw	neck_yaw	
+yaw	Fit_N_Roll_S2	16	True	rigid	H6N_YawRollSeat_R4-1	H6N_M3x8_Low-2	neck_yaw	neck_yaw	
+yaw	Fit_N_Roll_S3	16	True	rigid	H6N_YawRollSeat_R4-1	H6N_M3x8_Low-3	neck_yaw	neck_yaw	
+yaw	Fit_N_Roll_S4	16	True	rigid	H6N_YawRollSeat_R4-1	H6N_M3x8_Low-4	neck_yaw	neck_yaw	
+yaw	Fit_N_Roll_S5	16	True	rigid	H6N_YawRollSeat_R4-1	H6N_M3x8_Low-5	neck_yaw	neck_yaw	
+yaw	Fit_N_Roll_S6	16	True	rigid	H6N_YawRollSeat_R4-1	H6N_M3x8_Low-6	neck_yaw	neck_yaw	
+neck	Fit_Pitch	16	True	rigid	H6N_RollPitchSeat_R5-1	AK45-36 V3.0 KV80-1	neck_roll	neck_roll	
+neck	Fit_N_Roll_F1	16	True	rigid	H6N_RollPitchSeat_R5-1	H6N_M3x20-1	neck_roll	neck_roll	
+neck	Fit_N_Roll_F2	16	True	rigid	H6N_RollPitchSeat_R5-1	H6N_M3x20-2	neck_roll	neck_roll	
+neck	Fit_N_Roll_F3	16	True	rigid	H6N_RollPitchSeat_R5-1	H6N_M3x20-3	neck_roll	neck_roll	
+neck	Fit_N_Roll_F4	16	True	rigid	H6N_RollPitchSeat_R5-1	H6N_M3x20-4	neck_roll	neck_roll	
+neck	Fit_N_Roll_F5	16	True	rigid	H6N_RollPitchSeat_R5-1	H6N_M3x20-5	neck_roll	neck_roll	
+neck	Fit_N_Roll_F6	16	True	rigid	H6N_RollPitchSeat_R5-1	H6N_M3x20-6	neck_roll	neck_roll	
+neck	Fit_N_Ear1	16	True	rigid	H6N_RollPitchSeat_R5-1	H6N_M4x14-1	neck_roll	neck_roll	
+neck	Fit_N_Ear2	16	True	rigid	H6N_RollPitchSeat_R5-1	H6N_M4x14-2	neck_roll	neck_roll	
+neck	Fit_N_Ear3	16	True	rigid	H6N_RollPitchSeat_R5-1	H6N_M4x14-3	neck_roll	neck_roll	
+neck	Fit_N_Ear4	16	True	rigid	H6N_RollPitchSeat_R5-1	H6N_M4x14-4	neck_roll	neck_roll	
+neck	Fit_N_Dowel1	16	True	rigid	H6N_RollPitchSeat_R5-1	H6N_Dowel3x10-1	neck_roll	neck_roll	
+neck	Fit_N_Dowel2	16	True	rigid	H6N_RollPitchSeat_R5-1	H6N_Dowel3x10-2	neck_roll	neck_roll	
+neck	Fit_N_TailCheek	16	True	rigid	H6N_RollPitchSeat_R5-1	H6N_TailCheek_R4-1	neck_roll	neck_roll	
+neck	Fit_N_RearShim	16	True	rigid	H6N_RollPitchSeat_R5-1	H6N_RearShim-1	neck_roll	neck_roll	
+neck	Fit_N_BearingBase	16	True	rigid	H6N_RollPitchSeat_R5-1	H6N_BearingBase-1	neck_roll	neck_roll	
+neck	Fit_N_Rear1	16	True	rigid	H6N_RollPitchSeat_R5-1	H6N_M3x15_R4-7	neck_roll	neck_roll	
+neck	Fit_N_Rear2	16	True	rigid	H6N_RollPitchSeat_R5-1	H6N_M3x15_R4-8	neck_roll	neck_roll	
+neck	Fit_N_Rear3	16	True	rigid	H6N_RollPitchSeat_R5-1	H6N_M3x15_R4-9	neck_roll	neck_roll	
+neck	Fit_N_Rear4	16	True	rigid	H6N_RollPitchSeat_R5-1	H6N_M3x15_R4-10	neck_roll	neck_roll	
+neck	Fit_N_Pitch_S1	16	True	rigid	H6N_RollPitchSeat_R5-1	H6N_M3x8_Low-1	neck_roll	neck_roll	
+neck	Fit_N_Pitch_S2	16	True	rigid	H6N_RollPitchSeat_R5-1	H6N_M3x8_Low-2	neck_roll	neck_roll	
+neck	Fit_N_Pitch_S3	16	True	rigid	H6N_RollPitchSeat_R5-1	H6N_M3x8_Low-3	neck_roll	neck_roll	
+neck	Fit_N_Pitch_S4	16	True	rigid	H6N_RollPitchSeat_R5-1	H6N_M3x8_Low-4	neck_roll	neck_roll	
+neck	Fit_N_Pitch_S5	16	True	rigid	H6N_RollPitchSeat_R5-1	H6N_M3x8_Low-5	neck_roll	neck_roll	
+neck	Fit_N_Pitch_S6	16	True	rigid	H6N_RollPitchSeat_R5-1	H6N_M3x8_Low-6	neck_roll	neck_roll	
+neck	Fit_N_InnerSpacer	16	True	rigid	H6N_RollPitchSeat_R5-1	H6N_InnerSpacer-1	neck_roll	neck_roll	
+neck	Fit_N_PitchAxle	16	True	rigid	H6N_RollPitchSeat_R5-1	H6N_PitchAxle-1	neck_roll	neck_roll	
+neck	Fit_N_Bearing6000	16	True	rigid	H6N_RollPitchSeat_R5-1	H6N_Bearing6000-1	neck_roll	neck_roll	
+head	Fit_N_Pitch_F1	16	True	rigid	H6N_PitchYoke_R4-1	H6N_M3x20-1	neck_pitch	neck_pitch	
+head	Fit_N_Pitch_F2	16	True	rigid	H6N_PitchYoke_R4-1	H6N_M3x20-2	neck_pitch	neck_pitch	
+head	Fit_N_Pitch_F3	16	True	rigid	H6N_PitchYoke_R4-1	H6N_M3x20-3	neck_pitch	neck_pitch	
+head	Fit_N_Pitch_F4	16	True	rigid	H6N_PitchYoke_R4-1	H6N_M3x20-4	neck_pitch	neck_pitch	
+head	Fit_N_Pitch_F5	16	True	rigid	H6N_PitchYoke_R4-1	H6N_M3x20-5	neck_pitch	neck_pitch	
+head	Fit_N_Pitch_F6	16	True	rigid	H6N_PitchYoke_R4-1	H6N_M3x20-6	neck_pitch	neck_pitch	
+head	Fit_N_BearingKeeper	16	True	rigid	H6N_PitchYoke_R4-1	H6N_BearingKeeper-1	neck_pitch	neck_pitch	
+head	Fit_N_Keeper1	16	True	rigid	H6N_PitchYoke_R4-1	H6N_M2p5x10-1	neck_pitch	neck_pitch	
+head	Fit_N_Keeper2	16	True	rigid	H6N_PitchYoke_R4-1	H6N_M2p5x10-2	neck_pitch	neck_pitch	
+head	Fit_N_Keeper3	16	True	rigid	H6N_PitchYoke_R4-1	H6N_M2p5x10-3	neck_pitch	neck_pitch	
+head	Fit_J_Mount	16	True	rigid	H6J_Mount-1	Koda-A5D-Eyes-R5-1	neck_pitch	neck_pitch	
+head	Fit_J_Upper	16	True	rigid	H6J_Mount-1	H6J_Upper_R5-1	neck_pitch	neck_pitch	
+head	Fit_J_Palate	16	True	rigid	H6J_Mount-1	H6J_Palate-1	neck_pitch	neck_pitch	
+head	Fit_J_Motor	16	True	rigid	H6J_Mount-1	M8_KS_DX_XM335-1	neck_pitch	neck_pitch	
+head	Fit_J_HeadM3_1	16	True	rigid	H6J_Mount-1	H6J_M3x16-1	neck_pitch	neck_pitch	
+head	Fit_J_HeadM3_2	16	True	rigid	H6J_Mount-1	H6J_M3x16-2	neck_pitch	neck_pitch	
+head	Fit_J_HeadM3_3	16	True	rigid	H6J_Mount-1	H6J_M3x16-3	neck_pitch	neck_pitch	
+head	Fit_J_HeadM3_4	16	True	rigid	H6J_Mount-1	H6J_M3x16-4	neck_pitch	neck_pitch	
+head	Fit_J_TailM2_1	16	True	rigid	H6J_Mount-1	H6J_M2x5-1	neck_pitch	neck_pitch	
+head	Fit_J_TailM2_2	16	True	rigid	H6J_Mount-1	H6J_M2x5-2	neck_pitch	neck_pitch	
+head	Fit_J_TailM2_3	16	True	rigid	H6J_Mount-1	H6J_M2x5-3	neck_pitch	neck_pitch	
+head	Fit_J_TailM2_4	16	True	rigid	H6J_Mount-1	H6J_M2x5-4	neck_pitch	neck_pitch	
+head	Fit_H6S_Cranium	16	True	rigid	H6S_Cranium_R5-1	H6S_AftSaddle_R4-1	neck_pitch	neck_pitch	
+head	Fit_H6S_FlexCrest	16	True	rigid	H6S_Cranium_R5-1	H6S_FlexCrest-1	neck_pitch	neck_pitch	
+head	Fit_H6S_CrestKeeper	16	True	rigid	H6S_Cranium_R5-1	H6S_CrestKeeper-1	neck_pitch	neck_pitch	
+head	Fit_H6S_AftSaddle	16	True	rigid	H6S_AftSaddle_R4-1	H6C_Spine_R4-1	neck_pitch	neck_pitch	
+head	Fit_H6S_M4x12_1	16	True	rigid	H6S_Cranium_R5-1	H6S_M4x12-1	neck_pitch	neck_pitch	
+head	Fit_H6S_M4x12_2	16	True	rigid	H6S_Cranium_R5-1	H6S_M4x12-2	neck_pitch	neck_pitch	
+head	Fit_H6S_M4x12_3	16	True	rigid	H6S_Cranium_R5-1	H6S_M4x12-3	neck_pitch	neck_pitch	
+head	Fit_H6S_M4x12_4	16	True	rigid	H6S_Cranium_R5-1	H6S_M4x12-4	neck_pitch	neck_pitch	
+head	Fit_H6S_M4x16_1	16	True	rigid	H6S_Cranium_R5-1	H6S_M4x16-1	neck_pitch	neck_pitch	
+head	Fit_H6S_M4Seat_1	16	True	rigid	H6S_Cranium_R5-1	H6S_M4Seat-1	neck_pitch	neck_pitch	
+head	Fit_H6S_M4x16_2	16	True	rigid	H6S_Cranium_R5-1	H6S_M4x16-2	neck_pitch	neck_pitch	
+head	Fit_H6S_M4Seat_2	16	True	rigid	H6S_Cranium_R5-1	H6S_M4Seat-2	neck_pitch	neck_pitch	
+head	Fit_H6S_M4x16_3	16	True	rigid	H6S_Cranium_R5-1	H6S_M4x16-3	neck_pitch	neck_pitch	
+head	Fit_H6S_M4Seat_3	16	True	rigid	H6S_Cranium_R5-1	H6S_M4Seat-3	neck_pitch	neck_pitch	
+head	Fit_H6S_M4x16_4	16	True	rigid	H6S_Cranium_R5-1	H6S_M4x16-4	neck_pitch	neck_pitch	
+head	Fit_H6S_M4Seat_4	16	True	rigid	H6S_Cranium_R5-1	H6S_M4Seat-4	neck_pitch	neck_pitch	
+head	Fit_H6S_Collar_1	16	True	rigid	H6S_Cranium_R5-1	H6S_Collar-1	neck_pitch	neck_pitch	
+head	Fit_H6S_M3x12_1	16	True	rigid	H6S_Cranium_R5-1	H6S_M3x12-1	neck_pitch	neck_pitch	
+head	Fit_H6S_Collar_2	16	True	rigid	H6S_Cranium_R5-1	H6S_Collar-2	neck_pitch	neck_pitch	
+head	Fit_H6S_M3x12_2	16	True	rigid	H6S_Cranium_R5-1	H6S_M3x12-2	neck_pitch	neck_pitch	
+head	Fit_H6S_Collar_3	16	True	rigid	H6S_Cranium_R5-1	H6S_Collar-3	neck_pitch	neck_pitch	
+head	Fit_H6S_M3x12_3	16	True	rigid	H6S_Cranium_R5-1	H6S_M3x12-3	neck_pitch	neck_pitch	
+head	Fit_H6S_Collar_4	16	True	rigid	H6S_Cranium_R5-1	H6S_Collar-4	neck_pitch	neck_pitch	
+head	Fit_H6S_M3x12_4	16	True	rigid	H6S_Cranium_R5-1	H6S_M3x12-4	neck_pitch	neck_pitch	
+head	Fit_A5D	16	True	rigid	Koda-A5D-Eyes-R5-1	H6C_Spine_R4-1	neck_pitch	neck_pitch	
+head	Fit_H6C_Spine	16	True	rigid	H6N_PitchYoke_R4-1	H6C_Spine_R4-1	neck_pitch	neck_pitch	
+head	Fit_H6C_Deck	16	True	rigid	H6N_PitchYoke_R4-1	H6C_Deck_R4-1	neck_pitch	neck_pitch	
+head	Fit_H6C_FaceShoe	16	True	rigid	H6C_Spine_R4-1	H6C_FaceShoe-1	neck_pitch	neck_pitch	
+head	Fit_H6C_M3x20_1	16	True	rigid	H6C_FaceShoe-1	H6C_M3x20-1	neck_pitch	neck_pitch	
+head	Fit_H6C_LongInsert_1	16	True	rigid	H6C_Spine_R4-1	H6C_LongInsert_R4-1	neck_pitch	neck_pitch	
+head	Fit_H6C_Liner_1	16	True	rigid	Koda-A5D-Eyes-R5-1	H6C_Liner-1	neck_pitch	neck_pitch	
+head	Fit_H6C_M3x20_2	16	True	rigid	H6C_FaceShoe-1	H6C_M3x20-2	neck_pitch	neck_pitch	
+head	Fit_H6C_LongInsert_2	16	True	rigid	H6C_Spine_R4-1	H6C_LongInsert_R4-2	neck_pitch	neck_pitch	
+head	Fit_H6C_Liner_2	16	True	rigid	Koda-A5D-Eyes-R5-1	H6C_Liner-2	neck_pitch	neck_pitch	
+head	Fit_H6C_M3x20_3	16	True	rigid	H6C_FaceShoe-1	H6C_M3x20-3	neck_pitch	neck_pitch	
+head	Fit_H6C_LongInsert_3	16	True	rigid	H6C_Spine_R4-1	H6C_LongInsert_R4-3	neck_pitch	neck_pitch	
+head	Fit_H6C_Liner_3	16	True	rigid	Koda-A5D-Eyes-R5-1	H6C_Liner-3	neck_pitch	neck_pitch	
+head	Fit_H6C_DeckBolt_1	16	True	rigid	H6C_Deck_R4-1	H6N_M3x10-1	neck_pitch	neck_pitch	
+head	Fit_H6C_RX3_4	16	True	rigid	H6C_Spine_R4-1	H6C_RX3-1	neck_pitch	neck_pitch	
+head	Fit_H6C_DeckBolt_2	16	True	rigid	H6C_Deck_R4-1	H6N_M3x10-2	neck_pitch	neck_pitch	
+head	Fit_H6C_RX3_5	16	True	rigid	H6C_Spine_R4-1	H6C_RX3-2	neck_pitch	neck_pitch	
+head	Fit_H6C_DeckBolt_3	16	True	rigid	H6C_Deck_R4-1	H6N_M3x10-3	neck_pitch	neck_pitch	
+head	Fit_H6C_RX3_6	16	True	rigid	H6C_Spine_R4-1	H6C_RX3-3	neck_pitch	neck_pitch	
+head	Fit_H6C_DeckBolt_4	16	True	rigid	H6C_Deck_R4-1	H6N_M3x10-4	neck_pitch	neck_pitch	
+head	Fit_H6C_RX3_7	16	True	rigid	H6C_Spine_R4-1	H6C_RX3-4	neck_pitch	neck_pitch	
+head	Fit_H6C_M4x14_1	16	True	rigid	H6C_Deck_R4-1	H6C_M4x14-1	neck_pitch	neck_pitch	
+head	Fit_H6C_M4x14_2	16	True	rigid	H6C_Deck_R4-1	H6C_M4x14-2	neck_pitch	neck_pitch	
+head	Fit_H6C_M4x14_3	16	True	rigid	H6C_Deck_R4-1	H6C_M4x14-3	neck_pitch	neck_pitch	
+head	Fit_H6C_M4x14_4	16	True	rigid	H6C_Deck_R4-1	H6C_M4x14-4	neck_pitch	neck_pitch	
+head	Fit_H6C_M4x14_5	16	True	rigid	H6C_Deck_R4-1	H6C_M4x14-5	neck_pitch	neck_pitch	
+head	Fit_H6C_M4x14_6	16	True	rigid	H6C_Deck_R4-1	H6C_M4x14-6	neck_pitch	neck_pitch	
+head	Fit_H6C_M4x14_7	16	True	rigid	H6C_Deck_R4-1	H6C_M4x14-7	neck_pitch	neck_pitch	
+head	Fit_H6C_M4x14_8	16	True	rigid	H6C_Deck_R4-1	H6C_M4x14-8	neck_pitch	neck_pitch	
+head	R5_Face_to_Cranium	16	True	rigid	H6S_Cranium_R5-1	H6S_Face_R5-1	neck_pitch	neck_pitch	
+jaw	Fit_J_Lower	16	True	rigid	H6J_Rocker-1	H6J_Lower_R5-1	jaw	jaw	
+jaw	Fit_J_Floor	16	True	rigid	H6J_Rocker-1	H6J_Floor-1	jaw	jaw	
+jaw	Fit_J_HornR1	16	True	rigid	H6J_Rocker-1	H6J_M2x6-1	jaw	jaw	
+jaw	Fit_J_HornR2	16	True	rigid	H6J_Rocker-1	H6J_M2x6-2	jaw	jaw	
+jaw	Fit_J_HornR3	16	True	rigid	H6J_Rocker-1	H6J_M2x6-3	jaw	jaw	
+jaw	Fit_J_HornR4	16	True	rigid	H6J_Rocker-1	H6J_M2x6-4	jaw	jaw	
+jaw	Fit_J_JawM3_1	16	True	rigid	H6J_Rocker-1	H6J_M3x16-1	jaw	jaw	
+jaw	Fit_J_JawM3_2	16	True	rigid	H6J_Rocker-1	H6J_M3x16-2	jaw	jaw	
+jaw	Fit_J_JawM3_3	16	True	rigid	H6J_Rocker-1	H6J_M3x16-3	jaw	jaw	
+jaw	Fit_J_JawM3_4	16	True	rigid	H6J_Rocker-1	H6J_M3x16-4	jaw	jaw	
+jaw	Fit_J_HornL1	16	True	rigid	H6J_Rocker-1	H6J_M2x6-5	jaw	jaw	
+jaw	Fit_J_HornL2	16	True	rigid	H6J_Rocker-1	H6J_M2x6-6	jaw	jaw	
+jaw	Fit_J_HornL3	16	True	rigid	H6J_Rocker-1	H6J_M2x6-7	jaw	jaw	
+jaw	Fit_J_HornL4	16	True	rigid	H6J_Rocker-1	H6J_M2x6-8	jaw	jaw	
+eyes	A_同心12	1	True	hinge	LA4D_M5_KS_DX_XM335-1	LA4D_M5_KS_F42_PitchFork-1	A_Gaze_Yaw	A_Gaze_Pitch	False
+eyes	A_重合11	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-1	LA4D_M5_KS_F42_PitchFork-1	A_Gaze_Yaw	A_Gaze_Pitch	
+eyes	A_同心1	1	True	hinge	LA4D_M5_KS_DX_XM335-2	LA4D_M5_KS_F41_AzimuthCradle-1	neck_pitch	A_Gaze_Yaw	False
+eyes	A_重合1	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-2	LA4D_M5_KS_F41_AzimuthCradle-1	neck_pitch	A_Gaze_Yaw	
+eyes	A_同心26	1	True	hinge	LA4D_M5_KS_DX_XM335-3	LA4D_M8_KS_TU710_CrankA-1	neck_pitch	A_Blink_Upper_crank	False
+eyes	A_重合20	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-3	LA4D_M8_KS_TU710_CrankA-1	neck_pitch	A_Blink_Upper_crank	
+eyes	A_同心22	1	True	hinge	LA4D_M8_KS_T113_ClampCollar-1	LA4D_M8_KS_T120_FlangePOM-2	neck_pitch	A_Blink_Upper	False
+eyes	A_重合17	0	True	seat_or_distance	LA4D_M8_KS_T113_ClampCollar-1	LA4D_M8_KS_TD03_SaddleFork-1	neck_pitch	A_Blink_Lower	
+eyes	A_同心18	1	True	rigid	LA4D_M8_KS_T120_FlangePOM-1	LA4D_M8_KS_TD03_SaddleFork-1	A_Blink_Lower	A_Blink_Lower	False
+eyes	A_重合14	0	True	rigid	LA4D_M8_KS_T120_FlangePOM-1	LA4D_M8_KS_TD03_SaddleFork-1	A_Blink_Lower	A_Blink_Lower	
+eyes	A_同心20	1	True	hinge	LA4D_M8_KS_T120_FlangePOM-1	LA4D_M8_KS_T120_FlangePOM-2	A_Blink_Lower	A_Blink_Upper	False
+eyes	A_重合16	0	True	seat_or_distance	LA4D_M8_KS_T120_FlangePOM-1	LA4D_M8_KS_T120_FlangePOM-2	A_Blink_Lower	A_Blink_Upper	
+eyes	A_同心36	1	True	hinge	LA4D_M8_KS_TD03_SaddleFork-1	LA4D_M8_KS_TU12_ReamedLink-2	A_Blink_Lower	A_Blink_Lower_coupler	False
+eyes	A_距离3	5	True	seat_or_distance	LA4D_M8_KS_TU12_ReamedLink-2	LA4D_M8_KS_TD03_SaddleFork-1	A_Blink_Lower_coupler	A_Blink_Lower	
+eyes	A_同心39	1	True	rigid	LA4D_M8_KS_T716_GroovePin-2	LA4D_M8_KS_TD03_SaddleFork-1	A_Blink_Lower	A_Blink_Lower	False
+eyes	A_同心45	1	True	rigid	LA4D_M8_KS_T120_FlangePOM-4	LA4D_M8_KS_TD03_SaddleFork-1	A_Blink_Lower	A_Blink_Lower	False
+eyes	A_重合36	0	True	rigid	LA4D_M8_KS_T120_FlangePOM-4	LA4D_M8_KS_TD03_SaddleFork-1	A_Blink_Lower	A_Blink_Lower	
+eyes	A_同心19	1	True	rigid	LA4D_M8_KS_T120_FlangePOM-2	LA4D_M8_KS_TU03_SaddleFork-1	A_Blink_Upper	A_Blink_Upper	False
+eyes	A_重合15	0	True	rigid	LA4D_M8_KS_T120_FlangePOM-2	LA4D_M8_KS_TU03_SaddleFork-1	A_Blink_Upper	A_Blink_Upper	
+eyes	A_距离2	5	True	seat_or_distance	LA4D_M8_KS_TU12_ReamedLink-1	LA4D_M8_KS_TU03_SaddleFork-1	A_Blink_Upper_coupler	A_Blink_Upper	
+eyes	A_同心33	1	True	rigid	LA4D_M8_KS_T716_GroovePin-1	LA4D_M8_KS_TU03_SaddleFork-1	A_Blink_Upper	A_Blink_Upper	False
+eyes	A_同心44	1	True	rigid	LA4D_M8_KS_T120_FlangePOM-3	LA4D_M8_KS_TU03_SaddleFork-1	A_Blink_Upper	A_Blink_Upper	False
+eyes	A_重合35	0	True	rigid	LA4D_M8_KS_T120_FlangePOM-3	LA4D_M8_KS_TU03_SaddleFork-1	A_Blink_Upper	A_Blink_Upper	
+eyes	A_同心35	1	True	hinge	LA4D_M5_KS_DX_XM335-4	LA4D_M8_KS_TD710_CrankA-1	neck_pitch	A_Blink_Lower_crank	False
+eyes	A_重合28	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-4	LA4D_M8_KS_TD710_CrankA-1	neck_pitch	A_Blink_Lower_crank	
+eyes	A_同心27	1	True	hinge	LA4D_M8_KS_TU12_ReamedLink-1	LA4D_M8_KS_TU710_CrankA-1	A_Blink_Upper_coupler	A_Blink_Upper_crank	False
+eyes	A_同心28	1	True	rigid	LA4D_M8_KS_T721_LinkBush-1	LA4D_M8_KS_TU12_ReamedLink-1	A_Blink_Upper_coupler	A_Blink_Upper_coupler	True
+eyes	A_重合21	0	True	rigid	LA4D_M8_KS_T721_LinkBush-1	LA4D_M8_KS_TU12_ReamedLink-1	A_Blink_Upper_coupler	A_Blink_Upper_coupler	
+eyes	A_重合22	0	True	seat_or_distance	LA4D_M8_KS_T717_GroovePin-1	LA4D_M8_KS_TU12_ReamedLink-1	A_Blink_Upper_crank	A_Blink_Upper_coupler	
+eyes	A_同心31	1	True	rigid	LA4D_M8_KS_T721_LinkBush-2	LA4D_M8_KS_TU12_ReamedLink-1	A_Blink_Upper_coupler	A_Blink_Upper_coupler	True
+eyes	A_重合25	0	True	rigid	LA4D_M8_KS_T721_LinkBush-2	LA4D_M8_KS_TU12_ReamedLink-1	A_Blink_Upper_coupler	A_Blink_Upper_coupler	
+eyes	A_同心29	1	False	suppressed	LA4D_M8_KS_T717_GroovePin-1	LA4D_M8_KS_T721_LinkBush-1	A_Blink_Upper_crank	A_Blink_Upper_coupler	False
+eyes	A_同心30	1	True	rigid	LA4D_M8_KS_T717_GroovePin-1	LA4D_M8_KS_T720_StopClip-1	A_Blink_Upper_crank	A_Blink_Upper_crank	True
+eyes	A_重合23	0	True	rigid	LA4D_M8_KS_T717_GroovePin-1	LA4D_M8_KS_T720_StopClip-1	A_Blink_Upper_crank	A_Blink_Upper_crank	
+eyes	A_同心32	1	True	hinge	LA4D_M8_KS_T716_GroovePin-1	LA4D_M8_KS_T721_LinkBush-2	A_Blink_Upper	A_Blink_Upper_coupler	False
+eyes	A_同心34	1	True	rigid	LA4D_M8_KS_T716_GroovePin-1	LA4D_M8_KS_T720_StopClip-2	A_Blink_Upper	A_Blink_Upper	True
+eyes	A_重合27	0	True	rigid	LA4D_M8_KS_T716_GroovePin-1	LA4D_M8_KS_T720_StopClip-2	A_Blink_Upper	A_Blink_Upper	
+eyes	A_同心38	1	True	hinge	LA4D_M8_KS_T721_LinkBush-3	LA4D_M8_KS_TD710_CrankA-1	A_Blink_Lower_coupler	A_Blink_Lower_crank	False
+eyes	A_同心37	1	True	rigid	LA4D_M8_KS_T721_LinkBush-3	LA4D_M8_KS_TU12_ReamedLink-2	A_Blink_Lower_coupler	A_Blink_Lower_coupler	True
+eyes	A_重合29	0	True	rigid	LA4D_M8_KS_T721_LinkBush-3	LA4D_M8_KS_TU12_ReamedLink-2	A_Blink_Lower_coupler	A_Blink_Lower_coupler	
+eyes	A_重合31	0	True	seat_or_distance	LA4D_M8_KS_T717_GroovePin-2	LA4D_M8_KS_TU12_ReamedLink-2	A_Blink_Lower_crank	A_Blink_Lower_coupler	
+eyes	A_同心40	1	False	suppressed	LA4D_M8_KS_T717_GroovePin-2	LA4D_M8_KS_T721_LinkBush-3	A_Blink_Lower_crank	A_Blink_Lower_coupler	False
+eyes	A_同心41	1	True	rigid	LA4D_M8_KS_T716_GroovePin-2	LA4D_M8_KS_T720_StopClip-3	A_Blink_Lower	A_Blink_Lower	True
+eyes	A_重合32	0	True	rigid	LA4D_M8_KS_T716_GroovePin-2	LA4D_M8_KS_T720_StopClip-3	A_Blink_Lower	A_Blink_Lower	
+eyes	A_同心42	1	True	rigid	LA4D_M8_KS_T717_GroovePin-2	LA4D_M8_KS_T720_StopClip-4	A_Blink_Lower_crank	A_Blink_Lower_crank	True
+eyes	A_重合33	0	True	rigid	LA4D_M8_KS_T717_GroovePin-2	LA4D_M8_KS_T720_StopClip-4	A_Blink_Lower_crank	A_Blink_Lower_crank	
+eyes	A_Lid_U_Seat	0	True	rigid	A4D_Cap_U-1	LA4D_M8_KS_TU03_SaddleFork-1	A_Blink_Upper	A_Blink_Upper	
+eyes	A_Lid_U_HoleL	1	True	rigid	A4D_Cap_U-1	LA4D_M8_KS_TU03_SaddleFork-1	A_Blink_Upper	A_Blink_Upper	False
+eyes	A_Lid_U_HoleR	1	True	rigid	A4D_Cap_U-1	LA4D_M8_KS_TU03_SaddleFork-1	A_Blink_Upper	A_Blink_Upper	False
+eyes	A_Lid_U_Bolt0	1	True	rigid	A4D_M2x6Low-1	LA4D_M8_KS_TU03_SaddleFork-1	A_Blink_Upper	A_Blink_Upper	True
+eyes	A_Lid_U_Head0	0	True	rigid	A4D_M2x6Low-1	LA4D_M8_KS_TU03_SaddleFork-1	A_Blink_Upper	A_Blink_Upper	
+eyes	A_Lid_U_Insert0	1	True	rigid	A4D_Cap_U-1	LA4D_G11_TC_M2x3-6	A_Blink_Upper	A_Blink_Upper	True
+eyes	A_Lid_U_Depth0	5	True	rigid	A4D_Cap_U-1	LA4D_G11_TC_M2x3-6	A_Blink_Upper	A_Blink_Upper	
+eyes	A_Lid_U_Bolt1	1	True	rigid	A4D_M2x6Low-2	LA4D_M8_KS_TU03_SaddleFork-1	A_Blink_Upper	A_Blink_Upper	True
+eyes	A_Lid_U_Head1	0	True	rigid	A4D_M2x6Low-2	LA4D_M8_KS_TU03_SaddleFork-1	A_Blink_Upper	A_Blink_Upper	
+eyes	A_Lid_U_Insert1	1	True	rigid	A4D_Cap_U-1	LA4D_G11_TC_M2x3-7	A_Blink_Upper	A_Blink_Upper	True
+eyes	A_Lid_U_Depth1	5	True	rigid	A4D_Cap_U-1	LA4D_G11_TC_M2x3-7	A_Blink_Upper	A_Blink_Upper	
+eyes	A_Lid_U_Bolt2	1	True	rigid	A4D_M2x6Low-3	LA4D_M8_KS_TU03_SaddleFork-1	A_Blink_Upper	A_Blink_Upper	True
+eyes	A_Lid_U_Head2	0	True	rigid	A4D_M2x6Low-3	LA4D_M8_KS_TU03_SaddleFork-1	A_Blink_Upper	A_Blink_Upper	
+eyes	A_Lid_U_Insert2	1	True	rigid	A4D_Cap_U-1	LA4D_G11_TC_M2x3-8	A_Blink_Upper	A_Blink_Upper	True
+eyes	A_Lid_U_Depth2	5	True	rigid	A4D_Cap_U-1	LA4D_G11_TC_M2x3-8	A_Blink_Upper	A_Blink_Upper	
+eyes	A_Lid_D_Seat	0	True	rigid	A4D_Cap_D-1	LA4D_M8_KS_TD03_SaddleFork-1	A_Blink_Lower	A_Blink_Lower	
+eyes	A_Lid_D_HoleL	1	True	rigid	A4D_Cap_D-1	LA4D_M8_KS_TD03_SaddleFork-1	A_Blink_Lower	A_Blink_Lower	False
+eyes	A_Lid_D_HoleR	1	True	rigid	A4D_Cap_D-1	LA4D_M8_KS_TD03_SaddleFork-1	A_Blink_Lower	A_Blink_Lower	False
+eyes	A_Lid_D_Bolt0	1	True	rigid	A4D_M2x6Low-4	LA4D_M8_KS_TD03_SaddleFork-1	A_Blink_Lower	A_Blink_Lower	True
+eyes	A_Lid_D_Head0	0	True	rigid	A4D_M2x6Low-4	LA4D_M8_KS_TD03_SaddleFork-1	A_Blink_Lower	A_Blink_Lower	
+eyes	A_Lid_D_Insert0	1	True	rigid	A4D_Cap_D-1	LA4D_G11_TC_M2x3-9	A_Blink_Lower	A_Blink_Lower	True
+eyes	A_Lid_D_Depth0	5	True	rigid	A4D_Cap_D-1	LA4D_G11_TC_M2x3-9	A_Blink_Lower	A_Blink_Lower	
+eyes	A_Lid_D_Bolt1	1	True	rigid	A4D_M2x6Low-5	LA4D_M8_KS_TD03_SaddleFork-1	A_Blink_Lower	A_Blink_Lower	True
+eyes	A_Lid_D_Head1	0	True	rigid	A4D_M2x6Low-5	LA4D_M8_KS_TD03_SaddleFork-1	A_Blink_Lower	A_Blink_Lower	
+eyes	A_Lid_D_Insert1	1	True	rigid	A4D_Cap_D-1	LA4D_G11_TC_M2x3-10	A_Blink_Lower	A_Blink_Lower	True
+eyes	A_Lid_D_Depth1	5	True	rigid	A4D_Cap_D-1	LA4D_G11_TC_M2x3-10	A_Blink_Lower	A_Blink_Lower	
+eyes	A_Lid_D_Bolt2	1	True	rigid	A4D_M2x6Low-6	LA4D_M8_KS_TD03_SaddleFork-1	A_Blink_Lower	A_Blink_Lower	True
+eyes	A_Lid_D_Head2	0	True	rigid	A4D_M2x6Low-6	LA4D_M8_KS_TD03_SaddleFork-1	A_Blink_Lower	A_Blink_Lower	
+eyes	A_Lid_D_Insert2	1	True	rigid	A4D_Cap_D-1	LA4D_G11_TC_M2x3-2	A_Blink_Lower	A_Blink_Lower	True
+eyes	A_Lid_D_Depth2	5	True	rigid	A4D_Cap_D-1	LA4D_G11_TC_M2x3-2	A_Blink_Lower	A_Blink_Lower	
+eyes	A_Upper_Seal_1	0	True	rigid	A4D_Cap_U-1	A4D_Seal-1	A_Blink_Upper	A_Blink_Upper	
+eyes	A_Upper_Seal_2	0	True	rigid	A4D_Cap_U-1	A4D_Seal-1	A_Blink_Upper	A_Blink_Upper	
+eyes	A_Upper_Seal_3	0	True	rigid	A4D_Cap_U-1	A4D_Seal-1	A_Blink_Upper	A_Blink_Upper	
+eyes	B_同心12	1	True	hinge	LA4D_M5_KS_DX_XM335-5	RH_LA4D_M5_KS_F42_PitchFork-1	B_Gaze_Yaw	B_Gaze_Pitch	False
+eyes	B_重合11	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-5	RH_LA4D_M5_KS_F42_PitchFork-1	B_Gaze_Yaw	B_Gaze_Pitch	
+eyes	B_同心1	1	True	hinge	LA4D_M5_KS_DX_XM335-6	RH_LA4D_M5_KS_F41_AzimuthCradle-1	neck_pitch	B_Gaze_Yaw	False
+eyes	B_重合1	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-6	RH_LA4D_M5_KS_F41_AzimuthCradle-1	neck_pitch	B_Gaze_Yaw	
+eyes	B_同心26	1	True	hinge	LA4D_M5_KS_DX_XM335-7	RH_LA4D_M8_KS_TU710_CrankA-1	neck_pitch	B_Blink_Upper_crank	False
+eyes	B_重合20	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-7	RH_LA4D_M8_KS_TU710_CrankA-1	neck_pitch	B_Blink_Upper_crank	
+eyes	B_同心22	1	True	hinge	LA4D_M8_KS_T113_ClampCollar-3	LA4D_M8_KS_T120_FlangePOM-6	neck_pitch	B_Blink_Upper	False
+eyes	B_重合17	0	True	seat_or_distance	LA4D_M8_KS_T113_ClampCollar-3	RH_LA4D_M8_KS_TD03_SaddleFork-1	neck_pitch	B_Blink_Lower	
+eyes	B_同心18	1	True	rigid	LA4D_M8_KS_T120_FlangePOM-5	RH_LA4D_M8_KS_TD03_SaddleFork-1	B_Blink_Lower	B_Blink_Lower	False
+eyes	B_重合14	0	True	rigid	LA4D_M8_KS_T120_FlangePOM-5	RH_LA4D_M8_KS_TD03_SaddleFork-1	B_Blink_Lower	B_Blink_Lower	
+eyes	B_同心20	1	True	hinge	LA4D_M8_KS_T120_FlangePOM-5	LA4D_M8_KS_T120_FlangePOM-6	B_Blink_Lower	B_Blink_Upper	False
+eyes	B_重合16	0	True	seat_or_distance	LA4D_M8_KS_T120_FlangePOM-5	LA4D_M8_KS_T120_FlangePOM-6	B_Blink_Lower	B_Blink_Upper	
+eyes	B_同心36	1	True	hinge	RH_LA4D_M8_KS_TD03_SaddleFork-1	RH_LA4D_M8_KS_TU12_ReamedLink-2	B_Blink_Lower	B_Blink_Lower_coupler	False
+eyes	B_距离3	5	True	seat_or_distance	RH_LA4D_M8_KS_TU12_ReamedLink-2	RH_LA4D_M8_KS_TD03_SaddleFork-1	B_Blink_Lower_coupler	B_Blink_Lower	
+eyes	B_同心39	1	True	rigid	LA4D_M8_KS_T716_GroovePin-4	RH_LA4D_M8_KS_TD03_SaddleFork-1	B_Blink_Lower	B_Blink_Lower	False
+eyes	B_同心45	1	True	rigid	LA4D_M8_KS_T120_FlangePOM-8	RH_LA4D_M8_KS_TD03_SaddleFork-1	B_Blink_Lower	B_Blink_Lower	False
+eyes	B_重合36	0	True	rigid	LA4D_M8_KS_T120_FlangePOM-8	RH_LA4D_M8_KS_TD03_SaddleFork-1	B_Blink_Lower	B_Blink_Lower	
+eyes	B_同心19	1	True	rigid	LA4D_M8_KS_T120_FlangePOM-6	RH_LA4D_M8_KS_TU03_SaddleFork-1	B_Blink_Upper	B_Blink_Upper	False
+eyes	B_重合15	0	True	rigid	LA4D_M8_KS_T120_FlangePOM-6	RH_LA4D_M8_KS_TU03_SaddleFork-1	B_Blink_Upper	B_Blink_Upper	
+eyes	B_距离2	5	True	seat_or_distance	RH_LA4D_M8_KS_TU12_ReamedLink-1	RH_LA4D_M8_KS_TU03_SaddleFork-1	B_Blink_Upper_coupler	B_Blink_Upper	
+eyes	B_同心33	1	True	rigid	LA4D_M8_KS_T716_GroovePin-3	RH_LA4D_M8_KS_TU03_SaddleFork-1	B_Blink_Upper	B_Blink_Upper	False
+eyes	B_同心44	1	True	rigid	LA4D_M8_KS_T120_FlangePOM-7	RH_LA4D_M8_KS_TU03_SaddleFork-1	B_Blink_Upper	B_Blink_Upper	False
+eyes	B_重合35	0	True	rigid	LA4D_M8_KS_T120_FlangePOM-7	RH_LA4D_M8_KS_TU03_SaddleFork-1	B_Blink_Upper	B_Blink_Upper	
+eyes	B_同心35	1	True	hinge	LA4D_M5_KS_DX_XM335-8	RH_LA4D_M8_KS_TD710_CrankA-1	neck_pitch	B_Blink_Lower_crank	False
+eyes	B_重合28	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-8	RH_LA4D_M8_KS_TD710_CrankA-1	neck_pitch	B_Blink_Lower_crank	
+eyes	B_同心27	1	True	hinge	RH_LA4D_M8_KS_TU12_ReamedLink-1	RH_LA4D_M8_KS_TU710_CrankA-1	B_Blink_Upper_coupler	B_Blink_Upper_crank	False
+eyes	B_同心28	1	True	rigid	LA4D_M8_KS_T721_LinkBush-4	RH_LA4D_M8_KS_TU12_ReamedLink-1	B_Blink_Upper_coupler	B_Blink_Upper_coupler	True
+eyes	B_重合21	0	True	rigid	LA4D_M8_KS_T721_LinkBush-4	RH_LA4D_M8_KS_TU12_ReamedLink-1	B_Blink_Upper_coupler	B_Blink_Upper_coupler	
+eyes	B_重合22	0	True	seat_or_distance	LA4D_M8_KS_T717_GroovePin-3	RH_LA4D_M8_KS_TU12_ReamedLink-1	B_Blink_Upper_crank	B_Blink_Upper_coupler	
+eyes	B_同心31	1	True	rigid	LA4D_M8_KS_T721_LinkBush-5	RH_LA4D_M8_KS_TU12_ReamedLink-1	B_Blink_Upper_coupler	B_Blink_Upper_coupler	True
+eyes	B_重合25	0	True	rigid	LA4D_M8_KS_T721_LinkBush-5	RH_LA4D_M8_KS_TU12_ReamedLink-1	B_Blink_Upper_coupler	B_Blink_Upper_coupler	
+eyes	B_同心29	1	False	suppressed	LA4D_M8_KS_T717_GroovePin-3	LA4D_M8_KS_T721_LinkBush-4	B_Blink_Upper_crank	B_Blink_Upper_coupler	False
+eyes	B_同心30	1	True	rigid	LA4D_M8_KS_T717_GroovePin-3	LA4D_M8_KS_T720_StopClip-5	B_Blink_Upper_crank	B_Blink_Upper_crank	True
+eyes	B_重合23	0	True	rigid	LA4D_M8_KS_T717_GroovePin-3	LA4D_M8_KS_T720_StopClip-5	B_Blink_Upper_crank	B_Blink_Upper_crank	
+eyes	B_同心32	1	True	hinge	LA4D_M8_KS_T716_GroovePin-3	LA4D_M8_KS_T721_LinkBush-5	B_Blink_Upper	B_Blink_Upper_coupler	False
+eyes	B_同心34	1	True	rigid	LA4D_M8_KS_T716_GroovePin-3	LA4D_M8_KS_T720_StopClip-6	B_Blink_Upper	B_Blink_Upper	True
+eyes	B_重合27	0	True	rigid	LA4D_M8_KS_T716_GroovePin-3	LA4D_M8_KS_T720_StopClip-6	B_Blink_Upper	B_Blink_Upper	
+eyes	B_同心38	1	True	hinge	LA4D_M8_KS_T721_LinkBush-6	RH_LA4D_M8_KS_TD710_CrankA-1	B_Blink_Lower_coupler	B_Blink_Lower_crank	False
+eyes	B_同心37	1	True	rigid	LA4D_M8_KS_T721_LinkBush-6	RH_LA4D_M8_KS_TU12_ReamedLink-2	B_Blink_Lower_coupler	B_Blink_Lower_coupler	True
+eyes	B_重合29	0	True	rigid	LA4D_M8_KS_T721_LinkBush-6	RH_LA4D_M8_KS_TU12_ReamedLink-2	B_Blink_Lower_coupler	B_Blink_Lower_coupler	
+eyes	B_重合31	0	True	seat_or_distance	LA4D_M8_KS_T717_GroovePin-4	RH_LA4D_M8_KS_TU12_ReamedLink-2	B_Blink_Lower_crank	B_Blink_Lower_coupler	
+eyes	B_同心40	1	False	suppressed	LA4D_M8_KS_T717_GroovePin-4	LA4D_M8_KS_T721_LinkBush-6	B_Blink_Lower_crank	B_Blink_Lower_coupler	False
+eyes	B_同心41	1	True	rigid	LA4D_M8_KS_T716_GroovePin-4	LA4D_M8_KS_T720_StopClip-7	B_Blink_Lower	B_Blink_Lower	True
+eyes	B_重合32	0	True	rigid	LA4D_M8_KS_T716_GroovePin-4	LA4D_M8_KS_T720_StopClip-7	B_Blink_Lower	B_Blink_Lower	
+eyes	B_同心42	1	True	rigid	LA4D_M8_KS_T717_GroovePin-4	LA4D_M8_KS_T720_StopClip-8	B_Blink_Lower_crank	B_Blink_Lower_crank	True
+eyes	B_重合33	0	True	rigid	LA4D_M8_KS_T717_GroovePin-4	LA4D_M8_KS_T720_StopClip-8	B_Blink_Lower_crank	B_Blink_Lower_crank	
+eyes	B_Lid_U_Seat	0	True	rigid	RH_A4D_Cap_U-1	RH_LA4D_M8_KS_TU03_SaddleFork-1	B_Blink_Upper	B_Blink_Upper	
+eyes	B_Lid_U_HoleL	1	True	rigid	RH_A4D_Cap_U-1	RH_LA4D_M8_KS_TU03_SaddleFork-1	B_Blink_Upper	B_Blink_Upper	False
+eyes	B_Lid_U_HoleR	1	True	rigid	RH_A4D_Cap_U-1	RH_LA4D_M8_KS_TU03_SaddleFork-1	B_Blink_Upper	B_Blink_Upper	False
+eyes	B_Lid_U_Bolt0	1	True	rigid	A4D_M2x6Low-7	RH_LA4D_M8_KS_TU03_SaddleFork-1	B_Blink_Upper	B_Blink_Upper	True
+eyes	B_Lid_U_Head0	0	True	rigid	A4D_M2x6Low-7	RH_LA4D_M8_KS_TU03_SaddleFork-1	B_Blink_Upper	B_Blink_Upper	
+eyes	B_Lid_U_Insert0	1	True	rigid	RH_A4D_Cap_U-1	LA4D_G11_TC_M2x3-16	B_Blink_Upper	B_Blink_Upper	True
+eyes	B_Lid_U_Depth0	5	True	rigid	RH_A4D_Cap_U-1	LA4D_G11_TC_M2x3-16	B_Blink_Upper	B_Blink_Upper	
+eyes	B_Lid_U_Bolt1	1	True	rigid	A4D_M2x6Low-8	RH_LA4D_M8_KS_TU03_SaddleFork-1	B_Blink_Upper	B_Blink_Upper	True
+eyes	B_Lid_U_Head1	0	True	rigid	A4D_M2x6Low-8	RH_LA4D_M8_KS_TU03_SaddleFork-1	B_Blink_Upper	B_Blink_Upper	
+eyes	B_Lid_U_Insert1	1	True	rigid	RH_A4D_Cap_U-1	LA4D_G11_TC_M2x3-17	B_Blink_Upper	B_Blink_Upper	True
+eyes	B_Lid_U_Depth1	5	True	rigid	RH_A4D_Cap_U-1	LA4D_G11_TC_M2x3-17	B_Blink_Upper	B_Blink_Upper	
+eyes	B_Lid_U_Bolt2	1	True	rigid	A4D_M2x6Low-9	RH_LA4D_M8_KS_TU03_SaddleFork-1	B_Blink_Upper	B_Blink_Upper	True
+eyes	B_Lid_U_Head2	0	True	rigid	A4D_M2x6Low-9	RH_LA4D_M8_KS_TU03_SaddleFork-1	B_Blink_Upper	B_Blink_Upper	
+eyes	B_Lid_U_Insert2	1	True	rigid	RH_A4D_Cap_U-1	LA4D_G11_TC_M2x3-18	B_Blink_Upper	B_Blink_Upper	True
+eyes	B_Lid_U_Depth2	5	True	rigid	RH_A4D_Cap_U-1	LA4D_G11_TC_M2x3-18	B_Blink_Upper	B_Blink_Upper	
+eyes	B_Lid_D_Seat	0	True	rigid	RH_A4D_Cap_D-1	RH_LA4D_M8_KS_TD03_SaddleFork-1	B_Blink_Lower	B_Blink_Lower	
+eyes	B_Lid_D_HoleL	1	True	rigid	RH_A4D_Cap_D-1	RH_LA4D_M8_KS_TD03_SaddleFork-1	B_Blink_Lower	B_Blink_Lower	False
+eyes	B_Lid_D_HoleR	1	True	rigid	RH_A4D_Cap_D-1	RH_LA4D_M8_KS_TD03_SaddleFork-1	B_Blink_Lower	B_Blink_Lower	False
+eyes	B_Upper_Seal_1	0	True	rigid	RH_A4D_Cap_U-1	RH_A4D_Seal-1	B_Blink_Upper	B_Blink_Upper	
+eyes	B_Upper_Seal_2	0	True	rigid	RH_A4D_Cap_U-1	RH_A4D_Seal-1	B_Blink_Upper	B_Blink_Upper	
+eyes	B_Upper_Seal_3	0	True	rigid	RH_A4D_Cap_U-1	RH_A4D_Seal-1	B_Blink_Upper	B_Blink_Upper	
+eyes	Mount_A_RimBolt1	16	True	rigid	A5_BrowClamp-1	A5_M2x3_Low-1	neck_pitch	neck_pitch	
+eyes	Mount_A_RimBolt2	16	True	rigid	A5_BrowClamp-1	A5_M2x3_Low-2	neck_pitch	neck_pitch	
+eyes	Mount_A_RimBolt3	16	True	rigid	A5_BrowClamp-1	A5_M2x3_Low-3	neck_pitch	neck_pitch	
+eyes	Mount_A_RimBolt4	16	True	rigid	A5_BrowClamp-1	A5_M2x3_Low-4	neck_pitch	neck_pitch	
+eyes	Mount_A_RimBolt5	16	True	rigid	A5_BrowClamp-1	A5_M2x3_Low-5	neck_pitch	neck_pitch	
+eyes	Mount_A_RimBolt6	16	True	rigid	A5_BrowClamp-1	A5_M2x3_Low-6	neck_pitch	neck_pitch	
+eyes	Mount_A_RimBolt7	16	True	rigid	A5_BrowClamp-1	A5_M2x3_Low-7	neck_pitch	neck_pitch	
+eyes	Mount_A_RimBolt8	16	True	rigid	A5_BrowClamp-1	A5_M2x3_Low-8	neck_pitch	neck_pitch	
+eyes	Mount_B_RimBolt1	16	True	rigid	A5R_BrowClamp-1	A5_M2x3_Low-9	neck_pitch	neck_pitch	
+eyes	Mount_B_RimBolt2	16	True	rigid	A5R_BrowClamp-1	A5_M2x3_Low-10	neck_pitch	neck_pitch	
+eyes	Mount_B_RimBolt3	16	True	rigid	A5R_BrowClamp-1	A5_M2x3_Low-11	neck_pitch	neck_pitch	
+eyes	Mount_B_RimBolt4	16	True	rigid	A5R_BrowClamp-1	A5_M2x3_Low-12	neck_pitch	neck_pitch	
+eyes	Mount_B_RimBolt5	16	True	rigid	A5R_BrowClamp-1	A5_M2x3_Low-13	neck_pitch	neck_pitch	
+eyes	Mount_B_RimBolt6	16	True	rigid	A5R_BrowClamp-1	A5_M2x3_Low-14	neck_pitch	neck_pitch	
+eyes	Mount_B_RimBolt7	16	True	rigid	A5R_BrowClamp-1	A5_M2x3_Low-15	neck_pitch	neck_pitch	
+eyes	Mount_B_RimBolt8	16	True	rigid	A5R_BrowClamp-1	A5_M2x3_Low-16	neck_pitch	neck_pitch	
+eyes	Mount_A_A4D_CSM2x6_1	16	True	rigid	A4D_Pinion28-1	A4D_CSM2x6-1	A_U1_pinion	A_U1_pinion	
+eyes	Mount_A_A4D_CSM2x6_2	16	True	rigid	A4D_Pinion28-1	A4D_CSM2x6-2	A_U1_pinion	A_U1_pinion	
+eyes	Mount_A_A4D2_U1Band_1	16	True	rigid	A5_U1Rack-1	A5_U1Band-1	A_U1	A_U1	
+eyes	Mount_A_A4D2_U1Pad_1	16	True	rigid	A5_U1Band-1	A5_U1Pad-1	A_U1	A_U1	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_1	16	True	rigid	A5_U1Rack-1	NBK_SNZ2S_M1p4x2p5-1	A_U1	A_U1	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_2	16	True	rigid	A5_U1Rack-1	NBK_SNZ2S_M1p4x2p5-2	A_U1	A_U1	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_3	16	True	rigid	A5_U1Rack-1	NBK_SNZ2S_M1p4x2p5-3	A_U1	A_U1	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_1	16	True	rigid	A5_U1Rack-1	PSM_MTEC_M1p4x1p8-1	A_U1	A_U1	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_2	16	True	rigid	A5_U1Rack-1	PSM_MTEC_M1p4x1p8-2	A_U1	A_U1	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_3	16	True	rigid	A5_U1Rack-1	PSM_MTEC_M1p4x1p8-3	A_U1	A_U1	
+eyes	Mount_A_A4D_CSM2x6_3	16	True	rigid	A4D_Pinion28-2	A4D_CSM2x6-3	A_U2_pinion	A_U2_pinion	
+eyes	Mount_A_A4D_CSM2x6_4	16	True	rigid	A4D_Pinion28-2	A4D_CSM2x6-4	A_U2_pinion	A_U2_pinion	
+eyes	Mount_A_A4D2_U2Band_1	16	True	rigid	A5_U2Rack-1	A5_U2Band-1	A_U2	A_U2	
+eyes	Mount_A_A4D2_U2Pad_1	16	True	rigid	A5_U2Band-1	A5_U2Pad-1	A_U2	A_U2	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_4	16	True	rigid	A5_U2Rack-1	NBK_SNZ2S_M1p4x2p5-4	A_U2	A_U2	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_5	16	True	rigid	A5_U2Rack-1	NBK_SNZ2S_M1p4x2p5-5	A_U2	A_U2	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_6	16	True	rigid	A5_U2Rack-1	NBK_SNZ2S_M1p4x2p5-6	A_U2	A_U2	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_4	16	True	rigid	A5_U2Rack-1	PSM_MTEC_M1p4x1p8-4	A_U2	A_U2	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_5	16	True	rigid	A5_U2Rack-1	PSM_MTEC_M1p4x1p8-5	A_U2	A_U2	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_6	16	True	rigid	A5_U2Rack-1	PSM_MTEC_M1p4x1p8-6	A_U2	A_U2	
+eyes	Mount_A_A4D_CSM2x6_5	16	True	rigid	A4D_Pinion28-3	A4D_CSM2x6-5	A_U3_pinion	A_U3_pinion	
+eyes	Mount_A_A4D_CSM2x6_6	16	True	rigid	A4D_Pinion28-3	A4D_CSM2x6-6	A_U3_pinion	A_U3_pinion	
+eyes	Mount_A_A4D2_U3Band_1	16	True	rigid	A5_U3Rack-1	A5_U3Band-1	A_U3	A_U3	
+eyes	Mount_A_A4D2_U3Pad_1	16	True	rigid	A5_U3Band-1	A5_U3Pad-1	A_U3	A_U3	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_7	16	True	rigid	A5_U3Rack-1	NBK_SNZ2S_M1p4x2p5-7	A_U3	A_U3	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_8	16	True	rigid	A5_U3Rack-1	NBK_SNZ2S_M1p4x2p5-8	A_U3	A_U3	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_9	16	True	rigid	A5_U3Rack-1	NBK_SNZ2S_M1p4x2p5-9	A_U3	A_U3	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_7	16	True	rigid	A5_U3Rack-1	PSM_MTEC_M1p4x1p8-7	A_U3	A_U3	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_8	16	True	rigid	A5_U3Rack-1	PSM_MTEC_M1p4x1p8-8	A_U3	A_U3	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_9	16	True	rigid	A5_U3Rack-1	PSM_MTEC_M1p4x1p8-9	A_U3	A_U3	
+eyes	Mount_A_A4D_CSM2x6_7	16	True	rigid	A4D_Pinion28-4	A4D_CSM2x6-7	A_U4_pinion	A_U4_pinion	
+eyes	Mount_A_A4D_CSM2x6_8	16	True	rigid	A4D_Pinion28-4	A4D_CSM2x6-8	A_U4_pinion	A_U4_pinion	
+eyes	Mount_A_A4D2_U4Band_1	16	True	rigid	A5_U4Rack-1	A5_U4Band-1	A_U4	A_U4	
+eyes	Mount_A_A4D2_U4Pad_1	16	True	rigid	A5_U4Band-1	A5_U4Pad-1	A_U4	A_U4	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_10	16	True	rigid	A5_U4Rack-1	NBK_SNZ2S_M1p4x2p5-10	A_U4	A_U4	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_11	16	True	rigid	A5_U4Rack-1	NBK_SNZ2S_M1p4x2p5-11	A_U4	A_U4	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_12	16	True	rigid	A5_U4Rack-1	NBK_SNZ2S_M1p4x2p5-12	A_U4	A_U4	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_10	16	True	rigid	A5_U4Rack-1	PSM_MTEC_M1p4x1p8-10	A_U4	A_U4	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_11	16	True	rigid	A5_U4Rack-1	PSM_MTEC_M1p4x1p8-11	A_U4	A_U4	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_12	16	True	rigid	A5_U4Rack-1	PSM_MTEC_M1p4x1p8-12	A_U4	A_U4	
+eyes	Mount_A_A4D_CSM2x6_9	16	True	rigid	A4D_Pinion28-5	A4D_CSM2x6-9	A_U5_pinion	A_U5_pinion	
+eyes	Mount_A_A4D_CSM2x6_10	16	True	rigid	A4D_Pinion28-5	A4D_CSM2x6-10	A_U5_pinion	A_U5_pinion	
+eyes	Mount_A_A4D2_U5Band_1	16	True	rigid	A5_U5Rack-1	A5_U5Band-1	A_U5	A_U5	
+eyes	Mount_A_A4D2_U5Pad_1	16	True	rigid	A5_U5Band-1	A5_U5Pad-1	A_U5	A_U5	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_13	16	True	rigid	A5_U5Rack-1	NBK_SNZ2S_M1p4x2p5-13	A_U5	A_U5	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_14	16	True	rigid	A5_U5Rack-1	NBK_SNZ2S_M1p4x2p5-14	A_U5	A_U5	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_15	16	True	rigid	A5_U5Rack-1	NBK_SNZ2S_M1p4x2p5-15	A_U5	A_U5	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_13	16	True	rigid	A5_U5Rack-1	PSM_MTEC_M1p4x1p8-13	A_U5	A_U5	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_14	16	True	rigid	A5_U5Rack-1	PSM_MTEC_M1p4x1p8-14	A_U5	A_U5	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_15	16	True	rigid	A5_U5Rack-1	PSM_MTEC_M1p4x1p8-15	A_U5	A_U5	
+eyes	Mount_A_A4D_CSM2x6_11	16	True	rigid	A4D_Pinion28-6	A4D_CSM2x6-11	A_U6_pinion	A_U6_pinion	
+eyes	Mount_A_A4D_CSM2x6_12	16	True	rigid	A4D_Pinion28-6	A4D_CSM2x6-12	A_U6_pinion	A_U6_pinion	
+eyes	Mount_A_A4D2_U6Band_1	16	True	rigid	A5_U6Rack-1	A5_U6Band-1	A_U6	A_U6	
+eyes	Mount_A_A4D2_U6Pad_1	16	True	rigid	A5_U6Band-1	A5_U6Pad-1	A_U6	A_U6	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_16	16	True	rigid	A5_U6Rack-1	NBK_SNZ2S_M1p4x2p5-16	A_U6	A_U6	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_17	16	True	rigid	A5_U6Rack-1	NBK_SNZ2S_M1p4x2p5-17	A_U6	A_U6	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_18	16	True	rigid	A5_U6Rack-1	NBK_SNZ2S_M1p4x2p5-18	A_U6	A_U6	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_16	16	True	rigid	A5_U6Rack-1	PSM_MTEC_M1p4x1p8-16	A_U6	A_U6	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_17	16	True	rigid	A5_U6Rack-1	PSM_MTEC_M1p4x1p8-17	A_U6	A_U6	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_18	16	True	rigid	A5_U6Rack-1	PSM_MTEC_M1p4x1p8-18	A_U6	A_U6	
+eyes	Mount_A_A4D_CSM2x6_13	16	True	rigid	A4D_Pinion28-7	A4D_CSM2x6-13	A_D1_pinion	A_D1_pinion	
+eyes	Mount_A_A4D_CSM2x6_14	16	True	rigid	A4D_Pinion28-7	A4D_CSM2x6-14	A_D1_pinion	A_D1_pinion	
+eyes	Mount_A_A4D2_D1Band_1	16	True	rigid	A5_D1Rack-1	A5_D1Band-1	A_D1	A_D1	
+eyes	Mount_A_A4D2_D1Pad_1	16	True	rigid	A5_D1Band-1	A5_D1Pad-1	A_D1	A_D1	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_19	16	True	rigid	A5_D1Rack-1	NBK_SNZ2S_M1p4x2p5-19	A_D1	A_D1	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_20	16	True	rigid	A5_D1Rack-1	NBK_SNZ2S_M1p4x2p5-20	A_D1	A_D1	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_21	16	True	rigid	A5_D1Rack-1	NBK_SNZ2S_M1p4x2p5-21	A_D1	A_D1	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_19	16	True	rigid	A5_D1Rack-1	PSM_MTEC_M1p4x1p8-19	A_D1	A_D1	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_20	16	True	rigid	A5_D1Rack-1	PSM_MTEC_M1p4x1p8-20	A_D1	A_D1	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_21	16	True	rigid	A5_D1Rack-1	PSM_MTEC_M1p4x1p8-21	A_D1	A_D1	
+eyes	Mount_A_A4D_CSM2x6_15	16	True	rigid	A4D_Pinion28-8	A4D_CSM2x6-15	A_D2_pinion	A_D2_pinion	
+eyes	Mount_A_A4D_CSM2x6_16	16	True	rigid	A4D_Pinion28-8	A4D_CSM2x6-16	A_D2_pinion	A_D2_pinion	
+eyes	Mount_A_A4D2_D2Band_1	16	True	rigid	A5_D2Rack-1	A5_D2Band-1	A_D2	A_D2	
+eyes	Mount_A_A4D2_D2Pad_1	16	True	rigid	A5_D2Band-1	A5_D2Pad-1	A_D2	A_D2	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_22	16	True	rigid	A5_D2Rack-1	NBK_SNZ2S_M1p4x2p5-22	A_D2	A_D2	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_23	16	True	rigid	A5_D2Rack-1	NBK_SNZ2S_M1p4x2p5-23	A_D2	A_D2	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_24	16	True	rigid	A5_D2Rack-1	NBK_SNZ2S_M1p4x2p5-24	A_D2	A_D2	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_22	16	True	rigid	A5_D2Rack-1	PSM_MTEC_M1p4x1p8-22	A_D2	A_D2	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_23	16	True	rigid	A5_D2Rack-1	PSM_MTEC_M1p4x1p8-23	A_D2	A_D2	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_24	16	True	rigid	A5_D2Rack-1	PSM_MTEC_M1p4x1p8-24	A_D2	A_D2	
+eyes	Mount_A_A4D_CSM2x6_17	16	True	rigid	A4D_Pinion28-9	A4D_CSM2x6-17	A_D3_pinion	A_D3_pinion	
+eyes	Mount_A_A4D_CSM2x6_18	16	True	rigid	A4D_Pinion28-9	A4D_CSM2x6-18	A_D3_pinion	A_D3_pinion	
+eyes	Mount_A_A4D2_D3Band_1	16	True	rigid	A5_D3Rack-1	A5_D3Band-1	A_D3	A_D3	
+eyes	Mount_A_A4D2_D3Pad_1	16	True	rigid	A5_D3Band-1	A5_D3Pad-1	A_D3	A_D3	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_25	16	True	rigid	A5_D3Rack-1	NBK_SNZ2S_M1p4x2p5-25	A_D3	A_D3	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_26	16	True	rigid	A5_D3Rack-1	NBK_SNZ2S_M1p4x2p5-26	A_D3	A_D3	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_27	16	True	rigid	A5_D3Rack-1	NBK_SNZ2S_M1p4x2p5-27	A_D3	A_D3	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_25	16	True	rigid	A5_D3Rack-1	PSM_MTEC_M1p4x1p8-25	A_D3	A_D3	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_26	16	True	rigid	A5_D3Rack-1	PSM_MTEC_M1p4x1p8-26	A_D3	A_D3	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_27	16	True	rigid	A5_D3Rack-1	PSM_MTEC_M1p4x1p8-27	A_D3	A_D3	
+eyes	Mount_A_A4D_CSM2x6_19	16	True	rigid	A4D_Pinion28-10	A4D_CSM2x6-19	A_D4_pinion	A_D4_pinion	
+eyes	Mount_A_A4D_CSM2x6_20	16	True	rigid	A4D_Pinion28-10	A4D_CSM2x6-20	A_D4_pinion	A_D4_pinion	
+eyes	Mount_A_A4D2_D4Band_1	16	True	rigid	A5_D4Rack-1	A5_D4Band-1	A_D4	A_D4	
+eyes	Mount_A_A4D2_D4Pad_1	16	True	rigid	A5_D4Band-1	A5_D4Pad-1	A_D4	A_D4	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_28	16	True	rigid	A5_D4Rack-1	NBK_SNZ2S_M1p4x2p5-28	A_D4	A_D4	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_29	16	True	rigid	A5_D4Rack-1	NBK_SNZ2S_M1p4x2p5-29	A_D4	A_D4	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_30	16	True	rigid	A5_D4Rack-1	NBK_SNZ2S_M1p4x2p5-30	A_D4	A_D4	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_28	16	True	rigid	A5_D4Rack-1	PSM_MTEC_M1p4x1p8-28	A_D4	A_D4	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_29	16	True	rigid	A5_D4Rack-1	PSM_MTEC_M1p4x1p8-29	A_D4	A_D4	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_30	16	True	rigid	A5_D4Rack-1	PSM_MTEC_M1p4x1p8-30	A_D4	A_D4	
+eyes	Mount_A_A4D_CSM2x6_21	16	True	rigid	A4D_Pinion28-11	A4D_CSM2x6-21	A_D5_pinion	A_D5_pinion	
+eyes	Mount_A_A4D_CSM2x6_22	16	True	rigid	A4D_Pinion28-11	A4D_CSM2x6-22	A_D5_pinion	A_D5_pinion	
+eyes	Mount_A_A4D2_D5Band_1	16	True	rigid	A5_D5Rack-1	A5_D5Band-1	A_D5	A_D5	
+eyes	Mount_A_A4D2_D5Pad_1	16	True	rigid	A5_D5Band-1	A5_D5Pad-1	A_D5	A_D5	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_31	16	True	rigid	A5_D5Rack-1	NBK_SNZ2S_M1p4x2p5-31	A_D5	A_D5	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_32	16	True	rigid	A5_D5Rack-1	NBK_SNZ2S_M1p4x2p5-32	A_D5	A_D5	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_33	16	True	rigid	A5_D5Rack-1	NBK_SNZ2S_M1p4x2p5-33	A_D5	A_D5	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_31	16	True	rigid	A5_D5Rack-1	PSM_MTEC_M1p4x1p8-31	A_D5	A_D5	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_32	16	True	rigid	A5_D5Rack-1	PSM_MTEC_M1p4x1p8-32	A_D5	A_D5	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_33	16	True	rigid	A5_D5Rack-1	PSM_MTEC_M1p4x1p8-33	A_D5	A_D5	
+eyes	Mount_A_A4D_CSM2x6_23	16	True	rigid	A4D_Pinion28-12	A4D_CSM2x6-23	A_D6_pinion	A_D6_pinion	
+eyes	Mount_A_A4D_CSM2x6_24	16	True	rigid	A4D_Pinion28-12	A4D_CSM2x6-24	A_D6_pinion	A_D6_pinion	
+eyes	Mount_A_A4D2_D6Band_1	16	True	rigid	A5_D6Rack-1	A5_D6Band-1	A_D6	A_D6	
+eyes	Mount_A_A4D2_D6Pad_1	16	True	rigid	A5_D6Band-1	A5_D6Pad-1	A_D6	A_D6	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_34	16	True	rigid	A5_D6Rack-1	NBK_SNZ2S_M1p4x2p5-34	A_D6	A_D6	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_35	16	True	rigid	A5_D6Rack-1	NBK_SNZ2S_M1p4x2p5-35	A_D6	A_D6	
+eyes	Mount_A_NBK_SNZ2S_M1p4x2p5_36	16	True	rigid	A5_D6Rack-1	NBK_SNZ2S_M1p4x2p5-36	A_D6	A_D6	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_34	16	True	rigid	A5_D6Rack-1	PSM_MTEC_M1p4x1p8-34	A_D6	A_D6	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_35	16	True	rigid	A5_D6Rack-1	PSM_MTEC_M1p4x1p8-35	A_D6	A_D6	
+eyes	Mount_A_PSM_MTEC_M1p4x1p8_36	16	True	rigid	A5_D6Rack-1	PSM_MTEC_M1p4x1p8-36	A_D6	A_D6	
+eyes	Mount_B_A4D_CSM2x6_1	16	True	rigid	RH_A4D_Pinion28-1	A4D_CSM2x6-25	B_U1_pinion	B_U1_pinion	
+eyes	Mount_B_A4D_CSM2x6_2	16	True	rigid	RH_A4D_Pinion28-1	A4D_CSM2x6-26	B_U1_pinion	B_U1_pinion	
+eyes	Mount_B_A4D2_U1Band_1	16	True	rigid	A5R_U1Rack-1	A5R_U1Band-1	B_U1	B_U1	
+eyes	Mount_B_A4D2_U1Pad_1	16	True	rigid	A5R_U1Band-1	A5R_U1Pad-1	B_U1	B_U1	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_1	16	True	rigid	A5R_U1Rack-1	NBK_SNZ2S_M1p4x2p5-37	B_U1	B_U1	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_2	16	True	rigid	A5R_U1Rack-1	NBK_SNZ2S_M1p4x2p5-38	B_U1	B_U1	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_3	16	True	rigid	A5R_U1Rack-1	NBK_SNZ2S_M1p4x2p5-39	B_U1	B_U1	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_1	16	True	rigid	A5R_U1Rack-1	PSM_MTEC_M1p4x1p8-37	B_U1	B_U1	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_2	16	True	rigid	A5R_U1Rack-1	PSM_MTEC_M1p4x1p8-38	B_U1	B_U1	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_3	16	True	rigid	A5R_U1Rack-1	PSM_MTEC_M1p4x1p8-39	B_U1	B_U1	
+eyes	Mount_B_A4D_CSM2x6_3	16	True	rigid	RH_A4D_Pinion28-2	A4D_CSM2x6-27	B_U2_pinion	B_U2_pinion	
+eyes	Mount_B_A4D_CSM2x6_4	16	True	rigid	RH_A4D_Pinion28-2	A4D_CSM2x6-28	B_U2_pinion	B_U2_pinion	
+eyes	Mount_B_A4D2_U2Band_1	16	True	rigid	A5R_U2Rack-1	A5R_U2Band-1	B_U2	B_U2	
+eyes	Mount_B_A4D2_U2Pad_1	16	True	rigid	A5R_U2Band-1	A5R_U2Pad-1	B_U2	B_U2	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_4	16	True	rigid	A5R_U2Rack-1	NBK_SNZ2S_M1p4x2p5-40	B_U2	B_U2	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_5	16	True	rigid	A5R_U2Rack-1	NBK_SNZ2S_M1p4x2p5-41	B_U2	B_U2	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_6	16	True	rigid	A5R_U2Rack-1	NBK_SNZ2S_M1p4x2p5-42	B_U2	B_U2	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_4	16	True	rigid	A5R_U2Rack-1	PSM_MTEC_M1p4x1p8-40	B_U2	B_U2	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_5	16	True	rigid	A5R_U2Rack-1	PSM_MTEC_M1p4x1p8-41	B_U2	B_U2	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_6	16	True	rigid	A5R_U2Rack-1	PSM_MTEC_M1p4x1p8-42	B_U2	B_U2	
+eyes	Mount_B_A4D_CSM2x6_5	16	True	rigid	RH_A4D_Pinion28-3	A4D_CSM2x6-29	B_U3_pinion	B_U3_pinion	
+eyes	Mount_B_A4D_CSM2x6_6	16	True	rigid	RH_A4D_Pinion28-3	A4D_CSM2x6-30	B_U3_pinion	B_U3_pinion	
+eyes	Mount_B_A4D2_U3Band_1	16	True	rigid	A5R_U3Rack-1	A5R_U3Band-1	B_U3	B_U3	
+eyes	Mount_B_A4D2_U3Pad_1	16	True	rigid	A5R_U3Band-1	A5R_U3Pad-1	B_U3	B_U3	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_7	16	True	rigid	A5R_U3Rack-1	NBK_SNZ2S_M1p4x2p5-43	B_U3	B_U3	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_8	16	True	rigid	A5R_U3Rack-1	NBK_SNZ2S_M1p4x2p5-44	B_U3	B_U3	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_9	16	True	rigid	A5R_U3Rack-1	NBK_SNZ2S_M1p4x2p5-45	B_U3	B_U3	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_7	16	True	rigid	A5R_U3Rack-1	PSM_MTEC_M1p4x1p8-43	B_U3	B_U3	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_8	16	True	rigid	A5R_U3Rack-1	PSM_MTEC_M1p4x1p8-44	B_U3	B_U3	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_9	16	True	rigid	A5R_U3Rack-1	PSM_MTEC_M1p4x1p8-45	B_U3	B_U3	
+eyes	Mount_B_A4D_CSM2x6_7	16	True	rigid	RH_A4D_Pinion28-4	A4D_CSM2x6-31	B_U4_pinion	B_U4_pinion	
+eyes	Mount_B_A4D_CSM2x6_8	16	True	rigid	RH_A4D_Pinion28-4	A4D_CSM2x6-32	B_U4_pinion	B_U4_pinion	
+eyes	Mount_B_A4D2_U4Band_1	16	True	rigid	A5R_U4Rack-1	A5R_U4Band-1	B_U4	B_U4	
+eyes	Mount_B_A4D2_U4Pad_1	16	True	rigid	A5R_U4Band-1	A5R_U4Pad-1	B_U4	B_U4	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_10	16	True	rigid	A5R_U4Rack-1	NBK_SNZ2S_M1p4x2p5-46	B_U4	B_U4	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_11	16	True	rigid	A5R_U4Rack-1	NBK_SNZ2S_M1p4x2p5-47	B_U4	B_U4	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_12	16	True	rigid	A5R_U4Rack-1	NBK_SNZ2S_M1p4x2p5-48	B_U4	B_U4	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_10	16	True	rigid	A5R_U4Rack-1	PSM_MTEC_M1p4x1p8-46	B_U4	B_U4	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_11	16	True	rigid	A5R_U4Rack-1	PSM_MTEC_M1p4x1p8-47	B_U4	B_U4	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_12	16	True	rigid	A5R_U4Rack-1	PSM_MTEC_M1p4x1p8-48	B_U4	B_U4	
+eyes	Mount_B_A4D_CSM2x6_9	16	True	rigid	RH_A4D_Pinion28-5	A4D_CSM2x6-33	B_U5_pinion	B_U5_pinion	
+eyes	Mount_B_A4D_CSM2x6_10	16	True	rigid	RH_A4D_Pinion28-5	A4D_CSM2x6-34	B_U5_pinion	B_U5_pinion	
+eyes	Mount_B_A4D2_U5Band_1	16	True	rigid	A5R_U5Rack-1	A5R_U5Band-1	B_U5	B_U5	
+eyes	Mount_B_A4D2_U5Pad_1	16	True	rigid	A5R_U5Band-1	A5R_U5Pad-1	B_U5	B_U5	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_13	16	True	rigid	A5R_U5Rack-1	NBK_SNZ2S_M1p4x2p5-49	B_U5	B_U5	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_14	16	True	rigid	A5R_U5Rack-1	NBK_SNZ2S_M1p4x2p5-50	B_U5	B_U5	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_15	16	True	rigid	A5R_U5Rack-1	NBK_SNZ2S_M1p4x2p5-51	B_U5	B_U5	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_13	16	True	rigid	A5R_U5Rack-1	PSM_MTEC_M1p4x1p8-49	B_U5	B_U5	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_14	16	True	rigid	A5R_U5Rack-1	PSM_MTEC_M1p4x1p8-50	B_U5	B_U5	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_15	16	True	rigid	A5R_U5Rack-1	PSM_MTEC_M1p4x1p8-51	B_U5	B_U5	
+eyes	Mount_B_A4D_CSM2x6_11	16	True	rigid	RH_A4D_Pinion28-6	A4D_CSM2x6-35	B_U6_pinion	B_U6_pinion	
+eyes	Mount_B_A4D_CSM2x6_12	16	True	rigid	RH_A4D_Pinion28-6	A4D_CSM2x6-36	B_U6_pinion	B_U6_pinion	
+eyes	Mount_B_A4D2_U6Band_1	16	True	rigid	A5R_U6Rack-1	A5R_U6Band-1	B_U6	B_U6	
+eyes	Mount_B_A4D2_U6Pad_1	16	True	rigid	A5R_U6Band-1	A5R_U6Pad-1	B_U6	B_U6	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_16	16	True	rigid	A5R_U6Rack-1	NBK_SNZ2S_M1p4x2p5-52	B_U6	B_U6	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_17	16	True	rigid	A5R_U6Rack-1	NBK_SNZ2S_M1p4x2p5-53	B_U6	B_U6	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_18	16	True	rigid	A5R_U6Rack-1	NBK_SNZ2S_M1p4x2p5-54	B_U6	B_U6	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_16	16	True	rigid	A5R_U6Rack-1	PSM_MTEC_M1p4x1p8-52	B_U6	B_U6	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_17	16	True	rigid	A5R_U6Rack-1	PSM_MTEC_M1p4x1p8-53	B_U6	B_U6	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_18	16	True	rigid	A5R_U6Rack-1	PSM_MTEC_M1p4x1p8-54	B_U6	B_U6	
+eyes	Mount_B_A4D_CSM2x6_13	16	True	rigid	RH_A4D_Pinion28-7	A4D_CSM2x6-37	B_D1_pinion	B_D1_pinion	
+eyes	Mount_B_A4D_CSM2x6_14	16	True	rigid	RH_A4D_Pinion28-7	A4D_CSM2x6-38	B_D1_pinion	B_D1_pinion	
+eyes	Mount_B_A4D2_D1Band_1	16	True	rigid	A5R_D1Rack-1	A5R_D1Band-1	B_D1	B_D1	
+eyes	Mount_B_A4D2_D1Pad_1	16	True	rigid	A5R_D1Band-1	A5R_D1Pad-1	B_D1	B_D1	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_19	16	True	rigid	A5R_D1Rack-1	NBK_SNZ2S_M1p4x2p5-55	B_D1	B_D1	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_20	16	True	rigid	A5R_D1Rack-1	NBK_SNZ2S_M1p4x2p5-56	B_D1	B_D1	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_21	16	True	rigid	A5R_D1Rack-1	NBK_SNZ2S_M1p4x2p5-57	B_D1	B_D1	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_19	16	True	rigid	A5R_D1Rack-1	PSM_MTEC_M1p4x1p8-55	B_D1	B_D1	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_20	16	True	rigid	A5R_D1Rack-1	PSM_MTEC_M1p4x1p8-56	B_D1	B_D1	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_21	16	True	rigid	A5R_D1Rack-1	PSM_MTEC_M1p4x1p8-57	B_D1	B_D1	
+eyes	Mount_B_A4D_CSM2x6_15	16	True	rigid	RH_A4D_Pinion28-8	A4D_CSM2x6-39	B_D2_pinion	B_D2_pinion	
+eyes	Mount_B_A4D_CSM2x6_16	16	True	rigid	RH_A4D_Pinion28-8	A4D_CSM2x6-40	B_D2_pinion	B_D2_pinion	
+eyes	Mount_B_A4D2_D2Band_1	16	True	rigid	A5R_D2Rack-1	A5R_D2Band-1	B_D2	B_D2	
+eyes	Mount_B_A4D2_D2Pad_1	16	True	rigid	A5R_D2Band-1	A5R_D2Pad-1	B_D2	B_D2	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_22	16	True	rigid	A5R_D2Rack-1	NBK_SNZ2S_M1p4x2p5-58	B_D2	B_D2	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_23	16	True	rigid	A5R_D2Rack-1	NBK_SNZ2S_M1p4x2p5-59	B_D2	B_D2	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_24	16	True	rigid	A5R_D2Rack-1	NBK_SNZ2S_M1p4x2p5-60	B_D2	B_D2	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_22	16	True	rigid	A5R_D2Rack-1	PSM_MTEC_M1p4x1p8-58	B_D2	B_D2	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_23	16	True	rigid	A5R_D2Rack-1	PSM_MTEC_M1p4x1p8-59	B_D2	B_D2	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_24	16	True	rigid	A5R_D2Rack-1	PSM_MTEC_M1p4x1p8-60	B_D2	B_D2	
+eyes	Mount_B_A4D_CSM2x6_17	16	True	rigid	RH_A4D_Pinion28-9	A4D_CSM2x6-41	B_D3_pinion	B_D3_pinion	
+eyes	Mount_B_A4D_CSM2x6_18	16	True	rigid	RH_A4D_Pinion28-9	A4D_CSM2x6-42	B_D3_pinion	B_D3_pinion	
+eyes	Mount_B_A4D2_D3Band_1	16	True	rigid	A5R_D3Rack-1	A5R_D3Band-1	B_D3	B_D3	
+eyes	Mount_B_A4D2_D3Pad_1	16	True	rigid	A5R_D3Band-1	A5R_D3Pad-1	B_D3	B_D3	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_25	16	True	rigid	A5R_D3Rack-1	NBK_SNZ2S_M1p4x2p5-61	B_D3	B_D3	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_26	16	True	rigid	A5R_D3Rack-1	NBK_SNZ2S_M1p4x2p5-62	B_D3	B_D3	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_27	16	True	rigid	A5R_D3Rack-1	NBK_SNZ2S_M1p4x2p5-63	B_D3	B_D3	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_25	16	True	rigid	A5R_D3Rack-1	PSM_MTEC_M1p4x1p8-61	B_D3	B_D3	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_26	16	True	rigid	A5R_D3Rack-1	PSM_MTEC_M1p4x1p8-62	B_D3	B_D3	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_27	16	True	rigid	A5R_D3Rack-1	PSM_MTEC_M1p4x1p8-63	B_D3	B_D3	
+eyes	Mount_B_A4D_CSM2x6_19	16	True	rigid	RH_A4D_Pinion28-10	A4D_CSM2x6-43	B_D4_pinion	B_D4_pinion	
+eyes	Mount_B_A4D_CSM2x6_20	16	True	rigid	RH_A4D_Pinion28-10	A4D_CSM2x6-44	B_D4_pinion	B_D4_pinion	
+eyes	Mount_B_A4D2_D4Band_1	16	True	rigid	A5R_D4Rack-1	A5R_D4Band-1	B_D4	B_D4	
+eyes	Mount_B_A4D2_D4Pad_1	16	True	rigid	A5R_D4Band-1	A5R_D4Pad-1	B_D4	B_D4	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_28	16	True	rigid	A5R_D4Rack-1	NBK_SNZ2S_M1p4x2p5-64	B_D4	B_D4	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_29	16	True	rigid	A5R_D4Rack-1	NBK_SNZ2S_M1p4x2p5-65	B_D4	B_D4	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_30	16	True	rigid	A5R_D4Rack-1	NBK_SNZ2S_M1p4x2p5-66	B_D4	B_D4	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_28	16	True	rigid	A5R_D4Rack-1	PSM_MTEC_M1p4x1p8-64	B_D4	B_D4	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_29	16	True	rigid	A5R_D4Rack-1	PSM_MTEC_M1p4x1p8-65	B_D4	B_D4	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_30	16	True	rigid	A5R_D4Rack-1	PSM_MTEC_M1p4x1p8-66	B_D4	B_D4	
+eyes	Mount_B_A4D_CSM2x6_21	16	True	rigid	RH_A4D_Pinion28-11	A4D_CSM2x6-45	B_D5_pinion	B_D5_pinion	
+eyes	Mount_B_A4D_CSM2x6_22	16	True	rigid	RH_A4D_Pinion28-11	A4D_CSM2x6-46	B_D5_pinion	B_D5_pinion	
+eyes	Mount_B_A4D2_D5Band_1	16	True	rigid	A5R_D5Rack-1	A5R_D5Band-1	B_D5	B_D5	
+eyes	Mount_B_A4D2_D5Pad_1	16	True	rigid	A5R_D5Band-1	A5R_D5Pad-1	B_D5	B_D5	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_31	16	True	rigid	A5R_D5Rack-1	NBK_SNZ2S_M1p4x2p5-67	B_D5	B_D5	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_32	16	True	rigid	A5R_D5Rack-1	NBK_SNZ2S_M1p4x2p5-68	B_D5	B_D5	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_33	16	True	rigid	A5R_D5Rack-1	NBK_SNZ2S_M1p4x2p5-69	B_D5	B_D5	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_31	16	True	rigid	A5R_D5Rack-1	PSM_MTEC_M1p4x1p8-67	B_D5	B_D5	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_32	16	True	rigid	A5R_D5Rack-1	PSM_MTEC_M1p4x1p8-68	B_D5	B_D5	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_33	16	True	rigid	A5R_D5Rack-1	PSM_MTEC_M1p4x1p8-69	B_D5	B_D5	
+eyes	Mount_B_A4D_CSM2x6_23	16	True	rigid	RH_A4D_Pinion28-12	A4D_CSM2x6-47	B_D6_pinion	B_D6_pinion	
+eyes	Mount_B_A4D_CSM2x6_24	16	True	rigid	RH_A4D_Pinion28-12	A4D_CSM2x6-48	B_D6_pinion	B_D6_pinion	
+eyes	Mount_B_A4D2_D6Band_1	16	True	rigid	A5R_D6Rack-1	A5R_D6Band-1	B_D6	B_D6	
+eyes	Mount_B_A4D2_D6Pad_1	16	True	rigid	A5R_D6Band-1	A5R_D6Pad-1	B_D6	B_D6	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_34	16	True	rigid	A5R_D6Rack-1	NBK_SNZ2S_M1p4x2p5-70	B_D6	B_D6	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_35	16	True	rigid	A5R_D6Rack-1	NBK_SNZ2S_M1p4x2p5-71	B_D6	B_D6	
+eyes	Mount_B_NBK_SNZ2S_M1p4x2p5_36	16	True	rigid	A5R_D6Rack-1	NBK_SNZ2S_M1p4x2p5-72	B_D6	B_D6	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_34	16	True	rigid	A5R_D6Rack-1	PSM_MTEC_M1p4x1p8-70	B_D6	B_D6	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_35	16	True	rigid	A5R_D6Rack-1	PSM_MTEC_M1p4x1p8-71	B_D6	B_D6	
+eyes	Mount_B_PSM_MTEC_M1p4x1p8_36	16	True	rigid	A5R_D6Rack-1	PSM_MTEC_M1p4x1p8-72	B_D6	B_D6	
+eyes	Rotor_A_U1	1	True	hinge	LA4D_M5_KS_DX_XM335-9	A4D_Pinion28-1	neck_pitch	A_U1_pinion	False
+eyes	Flange_A_U1	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-9	A4D_Pinion28-1	neck_pitch	A_U1_pinion	
+eyes	Test_A_U1	6	False	suppressed	A5_U1Rack-1	LA4D_M5_KS_DX_XM335-9	A_U1	neck_pitch	
+eyes	Rotor_A_U2	1	True	hinge	LA4D_M5_KS_DX_XM335-10	A4D_Pinion28-2	neck_pitch	A_U2_pinion	False
+eyes	Flange_A_U2	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-10	A4D_Pinion28-2	neck_pitch	A_U2_pinion	
+eyes	Rotor_A_U3	1	True	hinge	LA4D_M5_KS_DX_XM335-11	A4D_Pinion28-3	neck_pitch	A_U3_pinion	False
+eyes	Flange_A_U3	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-11	A4D_Pinion28-3	neck_pitch	A_U3_pinion	
+eyes	Rotor_A_U4	1	True	hinge	LA4D_M5_KS_DX_XM335-12	A4D_Pinion28-4	neck_pitch	A_U4_pinion	False
+eyes	Flange_A_U4	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-12	A4D_Pinion28-4	neck_pitch	A_U4_pinion	
+eyes	Rotor_A_U5	1	True	hinge	LA4D_M5_KS_DX_XM335-13	A4D_Pinion28-5	neck_pitch	A_U5_pinion	False
+eyes	Flange_A_U5	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-13	A4D_Pinion28-5	neck_pitch	A_U5_pinion	
+eyes	Rotor_A_U6	1	True	hinge	LA4D_M5_KS_DX_XM335-14	A4D_Pinion28-6	neck_pitch	A_U6_pinion	False
+eyes	Flange_A_U6	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-14	A4D_Pinion28-6	neck_pitch	A_U6_pinion	
+eyes	Rotor_B_U1	1	True	hinge	LA4D_M5_KS_DX_XM335-21	RH_A4D_Pinion28-1	neck_pitch	B_U1_pinion	False
+eyes	Flange_B_U1	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-21	RH_A4D_Pinion28-1	neck_pitch	B_U1_pinion	
+eyes	Rotor_B_U2	1	True	hinge	LA4D_M5_KS_DX_XM335-22	RH_A4D_Pinion28-2	neck_pitch	B_U2_pinion	False
+eyes	Flange_B_U2	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-22	RH_A4D_Pinion28-2	neck_pitch	B_U2_pinion	
+eyes	Rotor_B_U3	1	True	hinge	LA4D_M5_KS_DX_XM335-23	RH_A4D_Pinion28-3	neck_pitch	B_U3_pinion	False
+eyes	Flange_B_U3	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-23	RH_A4D_Pinion28-3	neck_pitch	B_U3_pinion	
+eyes	Rotor_B_U4	1	True	hinge	LA4D_M5_KS_DX_XM335-24	RH_A4D_Pinion28-4	neck_pitch	B_U4_pinion	False
+eyes	Flange_B_U4	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-24	RH_A4D_Pinion28-4	neck_pitch	B_U4_pinion	
+eyes	Rotor_B_U5	1	True	hinge	LA4D_M5_KS_DX_XM335-25	RH_A4D_Pinion28-5	neck_pitch	B_U5_pinion	False
+eyes	Flange_B_U5	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-25	RH_A4D_Pinion28-5	neck_pitch	B_U5_pinion	
+eyes	Rotor_B_U6	1	True	hinge	LA4D_M5_KS_DX_XM335-26	RH_A4D_Pinion28-6	neck_pitch	B_U6_pinion	False
+eyes	Flange_B_U6	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-26	RH_A4D_Pinion28-6	neck_pitch	B_U6_pinion	
+eyes	Rotor_A_D1	1	True	hinge	LA4D_M5_KS_DX_XM335-15	A4D_Pinion28-7	neck_pitch	A_D1_pinion	False
+eyes	Flange_A_D1	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-15	A4D_Pinion28-7	neck_pitch	A_D1_pinion	
+eyes	Rotor_A_D2	1	True	hinge	LA4D_M5_KS_DX_XM335-16	A4D_Pinion28-8	neck_pitch	A_D2_pinion	False
+eyes	Flange_A_D2	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-16	A4D_Pinion28-8	neck_pitch	A_D2_pinion	
+eyes	Rotor_A_D3	1	True	hinge	LA4D_M5_KS_DX_XM335-17	A4D_Pinion28-9	neck_pitch	A_D3_pinion	False
+eyes	Flange_A_D3	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-17	A4D_Pinion28-9	neck_pitch	A_D3_pinion	
+eyes	Rotor_A_D4	1	True	hinge	LA4D_M5_KS_DX_XM335-18	A4D_Pinion28-10	neck_pitch	A_D4_pinion	False
+eyes	Flange_A_D4	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-18	A4D_Pinion28-10	neck_pitch	A_D4_pinion	
+eyes	Rotor_A_D5	1	True	hinge	LA4D_M5_KS_DX_XM335-19	A4D_Pinion28-11	neck_pitch	A_D5_pinion	False
+eyes	Flange_A_D5	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-19	A4D_Pinion28-11	neck_pitch	A_D5_pinion	
+eyes	Rotor_A_D6	1	True	hinge	LA4D_M5_KS_DX_XM335-20	A4D_Pinion28-12	neck_pitch	A_D6_pinion	False
+eyes	Flange_A_D6	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-20	A4D_Pinion28-12	neck_pitch	A_D6_pinion	
+eyes	Rotor_B_D1	1	True	hinge	LA4D_M5_KS_DX_XM335-27	RH_A4D_Pinion28-7	neck_pitch	B_D1_pinion	False
+eyes	Flange_B_D1	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-27	RH_A4D_Pinion28-7	neck_pitch	B_D1_pinion	
+eyes	Rotor_B_D2	1	True	hinge	LA4D_M5_KS_DX_XM335-28	RH_A4D_Pinion28-8	neck_pitch	B_D2_pinion	False
+eyes	Flange_B_D2	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-28	RH_A4D_Pinion28-8	neck_pitch	B_D2_pinion	
+eyes	Rotor_B_D3	1	True	hinge	LA4D_M5_KS_DX_XM335-29	RH_A4D_Pinion28-9	neck_pitch	B_D3_pinion	False
+eyes	Flange_B_D3	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-29	RH_A4D_Pinion28-9	neck_pitch	B_D3_pinion	
+eyes	Rotor_B_D4	1	True	hinge	LA4D_M5_KS_DX_XM335-30	RH_A4D_Pinion28-10	neck_pitch	B_D4_pinion	False
+eyes	Flange_B_D4	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-30	RH_A4D_Pinion28-10	neck_pitch	B_D4_pinion	
+eyes	Rotor_B_D5	1	True	hinge	LA4D_M5_KS_DX_XM335-31	RH_A4D_Pinion28-11	neck_pitch	B_D5_pinion	False
+eyes	Flange_B_D5	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-31	RH_A4D_Pinion28-11	neck_pitch	B_D5_pinion	
+eyes	Rotor_B_D6	1	True	hinge	LA4D_M5_KS_DX_XM335-32	RH_A4D_Pinion28-12	neck_pitch	B_D6_pinion	False
+eyes	Flange_B_D6	0	True	seat_or_distance	LA4D_M5_KS_DX_XM335-32	RH_A4D_Pinion28-12	neck_pitch	B_D6_pinion	
+eyes	Test_A_U2	6	False	suppressed	A5_U2Rack-1	LA4D_M5_KS_DX_XM335-10	A_U2	neck_pitch	
+eyes	Test_A_U3	6	False	suppressed	A5_U3Rack-1	LA4D_M5_KS_DX_XM335-11	A_U3	neck_pitch	
+eyes	Test_A_U4	6	False	suppressed	A5_U4Rack-1	LA4D_M5_KS_DX_XM335-12	A_U4	neck_pitch	
+eyes	Test_A_U5	6	False	suppressed	A5_U5Rack-1	LA4D_M5_KS_DX_XM335-13	A_U5	neck_pitch	
+eyes	Test_A_U6	6	False	suppressed	A5_U6Rack-1	LA4D_M5_KS_DX_XM335-14	A_U6	neck_pitch	
+eyes	Test_A_D1	6	False	suppressed	A5_D1Rack-1	LA4D_M5_KS_DX_XM335-15	A_D1	neck_pitch	
+eyes	Test_A_D2	6	False	suppressed	A5_D2Rack-1	LA4D_M5_KS_DX_XM335-16	A_D2	neck_pitch	
+eyes	Test_A_D3	6	False	suppressed	A5_D3Rack-1	LA4D_M5_KS_DX_XM335-17	A_D3	neck_pitch	
+eyes	Test_A_D4	6	False	suppressed	A5_D4Rack-1	LA4D_M5_KS_DX_XM335-18	A_D4	neck_pitch	
+eyes	Test_A_D5	6	False	suppressed	A5_D5Rack-1	LA4D_M5_KS_DX_XM335-19	A_D5	neck_pitch	
+eyes	Test_A_D6	6	False	suppressed	A5_D6Rack-1	LA4D_M5_KS_DX_XM335-20	A_D6	neck_pitch	
+eyes	Test_B_U1	6	False	suppressed	A5R_U1Rack-1	LA4D_M5_KS_DX_XM335-21	B_U1	neck_pitch	
+eyes	Test_B_U2	6	False	suppressed	A5R_U2Rack-1	LA4D_M5_KS_DX_XM335-22	B_U2	neck_pitch	
+eyes	Test_B_U3	6	False	suppressed	A5R_U3Rack-1	LA4D_M5_KS_DX_XM335-23	B_U3	neck_pitch	
+eyes	Test_B_U4	6	False	suppressed	A5R_U4Rack-1	LA4D_M5_KS_DX_XM335-24	B_U4	neck_pitch	
+eyes	Test_B_U5	6	False	suppressed	A5R_U5Rack-1	LA4D_M5_KS_DX_XM335-25	B_U5	neck_pitch	
+eyes	Test_B_U6	6	False	suppressed	A5R_U6Rack-1	LA4D_M5_KS_DX_XM335-26	B_U6	neck_pitch	
+eyes	Test_B_D1	6	False	suppressed	A5R_D1Rack-1	LA4D_M5_KS_DX_XM335-27	B_D1	neck_pitch	
+eyes	Test_B_D2	6	False	suppressed	A5R_D2Rack-1	LA4D_M5_KS_DX_XM335-28	B_D2	neck_pitch	
+eyes	Test_B_D3	6	False	suppressed	A5R_D3Rack-1	LA4D_M5_KS_DX_XM335-29	B_D3	neck_pitch	
+eyes	Test_B_D4	6	False	suppressed	A5R_D4Rack-1	LA4D_M5_KS_DX_XM335-30	B_D4	neck_pitch	
+eyes	Test_B_D5	6	False	suppressed	A5R_D5Rack-1	LA4D_M5_KS_DX_XM335-31	B_D5	neck_pitch	
+eyes	Test_B_D6	6	False	suppressed	A5R_D6Rack-1	LA4D_M5_KS_DX_XM335-32	B_D6	neck_pitch	
+eyes	Arc_A_U1	1	True	hinge	A5_U1Rack-1	A5_UCowlC_R5F-1	A_U1	neck_pitch	False
+eyes	Guide_A_U1	5	True	seat_or_distance	A5_U1Rack-1	A5_UCowlC_R5F-1	A_U1	neck_pitch	
+eyes	Mesh_A_U1	10	True	gear	A5_U1Rack-1	A4D_Pinion28-1	A_U1	A_U1_pinion	
+eyes	Arc_A_U2	1	True	hinge	A5_U2Rack-1	A5_UCowlC_R5F-1	A_U2	neck_pitch	False
+eyes	Guide_A_U2	5	True	seat_or_distance	A5_U2Rack-1	A5_UCowlC_R5F-1	A_U2	neck_pitch	
+eyes	Mesh_A_U2	10	True	gear	A5_U2Rack-1	A4D_Pinion28-2	A_U2	A_U2_pinion	
+eyes	Arc_A_U3	1	True	hinge	A5_U3Rack-1	A5_UCowlC_R5F-1	A_U3	neck_pitch	False
+eyes	Guide_A_U3	5	True	seat_or_distance	A5_U3Rack-1	A5_UCowlC_R5F-1	A_U3	neck_pitch	
+eyes	Mesh_A_U3	10	True	gear	A5_U3Rack-1	A4D_Pinion28-3	A_U3	A_U3_pinion	
+eyes	Arc_A_U4	1	True	hinge	A5_U4Rack-1	A5_UCowlC_R5F-1	A_U4	neck_pitch	False
+eyes	Guide_A_U4	5	True	seat_or_distance	A5_U4Rack-1	A5_UCowlC_R5F-1	A_U4	neck_pitch	
+eyes	Mesh_A_U4	10	True	gear	A5_U4Rack-1	A4D_Pinion28-4	A_U4	A_U4_pinion	
+eyes	Arc_A_U5	1	True	hinge	A5_U5Rack-1	A5_UCowlC_R5F-1	A_U5	neck_pitch	False
+eyes	Guide_A_U5	5	True	seat_or_distance	A5_U5Rack-1	A5_UCowlC_R5F-1	A_U5	neck_pitch	
+eyes	Mesh_A_U5	10	True	gear	A5_U5Rack-1	A4D_Pinion28-5	A_U5	A_U5_pinion	
+eyes	Arc_A_U6	1	True	hinge	A5_U6Rack-1	A5_UCowlC_R5F-1	A_U6	neck_pitch	False
+eyes	Guide_A_U6	5	True	seat_or_distance	A5_U6Rack-1	A5_UCowlC_R5F-1	A_U6	neck_pitch	
+eyes	Mesh_A_U6	10	True	gear	A5_U6Rack-1	A4D_Pinion28-6	A_U6	A_U6_pinion	
+eyes	Arc_A_D1	1	True	hinge	A5_D1Rack-1	A5_DCowlC_R5F-1	A_D1	neck_pitch	False
+eyes	Guide_A_D1	5	True	seat_or_distance	A5_D1Rack-1	A5_DCowlC_R5F-1	A_D1	neck_pitch	
+eyes	Mesh_A_D1	10	True	gear	A5_D1Rack-1	A4D_Pinion28-7	A_D1	A_D1_pinion	
+eyes	Arc_A_D2	1	True	hinge	A5_D2Rack-1	A5_DCowlC_R5F-1	A_D2	neck_pitch	False
+eyes	Guide_A_D2	5	True	seat_or_distance	A5_D2Rack-1	A5_DCowlC_R5F-1	A_D2	neck_pitch	
+eyes	Mesh_A_D2	10	True	gear	A5_D2Rack-1	A4D_Pinion28-8	A_D2	A_D2_pinion	
+eyes	Arc_A_D3	1	True	hinge	A5_D3Rack-1	A5_DCowlC_R5F-1	A_D3	neck_pitch	False
+eyes	Guide_A_D3	5	True	seat_or_distance	A5_D3Rack-1	A5_DCowlC_R5F-1	A_D3	neck_pitch	
+eyes	Mesh_A_D3	10	True	gear	A5_D3Rack-1	A4D_Pinion28-9	A_D3	A_D3_pinion	
+eyes	Arc_A_D4	1	True	hinge	A5_D4Rack-1	A5_DCowlC_R5F-1	A_D4	neck_pitch	False
+eyes	Guide_A_D4	5	True	seat_or_distance	A5_D4Rack-1	A5_DCowlC_R5F-1	A_D4	neck_pitch	
+eyes	Mesh_A_D4	10	True	gear	A5_D4Rack-1	A4D_Pinion28-10	A_D4	A_D4_pinion	
+eyes	Arc_A_D5	1	True	hinge	A5_D5Rack-1	A5_DCowlC_R5F-1	A_D5	neck_pitch	False
+eyes	Guide_A_D5	5	True	seat_or_distance	A5_D5Rack-1	A5_DCowlC_R5F-1	A_D5	neck_pitch	
+eyes	Mesh_A_D5	10	True	gear	A5_D5Rack-1	A4D_Pinion28-11	A_D5	A_D5_pinion	
+eyes	Arc_A_D6	1	True	hinge	A5_D6Rack-1	A5_DCowlC_R5F-1	A_D6	neck_pitch	False
+eyes	Guide_A_D6	5	True	seat_or_distance	A5_D6Rack-1	A5_DCowlC_R5F-1	A_D6	neck_pitch	
+eyes	Mesh_A_D6	10	True	gear	A5_D6Rack-1	A4D_Pinion28-12	A_D6	A_D6_pinion	
+eyes	Arc_B_U1	1	True	hinge	A5R_U1Rack-1	A5_UCowlC_R5F-1	B_U1	neck_pitch	False
+eyes	Guide_B_U1	5	True	seat_or_distance	A5R_U1Rack-1	A5_UCowlC_R5F-1	B_U1	neck_pitch	
+eyes	Mesh_B_U1	10	True	gear	A5R_U1Rack-1	RH_A4D_Pinion28-1	B_U1	B_U1_pinion	
+eyes	Arc_B_U2	1	True	hinge	A5R_U2Rack-1	A5_UCowlC_R5F-1	B_U2	neck_pitch	False
+eyes	Guide_B_U2	5	True	seat_or_distance	A5R_U2Rack-1	A5_UCowlC_R5F-1	B_U2	neck_pitch	
+eyes	Mesh_B_U2	10	True	gear	A5R_U2Rack-1	RH_A4D_Pinion28-2	B_U2	B_U2_pinion	
+eyes	Arc_B_U3	1	True	hinge	A5R_U3Rack-1	A5_UCowlC_R5F-1	B_U3	neck_pitch	False
+eyes	Guide_B_U3	5	True	seat_or_distance	A5R_U3Rack-1	A5_UCowlC_R5F-1	B_U3	neck_pitch	
+eyes	Mesh_B_U3	10	True	gear	A5R_U3Rack-1	RH_A4D_Pinion28-3	B_U3	B_U3_pinion	
+eyes	Arc_B_U4	1	True	hinge	A5R_U4Rack-1	A5_UCowlC_R5F-1	B_U4	neck_pitch	False
+eyes	Guide_B_U4	5	True	seat_or_distance	A5R_U4Rack-1	A5_UCowlC_R5F-1	B_U4	neck_pitch	
+eyes	Mesh_B_U4	10	True	gear	A5R_U4Rack-1	RH_A4D_Pinion28-4	B_U4	B_U4_pinion	
+eyes	Arc_B_U5	1	True	hinge	A5R_U5Rack-1	A5_UCowlC_R5F-1	B_U5	neck_pitch	False
+eyes	Guide_B_U5	5	True	seat_or_distance	A5R_U5Rack-1	A5_UCowlC_R5F-1	B_U5	neck_pitch	
+eyes	Mesh_B_U5	10	True	gear	A5R_U5Rack-1	RH_A4D_Pinion28-5	B_U5	B_U5_pinion	
+eyes	Arc_B_U6	1	True	hinge	A5R_U6Rack-1	A5_UCowlC_R5F-1	B_U6	neck_pitch	False
+eyes	Guide_B_U6	5	True	seat_or_distance	A5R_U6Rack-1	A5_UCowlC_R5F-1	B_U6	neck_pitch	
+eyes	Mesh_B_U6	10	True	gear	A5R_U6Rack-1	RH_A4D_Pinion28-6	B_U6	B_U6_pinion	
+eyes	Arc_B_D1	1	True	hinge	A5R_D1Rack-1	A5_DCowlC_R5F-1	B_D1	neck_pitch	False
+eyes	Guide_B_D1	5	True	seat_or_distance	A5R_D1Rack-1	A5_DCowlC_R5F-1	B_D1	neck_pitch	
+eyes	Mesh_B_D1	10	True	gear	A5R_D1Rack-1	RH_A4D_Pinion28-7	B_D1	B_D1_pinion	
+eyes	Arc_B_D2	1	True	hinge	A5R_D2Rack-1	A5_DCowlC_R5F-1	B_D2	neck_pitch	False
+eyes	Guide_B_D2	5	True	seat_or_distance	A5R_D2Rack-1	A5_DCowlC_R5F-1	B_D2	neck_pitch	
+eyes	Mesh_B_D2	10	True	gear	A5R_D2Rack-1	RH_A4D_Pinion28-8	B_D2	B_D2_pinion	
+eyes	Arc_B_D3	1	True	hinge	A5R_D3Rack-1	A5_DCowlC_R5F-1	B_D3	neck_pitch	False
+eyes	Guide_B_D3	5	True	seat_or_distance	A5R_D3Rack-1	A5_DCowlC_R5F-1	B_D3	neck_pitch	
+eyes	Mesh_B_D3	10	True	gear	A5R_D3Rack-1	RH_A4D_Pinion28-9	B_D3	B_D3_pinion	
+eyes	Arc_B_D4	1	True	hinge	A5R_D4Rack-1	A5_DCowlC_R5F-1	B_D4	neck_pitch	False
+eyes	Guide_B_D4	5	True	seat_or_distance	A5R_D4Rack-1	A5_DCowlC_R5F-1	B_D4	neck_pitch	
+eyes	Mesh_B_D4	10	True	gear	A5R_D4Rack-1	RH_A4D_Pinion28-10	B_D4	B_D4_pinion	
+eyes	Arc_B_D5	1	True	hinge	A5R_D5Rack-1	A5_DCowlC_R5F-1	B_D5	neck_pitch	False
+eyes	Guide_B_D5	5	True	seat_or_distance	A5R_D5Rack-1	A5_DCowlC_R5F-1	B_D5	neck_pitch	
+eyes	Mesh_B_D5	10	True	gear	A5R_D5Rack-1	RH_A4D_Pinion28-11	B_D5	B_D5_pinion	
+eyes	Arc_B_D6	1	True	hinge	A5R_D6Rack-1	A5_DCowlC_R5F-1	B_D6	neck_pitch	False
+eyes	Guide_B_D6	5	True	seat_or_distance	A5R_D6Rack-1	A5_DCowlC_R5F-1	B_D6	neck_pitch	
+eyes	Mesh_B_D6	10	True	gear	A5R_D6Rack-1	RH_A4D_Pinion28-12	B_D6	B_D6_pinion	
+eyes	Aim_A_Gaze_Pitch	6	False	suppressed	LA4D_M5_KS_F42_PitchFork-1	LA4D_M5_KS_F41_AzimuthCradle-1	A_Gaze_Pitch	A_Gaze_Yaw	
+eyes	Aim_B_Gaze_Pitch	6	False	suppressed	RH_LA4D_M5_KS_F42_PitchFork-1	RH_LA4D_M5_KS_F41_AzimuthCradle-1	B_Gaze_Pitch	B_Gaze_Yaw	
+eyes	Mount_B_LA4D_M8_KS_V10_OrbitFrameA_1	16	True	rigid	A5_OrbitFrame-1	A5R_OrbitFrame-1	neck_pitch	neck_pitch	
+eyes	Mount_A_Knit	16	True	rigid	A5_Knit-1	A5_OrbitFrame-1	neck_pitch	neck_pitch	
+eyes	Mount_A_BrowClamp	16	True	rigid	A5_BrowClamp-1	A5_OrbitFrame-1	neck_pitch	neck_pitch	
+eyes	Mount_B_Knit	16	True	rigid	A5R_Knit-1	A5R_OrbitFrame-1	neck_pitch	neck_pitch	
+eyes	Mount_B_BrowClamp	16	True	rigid	A5R_BrowClamp-1	A5R_OrbitFrame-1	neck_pitch	neck_pitch	
+eyes	Mount_UCowl	16	True	rigid	A5_UCowlC_R5F-1	A5_OrbitFrame-1	neck_pitch	neck_pitch	
+eyes	Mount_DCowl	16	True	rigid	A5_DCowlC_R5F-1	A5_OrbitFrame-1	neck_pitch	neck_pitch	
+eyes	Mount_A_LA4D_M8_KS_T112_ShoulderM4_1	16	True	rigid	A5_OrbitFrame-1	A5_Shoulder_800-1	neck_pitch	neck_pitch	
+eyes	Mount_A_LA4D_M8_KS_T114_CaptiveM4_1	16	True	rigid	A5_OrbitFrame-1	LA4D_M8_KS_T114_CaptiveM4-3	neck_pitch	neck_pitch	
+eyes	Mount_A_LA4D_M8_KS_T112_ShoulderM4_2	16	True	rigid	A5_OrbitFrame-1	A5_Shoulder_859-1	neck_pitch	neck_pitch	
+eyes	Mount_A_LA4D_M8_KS_T114_CaptiveM4_2	16	True	rigid	A5_OrbitFrame-1	LA4D_M8_KS_T114_CaptiveM4-5	neck_pitch	neck_pitch	
+eyes	Mount_B_LA4D_M8_KS_T112_ShoulderM4_1	16	True	rigid	A5R_OrbitFrame-1	A5_Shoulder_800-2	neck_pitch	neck_pitch	
+eyes	Mount_B_LA4D_M8_KS_T114_CaptiveM4_1	16	True	rigid	A5R_OrbitFrame-1	LA4D_M8_KS_T114_CaptiveM4-4	neck_pitch	neck_pitch	
+eyes	Mount_B_LA4D_M8_KS_T112_ShoulderM4_2	16	True	rigid	A5R_OrbitFrame-1	A5_Shoulder_859-2	neck_pitch	neck_pitch	
+eyes	Mount_B_LA4D_M8_KS_T114_CaptiveM4_2	16	True	rigid	A5R_OrbitFrame-1	LA4D_M8_KS_T114_CaptiveM4-6	neck_pitch	neck_pitch	
+eyes	A_OrbitMotor_14	16	True	rigid	LA4D_M5_KS_DX_XM335-2	A5_OrbitFrame-1	neck_pitch	neck_pitch	
+eyes	A_OrbitMotor_15	16	True	rigid	LA4D_M5_KS_DX_XM335-3	A5_OrbitFrame-1	neck_pitch	neck_pitch	
+eyes	A_OrbitMotor_16	16	True	rigid	LA4D_M5_KS_DX_XM335-4	A5_OrbitFrame-1	neck_pitch	neck_pitch	
+eyes	A_Collar_1	16	True	rigid	LA4D_M8_KS_T113_ClampCollar-1	A5_OrbitFrame-1	neck_pitch	neck_pitch	
+eyes	A_Collar_2	16	True	rigid	LA4D_M8_KS_T113_ClampCollar-2	A5_OrbitFrame-1	neck_pitch	neck_pitch	
+eyes	A_PinFloat_1	5	True	rigid	LA4D_M8_KS_TU03_SaddleFork-1	LA4D_M8_KS_T716_GroovePin-1	A_Blink_Upper	A_Blink_Upper	
+eyes	A_PinFloat_2	5	True	rigid	LA4D_M8_KS_TD03_SaddleFork-1	LA4D_M8_KS_T716_GroovePin-2	A_Blink_Lower	A_Blink_Lower	
+eyes	B_OrbitMotor_14	16	True	rigid	LA4D_M5_KS_DX_XM335-6	A5R_OrbitFrame-1	neck_pitch	neck_pitch	
+eyes	B_OrbitMotor_15	16	True	rigid	LA4D_M5_KS_DX_XM335-7	A5R_OrbitFrame-1	neck_pitch	neck_pitch	
+eyes	B_OrbitMotor_16	16	True	rigid	LA4D_M5_KS_DX_XM335-8	A5R_OrbitFrame-1	neck_pitch	neck_pitch	
+eyes	B_Collar_1	16	True	rigid	LA4D_M8_KS_T113_ClampCollar-3	A5R_OrbitFrame-1	neck_pitch	neck_pitch	
+eyes	B_Collar_2	16	True	rigid	LA4D_M8_KS_T113_ClampCollar-4	A5R_OrbitFrame-1	neck_pitch	neck_pitch	
+eyes	B_PinFloat_1	5	True	rigid	RH_LA4D_M8_KS_TU03_SaddleFork-1	LA4D_M8_KS_T716_GroovePin-3	B_Blink_Upper	B_Blink_Upper	
+eyes	B_PinFloat_2	5	True	rigid	RH_LA4D_M8_KS_TD03_SaddleFork-1	LA4D_M8_KS_T716_GroovePin-4	B_Blink_Lower	B_Blink_Lower	
+eyes	Aim_A_Gaze_Yaw	6	False	suppressed	LA4D_M5_KS_F41_AzimuthCradle-1	A5_OrbitFrame-1	A_Gaze_Yaw	neck_pitch	
+eyes	Aim_B_Gaze_Yaw	6	False	suppressed	RH_LA4D_M5_KS_F41_AzimuthCradle-1	A5R_OrbitFrame-1	B_Gaze_Yaw	neck_pitch	
+eyes	A_同心4	1	True	rigid	H6_G10_A_Single-1	LA4D_G11_TC_M2x3-1	A_Gaze_Pitch	A_Gaze_Pitch	True
+eyes	A_重合3	0	True	rigid	H6_G10_A_Single-1	LA4D_G11_TC_M2x3-1	A_Gaze_Pitch	A_Gaze_Pitch	
+eyes	A_同心5	1	True	rigid	H6_G10_A_Single-1	LA4D_G11_TC_M2x3-3	A_Gaze_Pitch	A_Gaze_Pitch	True
+eyes	A_重合4	0	True	rigid	H6_G10_A_Single-1	LA4D_G11_TC_M2x3-3	A_Gaze_Pitch	A_Gaze_Pitch	
+eyes	A_同心6	1	True	rigid	H6_G10_A_Single-1	LA4D_G11_TC_M2x3-4	A_Gaze_Pitch	A_Gaze_Pitch	True
+eyes	A_重合5	0	True	rigid	H6_G10_A_Single-1	LA4D_G11_TC_M2x3-4	A_Gaze_Pitch	A_Gaze_Pitch	
+eyes	A_同心7	1	True	rigid	H6_G10_A_Single-1	LA4D_G11_TC_M2x3-5	A_Gaze_Pitch	A_Gaze_Pitch	True
+eyes	A_重合6	0	True	rigid	H6_G10_A_Single-1	LA4D_G11_TC_M2x3-5	A_Gaze_Pitch	A_Gaze_Pitch	
+eyes	A_同心8	1	True	rigid	H6_G10_A_Single-1	LA4D_Raspberry_Pi_Camera_Module-1	A_Gaze_Pitch	A_Gaze_Pitch	False
+eyes	A_平行1	3	True	rigid	H6_G10_A_Single-1	LA4D_Raspberry_Pi_Camera_Module-1	A_Gaze_Pitch	A_Gaze_Pitch	
+eyes	A_重合7	0	True	rigid	H6_G10_A_Single-1	LA4D_Raspberry_Pi_Camera_Module-1	A_Gaze_Pitch	A_Gaze_Pitch	
+eyes	A_同心9	1	True	rigid	LA4D_Boom-1	LA4D_G11_TC_M2x3-1	A_Gaze_Pitch	A_Gaze_Pitch	False
+eyes	A_重合8	0	True	rigid	LA4D_Boom-1	LA4D_Raspberry_Pi_Camera_Module-1	A_Gaze_Pitch	A_Gaze_Pitch	
+eyes	A_同心10	1	True	rigid	LA4D_Boom-1	LA4D_Raspberry_Pi_Camera_Module-1	A_Gaze_Pitch	A_Gaze_Pitch	False
+eyes	A_同心11	1	True	rigid	LA4D_Boom-1	LA4D_M5_KS_F42_PitchFork-1	A_Gaze_Pitch	A_Gaze_Pitch	False
+eyes	A_重合9	0	True	rigid	LA4D_Boom-1	LA4D_M5_KS_F42_PitchFork-1	A_Gaze_Pitch	A_Gaze_Pitch	
+eyes	A_重合10	0	True	rigid	LA4D_Boom-1	LA4D_M5_KS_F42_PitchFork-1	A_Gaze_Pitch	A_Gaze_Pitch	
+eyes	A_同心13	1	True	rigid	LA4D_M5_KS_DX_XM335-1	LA4D_M5_KS_F41_AzimuthCradle-1	A_Gaze_Yaw	A_Gaze_Yaw	False
+eyes	A_同心14	1	True	rigid	LA4D_M5_KS_DX_XM335-1	LA4D_M5_KS_F41_AzimuthCradle-1	A_Gaze_Yaw	A_Gaze_Yaw	False
+eyes	A_重合12	0	True	rigid	LA4D_M5_KS_DX_XM335-1	LA4D_M5_KS_F41_AzimuthCradle-1	A_Gaze_Yaw	A_Gaze_Yaw	
+eyes	B_同心4	1	True	rigid	H6_G10_B_Single-1	LA4D_G11_TC_M2x3-11	B_Gaze_Pitch	B_Gaze_Pitch	True
+eyes	B_重合3	0	True	rigid	H6_G10_B_Single-1	LA4D_G11_TC_M2x3-11	B_Gaze_Pitch	B_Gaze_Pitch	
+eyes	B_同心5	1	True	rigid	H6_G10_B_Single-1	LA4D_G11_TC_M2x3-13	B_Gaze_Pitch	B_Gaze_Pitch	True
+eyes	B_重合4	0	True	rigid	H6_G10_B_Single-1	LA4D_G11_TC_M2x3-13	B_Gaze_Pitch	B_Gaze_Pitch	
+eyes	B_同心6	1	True	rigid	H6_G10_B_Single-1	LA4D_G11_TC_M2x3-14	B_Gaze_Pitch	B_Gaze_Pitch	True
+eyes	B_重合5	0	True	rigid	H6_G10_B_Single-1	LA4D_G11_TC_M2x3-14	B_Gaze_Pitch	B_Gaze_Pitch	
+eyes	B_同心7	1	True	rigid	H6_G10_B_Single-1	LA4D_G11_TC_M2x3-15	B_Gaze_Pitch	B_Gaze_Pitch	True
+eyes	B_重合6	0	True	rigid	H6_G10_B_Single-1	LA4D_G11_TC_M2x3-15	B_Gaze_Pitch	B_Gaze_Pitch	
+eyes	B_同心8	1	True	rigid	H6_G10_B_Single-1	LA4D_Raspberry_Pi_Camera_Module-2	B_Gaze_Pitch	B_Gaze_Pitch	False
+eyes	B_平行1	3	True	rigid	H6_G10_B_Single-1	LA4D_Raspberry_Pi_Camera_Module-2	B_Gaze_Pitch	B_Gaze_Pitch	
+eyes	B_重合7	0	True	rigid	H6_G10_B_Single-1	LA4D_Raspberry_Pi_Camera_Module-2	B_Gaze_Pitch	B_Gaze_Pitch	
+eyes	B_同心9	1	True	rigid	RH_LA4D_Boom-1	LA4D_G11_TC_M2x3-11	B_Gaze_Pitch	B_Gaze_Pitch	False
+eyes	B_重合8	0	True	rigid	RH_LA4D_Boom-1	LA4D_Raspberry_Pi_Camera_Module-2	B_Gaze_Pitch	B_Gaze_Pitch	
+eyes	B_同心10	1	True	rigid	RH_LA4D_Boom-1	LA4D_Raspberry_Pi_Camera_Module-2	B_Gaze_Pitch	B_Gaze_Pitch	False
+eyes	B_同心11	1	True	rigid	RH_LA4D_Boom-1	RH_LA4D_M5_KS_F42_PitchFork-1	B_Gaze_Pitch	B_Gaze_Pitch	False
+eyes	B_重合9	0	True	rigid	RH_LA4D_Boom-1	RH_LA4D_M5_KS_F42_PitchFork-1	B_Gaze_Pitch	B_Gaze_Pitch	
+eyes	B_重合10	0	True	rigid	RH_LA4D_Boom-1	RH_LA4D_M5_KS_F42_PitchFork-1	B_Gaze_Pitch	B_Gaze_Pitch	
+eyes	B_同心13	1	True	rigid	LA4D_M5_KS_DX_XM335-5	RH_LA4D_M5_KS_F41_AzimuthCradle-1	B_Gaze_Yaw	B_Gaze_Yaw	False
+eyes	B_同心14	1	True	rigid	LA4D_M5_KS_DX_XM335-5	RH_LA4D_M5_KS_F41_AzimuthCradle-1	B_Gaze_Yaw	B_Gaze_Yaw	False
+eyes	B_重合12	0	True	rigid	LA4D_M5_KS_DX_XM335-5	RH_LA4D_M5_KS_F41_AzimuthCradle-1	B_Gaze_Yaw	B_Gaze_Yaw	
+eyes	Mount_A_SkinSeat	16	True	rigid	A5_OrbitFrame-1	A5_SkinSeatD-1	neck_pitch	neck_pitch	
+eyes	Mount_A_A4D3_Skin_1	16	True	rigid	A4D3_Skin-1	A5_SkinSeatD-1	neck_pitch	neck_pitch	
+eyes	Mount_B_SkinSeat	16	True	rigid	A5R_OrbitFrame-1	A5R_SkinSeatD-1	neck_pitch	neck_pitch	
+eyes	Mount_B_A4D3_Skin_1	16	True	rigid	RH_A4D3_Skin-1	A5R_SkinSeatD-1	neck_pitch	neck_pitch	
+eyes	Aim_A_Blink_Upper	6	False	suppressed	LA4D_M8_KS_TU03_SaddleFork-1	A5_OrbitFrame-1	A_Blink_Upper	neck_pitch	
+eyes	Aim_A_Blink_Lower	6	False	suppressed	LA4D_M8_KS_TD03_SaddleFork-1	A5_OrbitFrame-1	A_Blink_Lower	neck_pitch	
+eyes	Aim_B_Blink_Upper	6	False	suppressed	RH_LA4D_M8_KS_TU03_SaddleFork-1	A5R_OrbitFrame-1	B_Blink_Upper	neck_pitch	
+eyes	Aim_B_Blink_Lower	6	False	suppressed	RH_LA4D_M8_KS_TD03_SaddleFork-1	A5R_OrbitFrame-1	B_Blink_Lower	neck_pitch	
+eyes	Mount_Bridge	16	True	rigid	A5_OrbitFrame-1	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AU1_1	16	True	rigid	A5_M2x4-1	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AU1_2	16	True	rigid	A5_M2x4-2	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AU1_3	16	True	rigid	A5_M2x4-3	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AU1_4	16	True	rigid	A5_M2x4-4	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AU2_1	16	True	rigid	A5_M2x4-5	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AU2_2	16	True	rigid	A5_M2x4-6	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AU2_3	16	True	rigid	A5_M2x4-7	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AU3_1	16	True	rigid	A5_M2x4-8	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AU3_2	16	True	rigid	A5_M2x4-9	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AU3_3	16	True	rigid	A5_M2x4-10	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AU3_4	16	True	rigid	A5_M2x4-11	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AU4_1	16	True	rigid	A5_M2x4-12	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AU4_2	16	True	rigid	A5_M2x4-13	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AU4_3	16	True	rigid	A5_M2x4-14	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AU4_4	16	True	rigid	A5_M2x4-15	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AU5_1	16	True	rigid	A5_M2x4-16	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AU5_2	16	True	rigid	A5_M2x4-17	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AU5_3	16	True	rigid	A5_M2x4-18	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AU5_4	16	True	rigid	A5_M2x4-19	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AU6_1	16	True	rigid	A5_M2x4-20	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AU6_2	16	True	rigid	A5_M2x4-21	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AU6_3	16	True	rigid	A5_M2x4-22	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AU6_4	16	True	rigid	A5_M2x4-23	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AD1_1	16	True	rigid	A5_M2x4-24	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AD1_2	16	True	rigid	A5_M2x4-25	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AD1_3	16	True	rigid	A5_M2x4-26	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AD1_4	16	True	rigid	A5_M2x4-27	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AD2_1	16	True	rigid	A5_M2x4-28	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AD2_2	16	True	rigid	A5_M2x4-29	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AD2_3	16	True	rigid	A5_M2x4-30	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AD2_4	16	True	rigid	A5_M2x4-31	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AD3_1	16	True	rigid	A5_M2x4-32	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AD3_2	16	True	rigid	A5_M2x4-33	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AD3_3	16	True	rigid	A5_M2x4-34	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AD3_4	16	True	rigid	A5_M2x4-35	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AD4_1	16	True	rigid	A5_M2x4-36	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AD4_2	16	True	rigid	A5_M2x4-37	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AD4_3	16	True	rigid	A5_M2x4-38	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AD4_4	16	True	rigid	A5_M2x4-39	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AD5_1	16	True	rigid	A5_M2x4-40	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AD5_2	16	True	rigid	A5_M2x4-41	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AD5_3	16	True	rigid	A5_M2x4-42	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AD5_4	16	True	rigid	A5_M2x4-43	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AD6_1	16	True	rigid	A5_M2x4-44	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AD6_2	16	True	rigid	A5_M2x4-45	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AD6_3	16	True	rigid	A5_M2x4-46	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_AD6_4	16	True	rigid	A5_M2x4-47	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_V10_A_1	16	True	rigid	A4D_M3x10-1	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_V10_A_2	16	True	rigid	A4D_M3x10-2	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_V10_A_3	16	True	rigid	A4D_M3x10-3	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_V10_A_4	16	True	rigid	A4D_M3x10-4	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_Side_AU	16	True	rigid	A4D_M2x8-1	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_Side_AD	16	True	rigid	A4D_M2x8-2	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BU1_1	16	True	rigid	A5_M2x4-48	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BU1_2	16	True	rigid	A5_M2x4-49	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BU1_3	16	True	rigid	A5_M2x4-50	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BU1_4	16	True	rigid	A5_M2x4-51	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BU2_1	16	True	rigid	A5_M2x4-52	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BU2_2	16	True	rigid	A5_M2x4-53	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BU2_3	16	True	rigid	A5_M2x4-54	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BU3_1	16	True	rigid	A5_M2x4-55	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BU3_2	16	True	rigid	A5_M2x4-56	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BU3_3	16	True	rigid	A5_M2x4-57	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BU3_4	16	True	rigid	A5_M2x4-58	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BU4_1	16	True	rigid	A5_M2x4-59	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BU4_2	16	True	rigid	A5_M2x4-60	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BU4_3	16	True	rigid	A5_M2x4-61	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BU4_4	16	True	rigid	A5_M2x4-62	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BU5_1	16	True	rigid	A5_M2x4-63	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BU5_2	16	True	rigid	A5_M2x4-64	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BU5_3	16	True	rigid	A5_M2x4-65	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BU5_4	16	True	rigid	A5_M2x4-66	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BU6_1	16	True	rigid	A5_M2x4-67	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BU6_2	16	True	rigid	A5_M2x4-68	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BU6_3	16	True	rigid	A5_M2x4-69	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BU6_4	16	True	rigid	A5_M2x4-70	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BD1_1	16	True	rigid	A5_M2x4-71	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BD1_2	16	True	rigid	A5_M2x4-72	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BD1_3	16	True	rigid	A5_M2x4-73	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BD1_4	16	True	rigid	A5_M2x4-74	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BD2_1	16	True	rigid	A5_M2x4-75	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BD2_2	16	True	rigid	A5_M2x4-76	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BD2_3	16	True	rigid	A5_M2x4-77	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BD2_4	16	True	rigid	A5_M2x4-78	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BD3_1	16	True	rigid	A5_M2x4-79	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BD3_2	16	True	rigid	A5_M2x4-80	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BD3_3	16	True	rigid	A5_M2x4-81	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BD3_4	16	True	rigid	A5_M2x4-82	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BD4_1	16	True	rigid	A5_M2x4-83	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BD4_2	16	True	rigid	A5_M2x4-84	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BD4_3	16	True	rigid	A5_M2x4-85	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BD4_4	16	True	rigid	A5_M2x4-86	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BD5_1	16	True	rigid	A5_M2x4-87	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BD5_2	16	True	rigid	A5_M2x4-88	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BD5_3	16	True	rigid	A5_M2x4-89	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BD5_4	16	True	rigid	A5_M2x4-90	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BD6_1	16	True	rigid	A5_M2x4-91	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BD6_2	16	True	rigid	A5_M2x4-92	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BD6_3	16	True	rigid	A5_M2x4-93	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_M2_BD6_4	16	True	rigid	A5_M2x4-94	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_V10_B_1	16	True	rigid	A4D_M3x10-5	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_V10_B_2	16	True	rigid	A4D_M3x10-6	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_V10_B_3	16	True	rigid	A4D_M3x10-7	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_V10_B_4	16	True	rigid	A4D_M3x10-8	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_Side_BU	16	True	rigid	A4D_M2x8-3	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_Frame_Side_BD	16	True	rigid	A4D_M2x8-4	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_A_LA4D_M5_KS_DX_XM335_1	16	True	rigid	LA4D_M5_KS_DX_XM335-9	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_A_LA4D_M5_KS_DX_XM335_2	16	True	rigid	LA4D_M5_KS_DX_XM335-10	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_A_LA4D_M5_KS_DX_XM335_3	16	True	rigid	LA4D_M5_KS_DX_XM335-11	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_A_LA4D_M5_KS_DX_XM335_4	16	True	rigid	LA4D_M5_KS_DX_XM335-12	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_A_LA4D_M5_KS_DX_XM335_5	16	True	rigid	LA4D_M5_KS_DX_XM335-13	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_A_LA4D_M5_KS_DX_XM335_6	16	True	rigid	LA4D_M5_KS_DX_XM335-14	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_A_LA4D_M5_KS_DX_XM335_7	16	True	rigid	LA4D_M5_KS_DX_XM335-15	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_A_LA4D_M5_KS_DX_XM335_8	16	True	rigid	LA4D_M5_KS_DX_XM335-16	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_A_LA4D_M5_KS_DX_XM335_9	16	True	rigid	LA4D_M5_KS_DX_XM335-17	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_A_LA4D_M5_KS_DX_XM335_10	16	True	rigid	LA4D_M5_KS_DX_XM335-18	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_A_LA4D_M5_KS_DX_XM335_11	16	True	rigid	LA4D_M5_KS_DX_XM335-19	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_A_LA4D_M5_KS_DX_XM335_12	16	True	rigid	LA4D_M5_KS_DX_XM335-20	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_B_LA4D_M5_KS_DX_XM335_1	16	True	rigid	LA4D_M5_KS_DX_XM335-21	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_B_LA4D_M5_KS_DX_XM335_2	16	True	rigid	LA4D_M5_KS_DX_XM335-22	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_B_LA4D_M5_KS_DX_XM335_3	16	True	rigid	LA4D_M5_KS_DX_XM335-23	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_B_LA4D_M5_KS_DX_XM335_4	16	True	rigid	LA4D_M5_KS_DX_XM335-24	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_B_LA4D_M5_KS_DX_XM335_5	16	True	rigid	LA4D_M5_KS_DX_XM335-25	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_B_LA4D_M5_KS_DX_XM335_6	16	True	rigid	LA4D_M5_KS_DX_XM335-26	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_B_LA4D_M5_KS_DX_XM335_7	16	True	rigid	LA4D_M5_KS_DX_XM335-27	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_B_LA4D_M5_KS_DX_XM335_8	16	True	rigid	LA4D_M5_KS_DX_XM335-28	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_B_LA4D_M5_KS_DX_XM335_9	16	True	rigid	LA4D_M5_KS_DX_XM335-29	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_B_LA4D_M5_KS_DX_XM335_10	16	True	rigid	LA4D_M5_KS_DX_XM335-30	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_B_LA4D_M5_KS_DX_XM335_11	16	True	rigid	LA4D_M5_KS_DX_XM335-31	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Mount_B_LA4D_M5_KS_DX_XM335_12	16	True	rigid	LA4D_M5_KS_DX_XM335-32	A5_MotorBridgeD1-1	neck_pitch	neck_pitch	
+eyes	Seat_A_同心29	1	True	rigid	LA4D_M8_KS_T717_GroovePin-1	LA4D_M8_KS_TU710_CrankA-1	A_Blink_Upper_crank	A_Blink_Upper_crank	True
+eyes	Seat_A_同心40	1	True	rigid	LA4D_M8_KS_T717_GroovePin-2	LA4D_M8_KS_TD710_CrankA-1	A_Blink_Lower_crank	A_Blink_Lower_crank	True
+eyes	Seat_B_同心29	1	True	rigid	LA4D_M8_KS_T717_GroovePin-3	RH_LA4D_M8_KS_TU710_CrankA-1	B_Blink_Upper_crank	B_Blink_Upper_crank	True
+eyes	Seat_B_同心40	1	True	rigid	LA4D_M8_KS_T717_GroovePin-4	RH_LA4D_M8_KS_TD710_CrankA-1	B_Blink_Lower_crank	B_Blink_Lower_crank	True
+eyes	Clock_A_同心18	6	True	rigid	LA4D_M8_KS_T120_FlangePOM-1	LA4D_M8_KS_TD03_SaddleFork-1	A_Blink_Lower	A_Blink_Lower	
+eyes	Clock_A_同心39	6	True	rigid	LA4D_M8_KS_T716_GroovePin-2	LA4D_M8_KS_TD03_SaddleFork-1	A_Blink_Lower	A_Blink_Lower	
+eyes	Clock_A_同心45	6	True	rigid	LA4D_M8_KS_T120_FlangePOM-4	LA4D_M8_KS_TD03_SaddleFork-1	A_Blink_Lower	A_Blink_Lower	
+eyes	Clock_A_同心19	6	True	rigid	LA4D_M8_KS_T120_FlangePOM-2	LA4D_M8_KS_TU03_SaddleFork-1	A_Blink_Upper	A_Blink_Upper	
+eyes	Clock_A_同心33	6	True	rigid	LA4D_M8_KS_T716_GroovePin-1	LA4D_M8_KS_TU03_SaddleFork-1	A_Blink_Upper	A_Blink_Upper	
+eyes	Clock_A_同心44	6	True	rigid	LA4D_M8_KS_T120_FlangePOM-3	LA4D_M8_KS_TU03_SaddleFork-1	A_Blink_Upper	A_Blink_Upper	
+eyes	Clock_B_同心18	6	True	rigid	LA4D_M8_KS_T120_FlangePOM-5	RH_LA4D_M8_KS_TD03_SaddleFork-1	B_Blink_Lower	B_Blink_Lower	
+eyes	Clock_B_同心39	6	True	rigid	LA4D_M8_KS_T716_GroovePin-4	RH_LA4D_M8_KS_TD03_SaddleFork-1	B_Blink_Lower	B_Blink_Lower	
+eyes	Clock_B_同心45	6	True	rigid	LA4D_M8_KS_T120_FlangePOM-8	RH_LA4D_M8_KS_TD03_SaddleFork-1	B_Blink_Lower	B_Blink_Lower	
+eyes	Clock_B_同心19	6	True	rigid	LA4D_M8_KS_T120_FlangePOM-6	RH_LA4D_M8_KS_TU03_SaddleFork-1	B_Blink_Upper	B_Blink_Upper	
+eyes	Clock_B_同心33	6	True	rigid	LA4D_M8_KS_T716_GroovePin-3	RH_LA4D_M8_KS_TU03_SaddleFork-1	B_Blink_Upper	B_Blink_Upper	
+eyes	Clock_B_同心44	6	True	rigid	LA4D_M8_KS_T120_FlangePOM-7	RH_LA4D_M8_KS_TU03_SaddleFork-1	B_Blink_Upper	B_Blink_Upper	
+eyes	同心51	1	True	rigid	A4D_M3x10-3	A5_OrbitFrame-1	neck_pitch	neck_pitch	False
+eyes	同心52	1	True	rigid	A4D_M3x10-4	A5_OrbitFrame-1	neck_pitch	neck_pitch	False
+eyes	B_Lid_D_Insert0_Rigid	16	True	rigid	RH_A4D_Cap_D-1	LA4D_G11_TC_M2x3-19	B_Blink_Lower	B_Blink_Lower	
+eyes	B_Lid_D_Insert1_Rigid	16	True	rigid	RH_A4D_Cap_D-1	LA4D_G11_TC_M2x3-20	B_Blink_Lower	B_Blink_Lower	
+eyes	B_Lid_D_Insert2_Rigid	16	True	rigid	RH_A4D_Cap_D-1	LA4D_G11_TC_M2x3-12	B_Blink_Lower	B_Blink_Lower	
+eyes	B_Lid_D_Bolt0_Rigid	16	True	rigid	RH_A4D_Cap_D-1	A4D_M2x6Low-10	B_Blink_Lower	B_Blink_Lower	
+eyes	B_Lid_D_Bolt1_Rigid	16	True	rigid	RH_A4D_Cap_D-1	A4D_M2x6Low-11	B_Blink_Lower	B_Blink_Lower	
+eyes	B_Lid_D_Bolt2_Rigid	16	True	rigid	RH_A4D_Cap_D-1	A4D_M2x6Low-12	B_Blink_Lower	B_Blink_Lower	

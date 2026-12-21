@@ -1,0 +1,47 @@
+﻿ctrl	actuator	coordinate	driven_hinge	motor	housing	output	motor_local_axis	motor_angle_per_driven_hinge	geometry_phase_deg
+0	drive_left_hip_yaw	left_hip_yaw	left_hip_yaw	AK70-9 KV60-20	torso	left_hip_yaw	Y	1	8.88383
+1	drive_left_hip_roll	left_hip_roll	left_hip_roll	AK70-9 KV60-4	left_hip_yaw	left_hip_roll	Y	-1	8.88383
+2	drive_left_hip_pitch	left_hip_pitch	left_hip_pitch	AK70-9 KV60-3	left_hip_roll	left_hip_pitch	Y	-1	-6.11617
+3	drive_left_knee_pitch	left_knee_pitch	left_knee_pitch	AK70-9 KV60-1	left_hip_pitch	left_knee_pitch	Y	1	9.486954
+4	drive_left_ankle_pitch	left_ankle_pitch	left_ankle_pitch	AK45-36 V3.0 KV80-6	left_ankle_pitch	left_knee_pitch	Y	-1	0.603125
+5	drive_right_hip_yaw	right_hip_yaw	right_hip_yaw	AK70-9 KV60-21	torso	right_hip_yaw	Y	1	23.88383
+6	drive_right_hip_roll	right_hip_roll	right_hip_roll	AK70-9 KV60-17	right_hip_yaw	right_hip_roll	Y	-1	8.88383
+7	drive_right_hip_pitch	right_hip_pitch	right_hip_pitch	AK70-9 KV60-16	right_hip_roll	right_hip_pitch	Y	1	-21.11617
+8	drive_right_knee_pitch	right_knee_pitch	right_knee_pitch	AK70-9 KV60-15	right_hip_pitch	right_knee_pitch	Y	-1	-21.719295
+9	drive_right_ankle_pitch	right_ankle_pitch	right_ankle_pitch	AK45-36 V3.0 KV80-8	right_ankle_pitch	right_knee_pitch	Y	1	59.396875
+10	drive_neck_yaw	neck_yaw	neck_yaw	Koda-H6R5-1/AK45-36 V3.0 KV80-1	torso	neck_yaw	Y	1	0.0
+11	drive_neck_roll	neck_roll	neck_roll	Koda-H6R5-1/H6R4-YawUnit-1/AK45-36 V3.0 KV80-1	neck_yaw	neck_roll	Y	1	0.0
+12	drive_neck_pitch	neck_pitch	neck_pitch	Koda-H6R5-1/H6R5-NeckUnit-1/AK45-36 V3.0 KV80-1	neck_roll	neck_pitch	Y	1	0.0
+13	drive_jaw	jaw	jaw	Koda-H6R5-1/H6R5-HeadUnit-1/M8_KS_DX_XM335-1	neck_pitch	jaw	Z	1	0.0
+14	drive_A_Gaze_Yaw	A_Gaze_Yaw	A_Gaze_Yaw	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-2	neck_pitch	A_Gaze_Yaw	Z	1	-0.5562065454
+15	drive_A_Gaze_Pitch	A_Gaze_Pitch	A_Gaze_Pitch	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-1	A_Gaze_Yaw	A_Gaze_Pitch	Z	1	8.1235362076
+16	drive_A_Blink_Upper	A_Blink_Upper	A_Blink_Upper_crank	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-3	neck_pitch	A_Blink_Upper_crank	Z	-1	15.1892242422
+17	drive_A_Blink_Lower	A_Blink_Lower	A_Blink_Lower_crank	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-4	neck_pitch	A_Blink_Lower_crank	Z	1	21.2780042094
+18	drive_B_Gaze_Yaw	B_Gaze_Yaw	B_Gaze_Yaw	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-6	neck_pitch	B_Gaze_Yaw	Z	1	0.5575540443
+19	drive_B_Gaze_Pitch	B_Gaze_Pitch	B_Gaze_Pitch	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-5	B_Gaze_Yaw	B_Gaze_Pitch	Z	-1	-8.1235269845
+20	drive_B_Blink_Upper	B_Blink_Upper	B_Blink_Upper_crank	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-7	neck_pitch	B_Blink_Upper_crank	Z	1	-15.1892017333
+21	drive_B_Blink_Lower	B_Blink_Lower	B_Blink_Lower_crank	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-8	neck_pitch	B_Blink_Lower_crank	Z	-1	-21.278111522
+22	drive_A_U1	A_U1	A_U1_pinion	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-9	neck_pitch	A_U1_pinion	Z	1	0.0
+23	drive_A_U2	A_U2	A_U2_pinion	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-10	neck_pitch	A_U2_pinion	Z	1	0.0
+24	drive_A_U3	A_U3	A_U3_pinion	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-11	neck_pitch	A_U3_pinion	Z	1	0.0
+25	drive_A_U4	A_U4	A_U4_pinion	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-12	neck_pitch	A_U4_pinion	Z	1	0.0
+26	drive_A_U5	A_U5	A_U5_pinion	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-13	neck_pitch	A_U5_pinion	Z	1	0.0
+27	drive_A_U6	A_U6	A_U6_pinion	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-14	neck_pitch	A_U6_pinion	Z	1	0.0
+28	drive_A_D1	A_D1	A_D1_pinion	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-15	neck_pitch	A_D1_pinion	Z	1	0.0
+29	drive_A_D2	A_D2	A_D2_pinion	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-16	neck_pitch	A_D2_pinion	Z	1	0.0
+30	drive_A_D3	A_D3	A_D3_pinion	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-17	neck_pitch	A_D3_pinion	Z	1	0.0
+31	drive_A_D4	A_D4	A_D4_pinion	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-18	neck_pitch	A_D4_pinion	Z	1	0.0
+32	drive_A_D5	A_D5	A_D5_pinion	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-19	neck_pitch	A_D5_pinion	Z	1	0.0
+33	drive_A_D6	A_D6	A_D6_pinion	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-20	neck_pitch	A_D6_pinion	Z	1	0.0
+34	drive_B_U1	B_U1	B_U1_pinion	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-21	neck_pitch	B_U1_pinion	Z	1	0.0
+35	drive_B_U2	B_U2	B_U2_pinion	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-22	neck_pitch	B_U2_pinion	Z	1	0.0
+36	drive_B_U3	B_U3	B_U3_pinion	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-23	neck_pitch	B_U3_pinion	Z	1	0.0
+37	drive_B_U4	B_U4	B_U4_pinion	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-24	neck_pitch	B_U4_pinion	Z	1	0.0
+38	drive_B_U5	B_U5	B_U5_pinion	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-25	neck_pitch	B_U5_pinion	Z	1	0.0
+39	drive_B_U6	B_U6	B_U6_pinion	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-26	neck_pitch	B_U6_pinion	Z	1	0.0
+40	drive_B_D1	B_D1	B_D1_pinion	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-27	neck_pitch	B_D1_pinion	Z	1	0.0
+41	drive_B_D2	B_D2	B_D2_pinion	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-28	neck_pitch	B_D2_pinion	Z	1	0.0
+42	drive_B_D3	B_D3	B_D3_pinion	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-29	neck_pitch	B_D3_pinion	Z	1	0.0
+43	drive_B_D4	B_D4	B_D4_pinion	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-30	neck_pitch	B_D4_pinion	Z	1	0.0
+44	drive_B_D5	B_D5	B_D5_pinion	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-31	neck_pitch	B_D5_pinion	Z	1	0.0
+45	drive_B_D6	B_D6	B_D6_pinion	Koda-H6R5-1/H6R5-HeadUnit-1/Koda-A5D-Eyes-R5-1/LA4D_M5_KS_DX_XM335-32	neck_pitch	B_D6_pinion	Z	1	0.0

@@ -1,0 +1,24 @@
+﻿first	second	constraint_rank	source_mates
+AK45-36 V3.0 KV80-6	ankle_pitch_holder-1	6	平行9 同心18 同心19 重合14
+AK45-36 V3.0 KV80-6	link1-1	5	同心15 重合12
+AK70-9 KV60-1	link1-1	5	重合15 同心30
+AK70-9 KV60-1	link2-1	6	重合18 同心40 同心41
+AK70-9 KV60-3	link2-1	5	重合20 同心35
+AK70-9 KV60-3	link3-1	6	重合21 同心34 同心42
+AK70-9 KV60-4	link3-1	5	重合22 同心36
+AK70-9 KV60-4	link4-1	6	同心37 重合23 同心38
+Mirrorankle_pitch_holder-2	Mirrorfoot-3	6	同心43 同心44 重合29
+AK45-36 V3.0 KV80-8	Mirrorankle_pitch_holder-2	6	同心45 同心46 重合30
+AK45-36 V3.0 KV80-8	Mirrorlink1-2	5	同心47 重合31
+AK70-9 KV60-15	Mirrorlink1-2	5	同心48 重合32
+AK70-9 KV60-15	Mirrorlink2-3	6	同心49 同心50 重合33
+AK70-9 KV60-16	Mirrorlink2-3	5	同心51 重合34
+AK70-9 KV60-17	Mirrorlink3-2	5	同心52 重合35
+AK70-9 KV60-16	Mirrorlink3-2	6	同心54 同心55 重合36
+AK70-9 KV60-17	Mirrorlink4-2	6	同心56 同心57 重合37
+ankle_pitch_holder-1	foot-3	6	重合39 同心59 同心60
+Koda_ReadOnly_Extract	link5-2	6	重合56 重合57 重合58
+AK70-9 KV60-20	link5-2	6	同心78 重合60 同心80
+AK70-9 KV60-21	link5-2	6	同心79 重合61 同心81
+AK70-9 KV60-20	link4-1	5	同心84 重合63
+AK70-9 KV60-21	Mirrorlink4-2	5	同心85 重合64

@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "blink_ms": [
+    100,
+    200,
+    500
+  ],
+  "preview_restore": true,
+  "single_pose": true,
+  "overlay": true,
+  "loop": true,
+  "drag_drop": true,
+  "edit": true,
+  "delete": true,
+  "reload": true,
+  "snapshot": true,
+  "blink_100ms_stops": [
+    50,
+    100,
+    120,
+    140,
+    160,
+    180,
+    200,
+    250,
+    300
+  ]
+}

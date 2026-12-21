@@ -1,0 +1,37 @@
+{
+  "parts": 23,
+  "twist_variables": 138,
+  "mount_mates": 60,
+  "pose_mates": 10,
+  "rank_mounts_only": 128,
+  "rank_with_pose": 138,
+  "nonzero_min_singular": 0.022066714199026626,
+  "max_twist_residual": 2.7755575615628914e-17,
+  "hinge_twist_rank": 10,
+  "pose_constraint_rank_on_hinges": 10,
+  "reduced_pose_rank": 10,
+  "unassigned_root_face_mates": [
+    "同心63",
+    "重合42",
+    "同心86",
+    "重合65",
+    "同心88",
+    "同心89",
+    "重合66",
+    "同心90",
+    "重合67",
+    "同心91",
+    "重合69",
+    "同心92",
+    "同心93",
+    "同心94",
+    "重合70",
+    "重合73",
+    "平行35",
+    "平行36"
+  ],
+  "neck_attachment": [
+    "同心95",
+    "重合89"
+  ]
+}
