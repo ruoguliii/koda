@@ -1,0 +1,114 @@
+{
+  "identical_reference_frames": 336,
+  "model": "Koda.xml",
+  "sha256": "f233d287aa394382e4254cb9a0edee3b03b14c164e9d90df48fad6aeaed688a2",
+  "mujoco": "3.17.0",
+  "cad": "H6 R5 single-piece sclera",
+  "camera_samples": 2422,
+  "frames": 2418,
+  "fps": 60,
+  "width": 3840,
+  "height": 2160,
+  "rigid_loop_max_residual": 1.1324274851176597e-14,
+  "skin_anchor_max_error_mm": 0.0,
+  "chapters": [
+    [
+      0,
+      "KODA H6 R5"
+    ],
+    [
+      2.6,
+      "Exploded view"
+    ],
+    [
+      7.2,
+      "Three-axis neck and jaw drive"
+    ],
+    [
+      11.4,
+      "Two-axis gaze"
+    ],
+    [
+      15,
+      "Eyelid linkage"
+    ],
+    [
+      19,
+      "Pinion and curved rack"
+    ],
+    [
+      23.4,
+      "Front view | Skin anchors"
+    ],
+    [
+      29.0,
+      "Eye module cutaway"
+    ],
+    [
+      30.4,
+      "Side view | Upper drives U2 and U6"
+    ],
+    [
+      33.1,
+      "Side view | Lower drives D3 and D4"
+    ],
+    [
+      36.0,
+      "Reassembly"
+    ]
+  ],
+  "duration": 40.3,
+  "inspector": [
+    "Angry",
+    "Curious",
+    "Playful"
+  ],
+  "closing_pose": "Pleading",
+  "closing_G10_pair_times_s": [
+    38.066667,
+    38.083333,
+    38.1,
+    38.116667,
+    38.133333,
+    38.15,
+    38.166667,
+    38.183333,
+    38.2,
+    38.216667,
+    38.233333,
+    38.25,
+    38.266667,
+    38.283333,
+    38.3,
+    38.316667,
+    38.333333,
+    38.35,
+    38.366667,
+    38.383333,
+    38.4,
+    38.416667,
+    38.433333,
+    38.45,
+    38.466667,
+    38.483333,
+    38.5,
+    38.516667,
+    38.533333,
+    38.55,
+    38.566667,
+    38.583333,
+    38.6,
+    38.616667,
+    38.633333,
+    38.65,
+    38.666667,
+    38.683333,
+    38.7,
+    38.716667,
+    38.733333,
+    38.75,
+    38.766667,
+    38.783333
+  ],
+  "appended_hold_s": 1.5
+}
