@@ -1,0 +1,5 @@
+ffconcat version 1.0
+file orig.m4a
+duration 38.805333
+file silence.m4a
+inpoint 0
