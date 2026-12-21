@@ -1,0 +1,47 @@
+{
+  "model": "Koda.xml",
+  "sha256": "f233d287aa394382e4254cb9a0edee3b03b14c164e9d90df48fad6aeaed688a2",
+  "mujoco": "3.17.0",
+  "cad": "H6 R5 single-piece sclera",
+  "camera_samples": 1834,
+  "frames": 1740,
+  "fps": 60,
+  "width": 3840,
+  "height": 2160,
+  "rigid_loop_max_residual": 1.2434497875801753e-14,
+  "skin_anchor_max_error_mm": 0.0,
+  "chapters": [
+    [
+      0,
+      "KODA H6 R5"
+    ],
+    [
+      2.6,
+      "Exploded view"
+    ],
+    [
+      7.2,
+      "Three-axis neck and jaw drive"
+    ],
+    [
+      11.4,
+      "Two-axis gaze"
+    ],
+    [
+      15,
+      "Eyelid linkage"
+    ],
+    [
+      19,
+      "Pinion and curved rack"
+    ],
+    [
+      23.4,
+      "Flexible eye skin"
+    ],
+    [
+      26.2,
+      "Reassembly"
+    ]
+  ]
+}
