@@ -1,0 +1,7 @@
+ffconcat version 1.0
+file open1080.mp4
+duration 2.6
+file mid1080.mp4
+duration 33.4
+file close1080.mp4
+duration 4.3
