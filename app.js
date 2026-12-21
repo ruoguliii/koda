@@ -64,7 +64,7 @@ const fmt=ms=>(ms/1000).toFixed(ms%10?3:2);
 const seconds=input=>Math.round(input.valueAsNumber*1000);
 let model,view,solve,skin,m,clip,angles,pose,surface;
 let page=1,pair='off',selected=null,mode=0,cam='all',expression='中位';
-let ms=0,playing=false,reverse=false,preview=null,anim=0,previousTime=0;
+let ms=0,playing=false,reverse=false,cycles=0,preview=null,anim=0,previousTime=0;
 let name='intro',fileName='',dirty=false,toastTimer;
 const past=[],future=[],rows=new Map(),sheets=[];
 function toast(message){
@@ -237,7 +237,7 @@ function updatePlay() {
   const action=t(playing?'暂停':'播放',playing?'Pause':'Play');
   const btn=tip($('play'),action+' (Space)');
   btn.replaceChildren(icon(playing?'pause':'play'),node('span','',action));
-  btn.disabled=!clip.frames.length&&!clip.blinks.length;
+  $('closeClip').disabled=btn.disabled=!clip.frames.length&&!clip.blinks.length;
   pressed(btn,playing);
 }
 function pause(){
@@ -257,7 +257,7 @@ function updateCursor() {
 }
 function seek(value){
   pause();
-  reverse=false;
+  reverse=false;cycles=0;
   ms=Math.min(clip.duration_ms,Math.max(0,Math.round(value||0)));
   const frame=clip.frames.find(f=>f.start_ms===ms);
   selectExpression(frame?.expression??'');
@@ -275,10 +275,10 @@ function tick(now){
         apply(m.blink(preview.angles,preview.ms),step/1000);
         previousTime=Math.max(now-50,previousTime+step);
       } else if(playing){
-        const next=m.advance(clip,ms,elapsed,reverse);
-        const step=Math.abs(next.ms<ms&&!reverse?clip.duration_ms-ms:next.ms-ms);
+        const next=m.advance(clip,ms,elapsed,reverse,cycles);
+        const step=!reverse&&next.cycles>cycles?clip.duration_ms-ms:Math.abs(next.ms-ms);
         previousTime=Math.max(now-50,previousTime+step);
-        ms=next.ms;reverse=next.reverse;
+        ms=next.ms;reverse=next.reverse;cycles=next.cycles;
         apply(m.sample(clip,ms),Math.max(1,Math.round(step*.12))/120);
         updateCursor();
         if(next.done){pause();seek(ms);return;}
@@ -301,7 +301,27 @@ function blink() {
   pause();preview={angles,ms:0};previousTime=performance.now();
   anim=requestAnimationFrame(tick);
 }
-function snapshot(){return {clip,name,fileName,ms,angles,expression};}
+// File imports are temporary. Only explicit library edits persist across sessions.
+const libraryKey='koda:'+new URL('.',location.href).pathname+':expressions:v1';
+let savedLibrary=null;
+function loadLibrary(){
+  try{
+    const stored=localStorage.getItem(libraryKey);
+    if(stored)savedLibrary=m.empty(JSON.parse(stored)).expressions;
+  }catch{/* Private browsing or an obsolete library: fall back to the bundled poses. */}
+  return m.empty(savedLibrary??model.builtins);
+}
+function persistLibrary(library){
+  if(library===savedLibrary)return;
+  savedLibrary=library;
+  try{
+    if(library===null)localStorage.removeItem(libraryKey);
+    else localStorage.setItem(libraryKey,JSON.stringify(library));
+  }catch{
+    toast(t('浏览器存储不可用，请导出 JSON 保存修改。','Browser storage unavailable. Export JSON to save edits.'));
+  }
+}
+function snapshot(){return {clip,name,fileName,ms,angles,expression,savedLibrary};}
 function remember(){
   past.push(snapshot());if(past.length>30)past.shift();
   future.length=0;dirty=true;
@@ -310,12 +330,15 @@ function undo(from,to) {
   pause();if(!from.length)return;
   to.push(snapshot());
   const state=from.pop();
-  ({clip,name,fileName,ms,expression}=state);dirty=true;reverse=false;
+  persistLibrary(state.savedLibrary);
+  ({clip,name,fileName,ms,expression}=state);dirty=true;reverse=false;cycles=0;
   apply(state.angles);renderEditor();
 }
-function commit(next,{at=ms,refresh=true,source=name}={}){
-  pause();remember();
-  clip=next;name=source;reverse=false;
+function commit(next,{at=ms,refresh=true,source=name,keepProgress=false,saveLibrary=false}={}){
+  if(!keepProgress){pause();reverse=false;cycles=0;}
+  remember();
+  clip=next;name=source;
+  if(saveLibrary)persistLibrary(clip.expressions);
   ms=Math.min(at,clip.duration_ms);
   if(refresh)seek(ms);
   renderEditor();
@@ -415,13 +438,19 @@ function renderExpressions() {
   selectExpression(expression);
 }
 function updateSources(){
-  const options=[new Option(t('表情演示','Eye demo'),'intro')];
+  const options=[];
+  const group=title=>{
+    const g=node('optgroup');g.label=title;options.push(g);return g;
+  };
+  const saved=group(t('桌面轨迹','Saved timelines'));
+  const trio=group(t('动画短片','Motion clips'));
+  const v2=group(t('动画短片 · 第二组','Motion clips · Vol. 2'));
   for(const key of Object.keys(model.demos)){
-    const title=label(key).replace(/^\d{2}_/,'');
-    const option=new Option(title,key);
-    if(key===model.defaultDemo) options.unshift(option);
-    else options.push(option);
+    const title=key==='poses'?t('当前动作 · poses.json','Current · poses.json'):label(key);
+    const section=key.startsWith('V2_')?v2:/^\d{2}_/.test(key)?trio:saved;
+    section.append(new Option(title,key));
   }
+  options.push(new Option(t('表情演示','Eye demo'),'intro'));
   options.push(new Option(t('＋ 空白时间轴','＋ Blank clip'),'blank'));
   if(name==='generated')options.push(new Option(t('生成的动画','Generated clip'),name));
   if(name==='file')options.push(new Option(fileName,'file'));
@@ -436,6 +465,8 @@ function renderEditor() {
   $('total').value=fmt(clip.duration_ms);$('time').max=clip.duration_ms/1000;
   $('track').setAttribute('aria-valuemax',clip.duration_ms);
   $('loop').checked=clip.loop;
+  $('loopCount').value=clip.loop_count;
+  $('loopCount').disabled=!clip.loop;
   updatePlay();renderTrack();updateCursor();
 }
 function trackTime(e,snap=false){
@@ -569,11 +600,11 @@ function editExpression(rename=false){
   const {field,p,action}=dialog(rename?t('重命名表情','Rename expression'):t('新建表情','New expression'));
   const input=field(t('表情名称','Name'),rename?expression:'');
   p(rename?t('关联的关键帧将同步更新名称。','Linked keyframes follow the new name.'):
-    t('保存当前双眼 32 个角度。导出 JSON 可在下次继续编辑。','Captures the current 32 eye angles. Export JSON to edit later.'));
+    t('将双眼的 32 个角度保存在此浏览器中。','Save all 32 eye angles in this browser.'));
   action(t('保存','Save'),()=>{
     const key=input.value.trim();
     const next=m.saveExpression(clip,key,rename?clip.expressions[expression]:angles,rename?expression:null);
-    commit(next,{refresh:false});selectExpression(key);
+    commit(next,{refresh:false,saveLibrary:true});selectExpression(key);
     $('palette').scrollLeft=$('palette').scrollWidth;
   },'teal',true);
   input.focus();input.select();
@@ -582,14 +613,21 @@ function manage(){
   const {p,action}=dialog(t('管理表情','Manage expressions'));
   p(expression?label(expression):t('未选择表情','No expression selected'));
   p(t('删除后，关联帧保留已存姿态。恢复内置表情会重置同名表情。','Deleting detaches linked keys and retains their last saved poses. Restore replaces matching names.'));
-  action(t('恢复桌面表情','Restore desktop poses'),()=>commit(m.restore(clip),{refresh:false}));
-  if(model.cadDefaults)action(t('恢复 CAD 预设','Restore CAD presets'),()=>commit(m.restore(clip,'cad'),{refresh:false}));
+  action(t('恢复桌面表情','Restore desktop poses'),()=>commit(m.restore(clip),{refresh:false,saveLibrary:true}));
+  if(model.cadDefaults)action(t('恢复 CAD 预设','Restore CAD presets'),()=>commit(m.restore(clip,'cad'),{refresh:false,saveLibrary:true}));
   if(!expression)return;
   action(t('重命名','Rename'),()=>{editExpression(true);return false;});
   action(t('删除','Delete'),()=>{
     const next=m.deleteExpression(clip,expression);
-    commit(next,{refresh:false});selectExpression('');
+    commit(next,{refresh:false,saveLibrary:true});selectExpression('');
   },'danger');
+}
+function closeClip(){
+  const {p,action}=dialog(t('关闭时间轴','Close timeline'));
+  p(t('清空所有关键帧和眨眼？表情库和已导出的文件会保留。可撤销。','Clear all keyframes and blinks? Your expressions and exported files will be kept. You can undo this.'));
+  if(dirty)p(t('当前有未导出的修改。如需保留此时间轴，请先取消并导出。','You have unexported changes. To keep this timeline, cancel and export it first.'));
+  action(t('取消','Cancel'),()=>{});
+  action(t('关闭','Close'),()=>commit(m.empty(clip.expressions),{at:0,source:'blank',refresh:false}),'danger');
 }
 function allEvents(){
   const {p}=dialog(t('编辑时间轴','Edit timeline'));
@@ -637,7 +675,7 @@ function help(){
   p(t('① 点击表情，在左眼 A 或右眼 B 面板调节滑块。选择镜像可同时修改两眼。点「新建」保存新表情，点「保存」更新同名表情和关联帧。','① Pick an expression and adjust either eye. Mirror edits both. New captures a copy. Save updates the selected expression and all linked keys.'));
   p(t('② 点击「生成动画」让 KODA 从零位过渡到当前姿态再返回。原时间轴可用撤销恢复。也可双击表情或拖入时间轴，或用「记录姿态」记录独立整机帧。','② Animate creates a round trip from zero to this pose. Undo restores the previous clip. Double-click or drag an expression onto the timeline, or key the full pose independently.'));
   p(t('③ 拖动圆点调整时间，点名称或列表编辑保持时长、更新或删除。眨眼可叠加。滑块修改只做预览，记录或保存后才会进入动画。','③ Drag markers to retime. Click a name or the list to edit, update or delete. Blinks overlay the motion. Slider changes are previews until saved or keyed.'));
-  p(t('④ 当前标签页内编辑。关闭前导出 JSON 保留时间轴和完整表情库。不会上传或控制实机。','④ Work stays in this tab. Export JSON before closing to keep the timeline and entire library. No uploads or hardware control.'));
+  p(t('④ 表情修改保存在此浏览器。关闭前导出 JSON 保留时间轴和完整表情库。不会上传或控制实机。','④ Expression edits stay in this browser. Export JSON to keep the timeline and library. No uploads or hardware control.'));
   p(t('拖动旋转，右键或 Shift 拖动平移，滚轮缩放。触屏支持双指平移缩放。双击关节名或按 F 聚焦，Home 看整机，空格播放，Ctrl+0 归零。','Drag to orbit, right-drag or Shift-drag to pan, scroll to zoom. Use two fingers to pan and zoom. Double-click a joint or press F to focus, Home for full view, Space to play, Ctrl+0 to reset.'));
 }
 function exportClip(){
@@ -668,7 +706,7 @@ async function importClip(){
 }
 function translate(){
   document.documentElement.lang=t('zh-CN','en');
-  document.title='KODA · '+t('姿态编辑器','Pose editor');
+  document.title='KODA Motion Editor';
   for(const el of document.querySelectorAll('[data-t]'))el.textContent=split(el.dataset.t);
   for(const el of document.querySelectorAll('[data-icon]')){
     el.querySelector('svg')?.remove();el.prepend(icon(el.dataset.icon));
@@ -700,9 +738,9 @@ function bind(){
   $('saveExpr').onclick=()=>attempt(()=>{
     pause();
     const next=m.saveExpression(clip,expression,angles,expression);
-    commit(next,{refresh:false});
     const n=clip.frames.filter(f=>f.expression===expression).length;
-    toast(t('已保存到本页，已同步 '+n+' 个关联帧。','Saved in this tab. Updated '+n+' linked keys.'));
+    toast(t('已保存到此浏览器，已同步 '+n+' 个关联帧。','Saved in this browser. Updated '+n+' linked keys.'));
+    commit(next,{refresh:false,saveLibrary:true});
   });
   $('more').onclick=manage;
   $('keyExpr').onclick=insertSelection;
@@ -711,14 +749,23 @@ function bind(){
   $('addBlink').onclick=()=>eventDialog('blinks',-1);
   $('list').onclick=allEvents;
   $('play').onclick=togglePlay;
-  $('loop').onchange=e=>commit({...clip,loop:e.target.checked},{refresh:false});
+  $('loop').onchange=e=>{
+    const refresh=ms<clip.frames[0]?.start_ms||ms>clip.frames.at(-1)?.start_ms;
+    commit({...clip,loop:e.target.checked},{refresh});
+  };
+  $('loopCount').onchange=e=>{
+    const loop_count=e.target.valueAsNumber;
+    if(clip.loop&&loop_count!==clip.loop_count)
+      attempt(()=>commit(m.validate({...clip,loop_count}),{refresh:false,keepProgress:true}));
+    e.target.value=clip.loop_count;
+  };
   $('time').onfocus=$('total').onfocus=pause;
   $('time').onchange=e=>{seek(seconds(e.target));e.target.value=fmt(ms);};
   $('total').onchange=e=>{
     attempt(()=>commit(m.resize(clip,seconds(e.target))));
     e.target.value=fmt(clip.duration_ms);
   };
-  for(const id of ['time','total'])$(id).onkeydown=e=>{if(e.key==='Enter')e.target.blur();};
+  for(const id of ['time','total','loopCount'])$(id).onkeydown=e=>{if(e.key==='Enter')e.target.blur();};
   $('demo').onchange=e=>attempt(()=>{
     const key=e.target.value;
     const next=key==='intro'?intro():key==='blank'?m.empty():m.parse(model.demos[key],clip);
@@ -730,6 +777,7 @@ function bind(){
   });
   $('undo').onclick=()=>undo(past,future);$('redo').onclick=()=>undo(future,past);
   $('open').onclick=()=>{pause();$('file').click();};
+  $('closeClip').onclick=closeClip;
   $('file').onchange=importClip;$('export').onclick=exportClip;
   bindTrack();
   document.addEventListener('keydown',e=>{
@@ -757,8 +805,10 @@ async function boot(){
   skin=await createSkin(model.skin,positions);
   view=createView($('scene'),$('overlay'),model,meshes,setCam,()=>fail(Error('WebGL context lost')));
   m=createMotion(model,()=>lang);
-  name=model.defaultDemo??'intro';
-  clip=name==='intro'?intro():m.parse(model.demos[name],m.empty());
+  const requested=new URLSearchParams(location.search).get('track');
+  name=Object.hasOwn(model.demos,requested)?requested:model.defaultDemo??'intro';
+  clip=name==='intro'?intro():m.parse(model.demos[name],loadLibrary());
+  if(!Object.hasOwn(clip.expressions,expression))expression='';
   apply(m.sample(clip,0));translate();bind();
   const initial=new URLSearchParams(location.search).get('view');
   view.camera(['all','front','side','head','neck','legs','eyes','eyeA','eyeB'].includes(initial)?initial:'head');

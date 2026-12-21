@@ -65,7 +65,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr) clamp(382px,30.5vw,555px);
 .expanded .timeline{display:none}
 .timeline{padding:7px 16px 8px;border-top:1px solid #d4e0e9;flex-shrink:0}
 .timelineHead,.transport{font-size:13px;gap:5px}
-.timelineHead button{padding:5px 7px}
+.timelineHead button{padding:5px 7px;flex-shrink:0}
 #collapse{padding-left:0;font-size:15px;color:var(--ink)}
 #collapse svg{width:15px}
 #demo{max-width:35%;border:none;background:var(--pale);padding:3px 7px;font-weight:500}
@@ -82,6 +82,9 @@ main{display:grid;grid-template-columns:minmax(0,1fr) clamp(382px,30.5vw,555px);
 .transport{gap:9px}
 #play{min-width:82px}
 .transport label{color:#466074;margin-left:4px}
+.times{gap:5px}
+.times:has(:disabled){opacity:.5}
+#loopCount{width:42px;min-height:29px;font-size:13px;background:#f7fafc;padding:4px}
 .time{display:flex;align-items:center;gap:5px;font-size:12px;color:var(--muted)}
 .time input{background:#f7fafc;width:67px;min-height:29px;color:var(--ink);font-size:13px;padding:4px}
 #record svg{color:var(--teal)}
@@ -164,6 +167,9 @@ h2{margin:0;font-size:18px}
   #cams button{padding:6px 7px;font-size:13px}.tools{padding:7px 10px}
   #palette{gap:5px}#palette button{padding:4px 8px}
 }
+@container (max-width:790px){
+  #open span,#closeClip span,#export span{display:none}
+}
 @container (max-width:720px){
   .tools{flex-wrap:wrap;gap:4px}#cams{flex:1 0 100%;justify-content:space-between}
   #modes{position:absolute;z-index:1;top:50px;left:12px;background:#f1f5f9dd}
@@ -174,6 +180,10 @@ h2{margin:0;font-size:18px}
   .timelineHead button{padding:4px}.transport button{padding:4px 6px}
   #palette button{padding:4px 8px}#palette svg{display:none}
   .time input{width:52px}.transport label{margin-left:0}
+}
+@container (max-width:620px){
+  #play{min-width:32px}
+  #play span,#record span{display:none}
 }
 @media(max-height:790px) and (min-width:901px){
   header{height:52px}.row{min-height:34px}.group{padding-top:4px}
@@ -196,7 +206,7 @@ h2{margin:0;font-size:18px}
   .expanded .workspace{display:flex}.expanded #stage{flex:1}
   .timeline{padding:6px 9px}.timelineHead,.transport{gap:4px}
   .timelineHead button,.transport button{padding:4px 6px}
-  #open span,#export span,#record span{display:none}
+  #open span,#closeClip span,#export span,#record span{display:none}
   #demo{max-width:34%}#palette{margin:5px 0}#palette button{padding:4px 8px}
   #play{min-width:32px}#play span{display:none}.transport label{margin-left:0}
   .time input{width:50px;padding:2px;font-size:12px}.time{gap:3px}
@@ -207,10 +217,16 @@ h2{margin:0;font-size:18px}
   footer{position:sticky;bottom:0;z-index:3;justify-content:center;min-height:32px;padding:0 8px}
   #info{display:none}.pairrow{padding:6px 0}#pairs button{padding:3px 9px}
 }
+@media(max-width:500px){
+  .transport{flex-wrap:wrap;justify-content:space-between}
+  .transport .grow{display:none}
+  #record,#addBlink{flex:1 0 calc(50% - 24px)}
+  #record span{display:inline}
+}
 @media(max-width:440px){
   #cams{justify-content:start}#cams button{padding:4px 6px}
   #addBlink svg,#reset svg{display:none}.timelineHead button,.transport button{padding:3px}
-  #palette svg{display:none}.transport{flex-wrap:wrap}
+  #palette svg{display:none}
 }
 @media(prefers-reduced-motion:reduce){.progress:after{animation:none;width:100%}}
 #toast{pointer-events:none}

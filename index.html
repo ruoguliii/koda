@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'self'; style-src 'self' 'unsafe-inline'">
-  <title>KODA · 姿态编辑器</title>
+  <title>KODA Motion Editor</title>
   <link rel="icon" href="./koda.png">
   <link rel="stylesheet" href="./style.css">
   <script type="module" src="./app.js"></script>
@@ -13,7 +13,7 @@
 <body>
 <header>
   <img src="./koda.png" alt="" width="36" height="36">
-  <strong>KODA</strong><span class="subtitle" data-t="姿态编辑器|Pose editor"></span>
+  <strong>KODA</strong><span class="subtitle" data-t="动作编辑器|Motion Editor"></span>
   <div class="grow"></div>
   <button id="help" data-icon="help" data-tip="操作指南|Help"></button>
   <button id="reset" data-icon="rotate"><span data-t="全部归零|Reset all"></span></button>
@@ -47,13 +47,14 @@
     <div class="timeline" id="timeline">
       <div class="timelineHead">
         <button id="collapse" data-icon="down"><b data-t="时间轴|Timeline"></b></button>
-        <select id="demo" data-tip="打开示例或新建时间轴|Load a demo or start a new clip"></select>
+        <select id="demo" data-tip="选择已保存的轨迹或新建时间轴|Choose a saved trajectory or start a new clip"></select>
         <span id="dirty" hidden>●</span>
         <button id="generate" class="teal" data-icon="play"><span data-t="生成动画|Animate"></span></button>
         <div class="grow"></div>
         <button id="undo" data-icon="undo" data-tip="撤销时间轴或表情库修改|Undo timeline or library edit"></button>
         <button id="redo" data-icon="redo" data-tip="重做|Redo"></button>
         <button id="open" data-icon="open" data-tip="从本机打开 JSON|Open a local JSON"><span data-t="打开|Open"></span></button>
+        <button id="closeClip" data-icon="close" data-tip="关闭时间轴，保留表情库|Close timeline and keep expressions" disabled><span data-t="关闭|Close"></span></button>
         <button id="export" data-icon="save" data-tip="导出时间轴和完整表情库|Export timeline and entire library"><span data-t="导出|Export"></span></button>
         <input type="file" id="file" accept=".json,application/json" hidden>
       </div>
@@ -61,7 +62,11 @@
         <div class="scrollrow" id="palette"></div>
         <div class="transport">
           <button id="play"></button>
-          <label><input type="checkbox" id="loop"><span data-t="循环|Loop"></span></label>
+          <label data-tip="没有返回过渡时间时往返播放。|Play back and forth when there is no return gap."><input type="checkbox" id="loop"><span data-t="循环|Loop"></span></label>
+          <label class="times" data-tip="总共播放 1 到 999 次，包含首遍。往返播放时一来一回算一次。|Play 1 to 999 cycles including the first. A round trip counts as one cycle.">
+            <span data-t="次数|Times"></span>
+            <input type="number" id="loopCount" inputmode="numeric" min="1" max="999" step="1" disabled>
+          </label>
           <div class="time">
             <input type="number" id="time" step="0.01" min="0" data-tip="当前时间（秒）|Time (s)"> /
             <input type="number" id="total" min=".01" max="3600" step=".01" data-tip="总时长（秒）|Total (s)"> s

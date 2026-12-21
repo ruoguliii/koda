@@ -1,6 +1,8 @@
 // KODA motion data is local to the page. The editing format uses absolute
 // millisecond timestamps. Desktop frame intervals appear only at the file boundary.
 const MAX_MS = 3_600_000;
+const DEFAULT_LOOP_COUNT = 2;
+const MAX_LOOP_COUNT = 999;
 const own = Object.hasOwn;
 const record = obj => obj !== null && typeof obj === 'object' && !Array.isArray(obj);
 const order = (a,b) => a.start_ms - b.start_ms;
@@ -82,11 +84,13 @@ export function createMotion({rig, limits=rig?.limits, pairs, builtins, cadDefau
 
   // Normalize into fresh data. A failure leaves the previous clip untouched.
   function validate(clip) {
-    fields(clip, ['duration_ms','loop','expressions','frames','blinks']);
-    const {duration_ms,loop} = clip;
+    fields(clip, ['duration_ms','loop','loop_count','expressions','frames','blinks']);
+    const {duration_ms,loop,loop_count} = clip;
     if (!Number.isInteger(duration_ms) || duration_ms < 10 || duration_ms > MAX_MS)
       fail('总时长须在 0.01 至 3600 秒之间。', 'Total duration must be 0.01–3600 seconds.');
     if (typeof loop !== 'boolean' || !Array.isArray(clip.frames) || !Array.isArray(clip.blinks)) invalid();
+    if (!Number.isInteger(loop_count) || loop_count < 1 || loop_count > MAX_LOOP_COUNT)
+      fail('循环次数须为 1 到 999 之间的整数。', 'Enter a whole number of cycles from 1 to 999.');
     const expressions = readExpressions(clip.expressions);
     const frames = clip.frames.map(f => {
       fields(f, ['start_ms','name','angles'], ['hold_ms','expression']);
@@ -122,11 +126,11 @@ export function createMotion({rig, limits=rig?.limits, pairs, builtins, cadDefau
       if (blinks[i-1].start_ms+blinks[i-1].duration_ms > blinks[i].start_ms)
         fail('两次眨眼不能重叠。', 'Blinks cannot overlap.');
     }
-    return {duration_ms,loop,expressions,frames,blinks};
+    return {duration_ms,loop,loop_count,expressions,frames,blinks};
   }
 
-  function empty() {
-    return validate({duration_ms:5000, loop:false, expressions:builtins, frames:[], blinks:[]});
+  function empty(expressions=builtins) {
+    return validate({duration_ms:5000, loop:false, loop_count:DEFAULT_LOOP_COUNT, expressions, frames:[], blinks:[]});
   }
 
   function parse(source,activeClip) {
@@ -136,14 +140,15 @@ export function createMotion({rig, limits=rig?.limits, pairs, builtins, cadDefau
       catch { fail('JSON 格式错误或存在重复字段。', 'Malformed JSON or duplicate keys.'); }
     }
     const v = data?.version;
-    if (!Number.isInteger(v) || v < 1 || v > 6)
-      fail('仅支持 KODA v1–6 文件。', 'Expected a KODA v1–6 file.');
+    if (!Number.isInteger(v) || v < 1 || v > 7)
+      fail('仅支持 KODA v1–7 文件。', 'Expected a KODA v1–7 file.');
     const keys = ['version','expressions','frames'];
     if (v>=2) keys.push('duration_ms');
     if (v>=4) keys.push('blinks','loop');
     if (v>=5) keys.push('start_ms');
+    if (v>=7) keys.push('loop_count');
     fields(data,keys);
-    const {frames,expressions,loop=false,blinks=[],start_ms=0} = data;
+    const {frames,expressions,loop=false,loop_count=DEFAULT_LOOP_COUNT,blinks=[],start_ms=0} = data;
     if (!Array.isArray(frames) || !record(expressions) || !Array.isArray(blinks) ||
         (!frames.length && (start_ms !== 0 || (v<6 && blinks.length)))) invalid();
     let offset = start_ms;
@@ -159,7 +164,7 @@ export function createMotion({rig, limits=rig?.limits, pairs, builtins, cadDefau
       return item;
     });
     const duration_ms = v===1 ? Math.max(10,offset || 5000) : data.duration_ms;
-    const clip = validate({duration_ms, loop, expressions, frames:decoded, blinks});
+    const clip = validate({duration_ms, loop, loop_count, expressions, frames:decoded, blinks});
     if (!activeClip) return clip;
     // Desktop "open timeline" retains the current library. A missing link
     // detaches, preserving the file's resolved pose and all fourteen body axes.
@@ -175,7 +180,7 @@ export function createMotion({rig, limits=rig?.limits, pairs, builtins, cadDefau
     const frames = clip.frames.map(({start_ms,...f},i) => ({
       ...f, duration:i ? (start_ms - clip.frames[i-1].start_ms)/1000 : 1
     }));
-    return JSON.stringify({version:6,...clip,start_ms:clip.frames[0]?.start_ms ?? 0,frames},null,2)+'\n';
+    return JSON.stringify({version:7,...clip,start_ms:clip.frames[0]?.start_ms ?? 0,frames},null,2)+'\n';
   }
 
   function linked(key,value,mode='off') {
@@ -296,7 +301,7 @@ export function createMotion({rig, limits=rig?.limits, pairs, builtins, cadDefau
 
   // Never jump across a hold boundary or a short blink's closed phase, even
   // when drawing is slow. As on desktop, wall time may exceed clip duration.
-  function advance(clip,ms,elapsed,reverse=false) {
+  function advance(clip,ms,elapsed,reverse=false,cycles=0) {
     const {frames,blinks,duration_ms:total,loop} = clip;
     const delta = Math.min(50,Math.max(0,Math.round(elapsed)));
     let next = reverse ? Math.max(0,ms-delta) : Math.min(total,ms+delta);
@@ -314,14 +319,19 @@ export function createMotion({rig, limits=rig?.limits, pairs, builtins, cadDefau
       for (let n=0; n<=5; n++) stop(b.start_ms+round(n*b.duration_ms/5));
     }
     let done = false;
-    if (reverse && next === 0) reverse = false;
-    else if (!reverse && next === total) {
-      if (!loop) done = true;
-      else if (frames[0]?.start_ms === 0 && frames.at(-1).start_ms === total &&
-               inputs.some(key => frames[0].angles[key] !== frames.at(-1).angles[key])) reverse = true;
-      else next = 0;
+    if (next === (reverse ? 0 : total)) {
+      // When different end poses leave no return gap, one cycle is a round trip.
+      if (loop && !reverse && frames[0]?.start_ms === 0 && frames.at(-1).start_ms === total &&
+          inputs.some(key => frames[0].angles[key] !== frames.at(-1).angles[key])) {
+        reverse = true;
+      } else {
+        reverse = false;
+        cycles++;
+        done = !loop || cycles >= clip.loop_count;
+        if (!done) next = 0;
+      }
     }
-    return {ms:next,reverse,done};
+    return {ms:next,reverse,done,cycles};
   }
 
   return {empty,zero,validate,parse,stringify,linked,saveExpression,deleteExpression,restore,
